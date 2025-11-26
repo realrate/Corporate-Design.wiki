@@ -1,5 +1,3 @@
-# RealRate Corporate Design Specifications
-
 This page defines all official RealRate corporate design standards for **website**, **presentations**, **reports**, **graphs**, and **product dashboards**.
 
 ---
