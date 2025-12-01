@@ -4,7 +4,6 @@ This page defines all official RealRate corporate design standards for **website
 
 # 1. Typography 
 
-### Web Font Family
 - **Inter** — the primary RealRate font used across **all mediums**, including:
   - Website & dashboards  
   - Reports  
@@ -12,6 +11,7 @@ This page defines all official RealRate corporate design standards for **website
   - Product interfaces  
   - Data visualizations  
   - Tables and ranking outputs  
+  - Social Media 
 
 Inter is the default UI and body typeface for the entire RealRate ecosystem.
 
