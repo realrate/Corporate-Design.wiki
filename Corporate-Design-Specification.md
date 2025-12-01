@@ -26,16 +26,17 @@ This page defines all official RealRate corporate design standards for **company
 - RGB: 175, 175, 175  
 - CMYK: 0, 0, 0, 40 
 
+## 1.2 Secondary Colors 
 ---
 
-## 1.2 Logo Specifications
+## 1.3 Logo Specifications
 
 ### Logo Font
 - **Yellix Bold**
 
 ---
 
-## 1.3 Main Logo Files
+## 1.4 Main Logo Files
 
 **White PNG**  
 https://drive.google.com/file/d/1fqwBUGbLgz8S0ObZ2Yxopx8tfmc7YVPr/view?usp=drive_link  
@@ -43,9 +44,12 @@ https://drive.google.com/file/d/1fqwBUGbLgz8S0ObZ2Yxopx8tfmc7YVPr/view?usp=drive
 **Transparent PNG**  
 https://drive.google.com/file/d/1QecrwHhDyvCMwEvQCtnbiHrF5Ekdd7ff/view?usp=drive_link  
 
+**SVG**  
+https://drive.google.com/file/d/1lBwaZVKMsRB-XZOpan4IBZBkfuH6wrQa/view?usp=drive_link
+
 ---
 
-## 1.4 Secondary Logo Files
+## 1.5 Secondary Logo Files
 
 **White PNG**  
 https://drive.google.com/file/d/1wf2mctAUOfMH8gr_yLF19Ktr-Y1EKKqs/view?usp=drive_link  
@@ -53,9 +57,12 @@ https://drive.google.com/file/d/1wf2mctAUOfMH8gr_yLF19Ktr-Y1EKKqs/view?usp=drive
 **Transparent PNG**  
 https://drive.google.com/file/d/1mV6lcx7BLp_ccAgBK6foSyTkdkLuFzpw/view?usp=drive_link  
 
+**SVG** 
+https://drive.google.com/file/d/16mesD4foCsgdfQP35tEr1WT59J_8dag9/view?usp=drive_link
+
 ---
 
-## 1.5 Brand Mark Images
+## 1.6 Brand Mark Images
 
 ![Primary Icon](https://github.com/realrate/Design/assets/76914289/00a4b24a-e396-482b-85e2-29e4a5f9c00f)
 
@@ -98,41 +105,55 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
 ## 3.2 Causal Graphs
 
 ### Edge Thickness
-- Strong: **13 px**  
-- Medium: **5 px**  
+- Max: **13 px**  
+- Regular: **9 px** 
+- Min: **5 px** 
 
 ### Node Border Specifications
 
 **Border Thickness**
 - Standard node: **1.5 px**  
-- Highlighted node: **2.0 px**  
 
 **Border Color**
 - RealRate Black  
   ![#000000](https://placehold.co/15x15/000000/000000.png) `#000000`  
+RGB: 0, 0, 0
+CMYK: 0, 0, 0, 100
 
 ### Color Scales
 
 **Positive Scale**
 - Strong Positive  
   ![#74c080](https://placehold.co/15x15/74c080/74c080.png) `#74c080`  
+RGB: 
+CMYK:
+
 - Light Positive  
   ![#cce3c4](https://placehold.co/15x15/cce3c4/cce3c4.png) `#cce3c4`  
+RGB: 
+CMYK:
 
 **Negative Scale**
 - Strong Negative  
   ![#e54b4b](https://placehold.co/15x15/e54b4b/e54b4b.png) `#e54b4b`  
+RGB: 
+CMYK:
+
 - Light Negative  
   ![#f09e9e](https://placehold.co/15x15/f09e9e/f09e9e.png) `#f09e9e`  
+RGB: 
+CMYK:
 
 **Neutral**
-- Neutral Grey  
+- RealRate Secondary Grey  
   ![#dcdada](https://placehold.co/15x15/dcdada/dcdada.png) `#dcdada`  
+RGB: 
+CMYK:
 
 ### Node Style
 - Background: **white**  
 - Border: **minimal**, no shadows  
-- Shape: **rounded rectangle (preferred)**  
+- Shape: **rounded rectangle**  
 
 ### Typography
 - **Inter**, 18 px  
@@ -156,29 +177,39 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
 
 ## 3.5 Feature Importance  
 
-Feature importance visualizations follow the **same minimal style as causal graphs**, but are restricted to **two colors** and **one standard edge thickness**.
-
 ### Edge / Bar Outline Thickness
-- Standard edge or bar outline: **1.5 px** (single thickness for all elements)
+- Standard edge or bar outline: **1.5 px** 
 
 ### Colors
-- **Primary / high importance:** RealRate Dark Blue  
-  ![#01679b](https://placehold.co/15x15/01679b/01679b.png) `#01679b`  
-- **Secondary / lower importance:** RealRate Grey  
-  ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) `#afafaf`  
+- **High importance:** 
+![#00679b](https://placehold.co/15x15/00679b/00679b.png) `#00679b`  
+- RGB: 0, 103, 155  
+- CMYK: 100, 50, 0, 20  
+
+- **Lower importance:** 
+![#3dbacd](https://placehold.co/15x15/3dbacd/3dbacd.png) `#3dbacd`  
+- RGB: 61, 186, 205  
+- CMYK: 70, 0, 20, 0 
+
+- **Neutral:** 
+- RealRate Secondary Grey  
+  ![#dcdada](https://placehold.co/15x15/dcdada/dcdada.png) `#dcdada`  
+RGB: 
+CMYK:  
 
 **Usage**
-- Top / key drivers: filled and/or outlined in RealRate Dark Blue.  
-- All other drivers: filled and/or outlined in RealRate Grey.  
+- Top drivers: filled in RealRate Dark Blue.  
+- Bottom drivers: filled in RealRate Light Blue.  
+- No effect: filled in RealRate Grey.  
 - No red/green positive–negative scale for this chart type.
 
 ### Node / Bar Style
 - Background: **white**  
 - Border: **minimal**, no shadows  
-- Shape: rectangular or rounded-rectangle bars  
+- Shape: rounded rectangular or square 
 
 ### Typography
-- **Inter**, 16–18 px  
+- **Inter**, 18 px  
 
 ### Style Guidance
 - No gradients  
