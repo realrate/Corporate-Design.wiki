@@ -104,7 +104,7 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
 
 ## 3.2 Causal Graphs
 
-### Edge Thickness
+### Edge (arrow) Thickness
 - Max: **13 px**  
 - Regular: **9 px** 
 - Min: **5 px** 
@@ -177,9 +177,6 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
 
 ## 3.5 Feature Importance  
 
-### Edge / Bar Outline Thickness
-- Standard edge or bar outline: **1.5 px** 
-
 ### Colors
 - **High importance:** 
 ![#00679b](https://placehold.co/15x15/00679b/00679b.png) `#00679b`  
@@ -207,6 +204,14 @@ CMYK:
 - Background: **white**  
 - Border: **minimal**, no shadows  
 - Shape: rounded rectangular or square 
+
+### Node border Outline Thickness
+- Standard edge or bar outline: **1.5 px** 
+
+### Edge (arrow) Thickness
+- Max: 13 px
+- Regular: 9 px
+- Min: 5 px
 
 ### Typography
 - **Inter**, 18 px  
