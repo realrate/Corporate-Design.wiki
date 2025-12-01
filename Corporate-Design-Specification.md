@@ -118,14 +118,14 @@ RealRate visualizations follow a **minimal, data-focused, flat design**, with co
 ## 5.1 Causal Graphs
 
 ### Edge Thickness  
-- **Strong:** 2 px  
-- **Medium:** 1.5 px  
-- **Weak:** 1.0 px  
+- **Strong:**  
+- **Normal:**  
+
 
 ### Color Scales
 
 **Positive scale:**  
-- Medium Positive  
+- Strong Positive  
   ![#7ACDA7](https://placehold.co/15x15/7ACDA7/7ACDA7.png) `#7ACDA7`  
   RGB 122,205,167 – CMYK 41,0,19,20  
 - Light Positive  
@@ -133,19 +133,25 @@ RealRate visualizations follow a **minimal, data-focused, flat design**, with co
   RGB 196,232,214 – CMYK 16,0,8,9  
 
 **Negative scale:**  
-- Medium Negative  
+- Strong Negative  
   ![#E98A87](https://placehold.co/15x15/E98A87/E98A87.png) `#E98A87`  
   RGB 233,138,135 – CMYK 0,41,42,9  
 - Light Negative  
   ![#F4C7C5](https://placehold.co/15x15/F4C7C5/F4C7C5.png) `#F4C7C5`  
   RGB 244,199,197 – CMYK 0,18,19,4  
 
+**No Impact scale:**  
+- Light Negative  
+  ![#F4C7C5](https://placehold.co/15x15/F4C7C5/F4C7C5.png) `#F4C7C5`  
+  RGB 244,199,197 – CMYK 0,18,19,4  
+
 ### Node Style  
 - White background  
-- Minimal border  
+- Minimal border: px and color  
+
 
 ### Typography  
-- **Inter:** 14–16 px  
+- **Inter:** 18 px  
 
 ### Style Guidance  
 - No drop shadows  
