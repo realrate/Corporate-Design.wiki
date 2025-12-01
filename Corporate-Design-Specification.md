@@ -41,17 +41,9 @@ Inter is the default UI and body typeface for the entire RealRate ecosystem.
 
 ---
 
-# 2. Graphics Standards
+# 2. Company Branding
 
-- **Background:** white  
-- **Grid lines:** black  
-- **Style:** flat, minimal, data-centric  
-
----
-
-# 3. Brand Colors
-
-## 3.1 Core Colors
+## 2.1 Core Colors
 
 ### RealRate Light Blue
 ![#3ebacd](https://placehold.co/15x15/3ebacd/3ebacd.png) `#3ebacd`  
@@ -75,14 +67,14 @@ Inter is the default UI and body typeface for the entire RealRate ecosystem.
 
 ---
 
-# 4. Logo Specifications
+# 2.2. Logo Specifications
 
 ### Logo Font
 - **Yellix Bold**
 
 ---
 
-## 4.1 Main Logo Files
+## 2.3 Main Logo Files
 
 **White PNG:**  
 https://drive.google.com/file/d/1fqwBUGbLgz8S0ObZ2Yxopx8tfmc7YVPr/view?usp=drive_link  
@@ -92,7 +84,7 @@ https://drive.google.com/file/d/1QecrwHhDyvCMwEvQCtnbiHrF5Ekdd7ff/view?usp=drive
 
 ---
 
-## 4.2 Secondary Logo Files
+## 2.4 Secondary Logo Files
 
 **White PNG:**  
 https://drive.google.com/file/d/1wf2mctAUOfMH8gr_yLF19Ktr-Y1EKKqs/view?usp=drive_link  
@@ -102,7 +94,7 @@ https://drive.google.com/file/d/1mV6lcx7BLp_ccAgBK6foSyTkdkLuFzpw/view?usp=drive
 
 ---
 
-## 4.3 Brand Mark Images
+## 2.5 Brand Mark Images
 
 ![Primary Icon](https://github.com/realrate/Design/assets/76914289/00a4b24a-e396-482b-85e2-29e4a5f9c00f)
 
@@ -117,13 +109,18 @@ https://drive.google.com/file/d/1mV6lcx7BLp_ccAgBK6foSyTkdkLuFzpw/view?usp=drive
 
 ---
 
-# 5. Data Visualization Specification
+# 3. Data Graphic Visualization Specification
 
-RealRate visualizations follow a **minimal, data-focused, flat design**, with consistent line weights, color scales, and typography.
+RealRate graphic 2qjhswaqwvisualizations follow a **minimal, data-focused, flat design**, with consistent line weights, color scales, and typography.
 
+### **Graphics Standards**
+
+- **Background:** white  
+- **Grid lines:** black  
+- **Style:** flat, minimal, data-centric 
 ---
 
-## 5.1 Causal Graphs
+## 3.1 Causal Graphs
 
 ### Edge Thickness  
 - **Strong:**  
@@ -167,7 +164,7 @@ RealRate visualizations follow a **minimal, data-focused, flat design**, with co
 
 ---
 
-# 7. Social Media Guidelines
+# 4. Social Media Guidelines
 
 ### Titles & Headings
 (Define title font sizes, placement rules, and line spacing here.)
