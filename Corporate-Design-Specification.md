@@ -104,22 +104,6 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
 
 ## 3.2 Causal Graphs
 
-### Edge (arrow) Thickness
-- Max: **13 px**  
-- Regular: **9 px** 
-- Min: **5 px** 
-
-### Node Border Specifications
-
-**Border Thickness**
-- Standard node: **1.5 px**  
-
-**Border Color**
-- RealRate Black  
-  ![#000000](https://placehold.co/15x15/000000/000000.png) `#000000`  
-- RGB: 0, 0, 0
-- CMYK: 0, 0, 0, 100
-
 ### Color Scales
 
 **Positive Scale**
@@ -149,6 +133,27 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
   ![#dcdada](https://placehold.co/15x15/dcdada/dcdada.png) `#dcdada`  
 - RGB: 
 - CMYK:
+
+### Edge (arrow) Specification
+**Thickness**
+- Max: **13 px**  
+- Medium: **9 px** 
+- Min: **5 px** 
+
+**Colors**
+- Max same as either strong positive or negative, depending on node color
+- Medium same as either light positive or negative, depending on node color
+- Min is same as realrate secondary grey
+
+### Border Specification
+**Thickness**
+- Standard node: **1.5 px**  
+
+**Border Color**
+- RealRate Black  
+  ![#000000](https://placehold.co/15x15/000000/000000.png) `#000000`  
+- RGB: 0, 0, 0
+- CMYK: 0, 0, 0, 100
 
 ### Node Style
 - Background: **white**  
