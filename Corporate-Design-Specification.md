@@ -130,7 +130,7 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
 
 **Neutral**
 - RealRate Secondary Grey  
-  ![#dcdada](https://placehold.co/15x15/dcdada/dcdada.png) `#dcdada`  
+  ![#d6d6d6](https://placehold.co/15x15/d6d6d6/d6d6d6.png) `#d6d6d6`  
 - RGB: 
 - CMYK:
 
