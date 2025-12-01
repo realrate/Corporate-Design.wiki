@@ -1,100 +1,61 @@
-This page defines all official RealRate corporate design standards for **website**, **social media**, **reports**, **graphs**, and **product dashboards**.
+This page defines all official RealRate corporate design standards for **company branding**, **website**, **reports**, **graphs**, **social media**, and **product dashboards**.
 
 ---
 
-# 1. Typography 
+# 1. Company Branding
 
-- **Inter** — the primary RealRate font used across **all mediums**, including:
-  - Website & dashboards  
-  - Reports  
-  - Presentations (PPTX)  
-  - Product interfaces  
-  - Data visualizations  
-  - Tables and ranking outputs  
-  - Social Media 
-
-Inter is the default UI and body typeface for the entire RealRate ecosystem.
-
----
-
-## 1.1 Website / Dashboard Font Sizes
-
-### Headings
-- **H1:** 40–48 px  
-- **H2:** 32–36 px  
-- **H3:** 24–28 px  
-
-### Body
-- **Normal text:** 16–18 px  
-- **Small text:** 14–15 px  
-
-### Charts
-- **Chart title:** 20–22 px  
-- **Axis labels:** 14–16 px  
-- **Data labels:** 14–16 px  
-- **Legends:** 14–16 px  
-
-### Ranking Tables
-- **Header:** 18 px  
-- **Values:** 16–18 px  
-- **ECR Highlight Number:** 20–22 px (Inter Medium, Tabular)
-
----
-
-# 2. Company Branding
-
-## 2.1 Core Colors
+## 1.1 Core Colors
 
 ### RealRate Light Blue
 ![#3ebacd](https://placehold.co/15x15/3ebacd/3ebacd.png) `#3ebacd`  
-- **RGB:** 62, 186, 205  
-- **CMYK:** 70, 9, 0, 20  
+- RGB: 62, 186, 205  
+- CMYK: 70, 9, 0, 20  
 
 ### RealRate Dark Blue
 ![#01679b](https://placehold.co/15x15/01679b/01679b.png) `#01679b`  
-- **RGB:** 1, 103, 155  
-- **CMYK:** 99, 34, 0, 39  
+- RGB: 1, 103, 155  
+- CMYK: 99, 34, 0, 39  
 
 ### RealRate Black
 ![#000000](https://placehold.co/15x15/000000/000000.png) `#000000`  
-- **RGB:** 0, 0, 0  
-- **CMYK:** 0, 0, 0, 100  
+- RGB: 0, 0, 0  
+- CMYK: 0, 0, 0, 100  
 
 ### RealRate Grey
 ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) `#afafaf`  
-- **RGB:** 175, 175, 175  
-- **CMYK:** 0, 0, 0, 31  
+- RGB: 175, 175, 175  
+- CMYK: 0, 0, 0, 31  
 
 ---
 
-# 2.2 Logo Specifications
+## 1.2 Logo Specifications
 
 ### Logo Font
 - **Yellix Bold**
 
 ---
 
-## 2.3 Main Logo Files
+## 1.3 Main Logo Files
 
-**White PNG:**  
+**White PNG**  
 https://drive.google.com/file/d/1fqwBUGbLgz8S0ObZ2Yxopx8tfmc7YVPr/view?usp=drive_link  
 
-**Transparent PNG:**  
+**Transparent PNG**  
 https://drive.google.com/file/d/1QecrwHhDyvCMwEvQCtnbiHrF5Ekdd7ff/view?usp=drive_link  
 
 ---
 
-## 2.4 Secondary Logo Files
+## 1.4 Secondary Logo Files
 
-**White PNG:**  
+**White PNG**  
 https://drive.google.com/file/d/1wf2mctAUOfMH8gr_yLF19Ktr-Y1EKKqs/view?usp=drive_link  
 
-**Transparent PNG:**  
+**Transparent PNG**  
 https://drive.google.com/file/d/1mV6lcx7BLp_ccAgBK6foSyTkdkLuFzpw/view?usp=drive_link  
 
 ---
 
-## 2.5 Brand Mark Images
+## 1.5 Brand Mark Images
 
 ![Primary Icon](https://github.com/realrate/Design/assets/76914289/00a4b24a-e396-482b-85e2-29e4a5f9c00f)
 
@@ -107,88 +68,157 @@ https://drive.google.com/file/d/1mV6lcx7BLp_ccAgBK6foSyTkdkLuFzpw/view?usp=drive
 
 ---
 
-# 3. Data Graphic Visualization Specification
+# 2. Typography (All Mediums)
 
-RealRate graphic visualizations follow a **minimal, data-focused, flat design**, with consistent line weights, color scales, and typography.
+- **Inter** — the primary RealRate typeface used across:
+  - Website & dashboards  
+  - Reports  
+  - Presentations (PPTX)  
+  - Product interfaces  
+  - Data visualizations  
+  - Tables and ranking outputs  
+  - Social media  
 
-### **Graphics Standards**
+Inter is the default UI and body typeface for the entire RealRate ecosystem.
 
-- **Background:** white  
-- **Grid lines:** black  
-- **Style:** flat, minimal, data-centric 
 ---
 
-## 3.1 Causal Graphs
+# 3. Data Graphic Visualization Specification
 
-### Edge Thickness  
-- **Strong:**  
-- **Normal:**  
+RealRate graphics follow a **minimal, data-focused, flat design**, with consistent line weights, color scales, and typography.
+
+## 3.1 Global Graphics Standards
+
+- Background: **white**  
+- Grid lines: **black**  
+- Style: **flat, minimal, data-centric**  
+
+---
+
+## 3.2 Causal Graphs
+
+### Edge Thickness
+- **Strong:** 2.0 px  
+- **Medium:** 1.5 px  
+- **Weak:** 1.0 px  
+
+### Node Border Specifications
+
+**Border Thickness**
+- Standard node: **1.5 px**  
+- Highlighted node: **2.0 px**  
+- Weak/secondary node: **1.0 px**  
+
+**Border Color**
+- Standard border: `#afafaf` (RealRate Grey)  
+- Highlighted node: `#01679b` (RealRate Dark Blue)  
+- Positive node: `#7ACDA7` (Medium Positive)  
+- Negative node: `#E98A87` (Medium Negative)  
 
 ### Color Scales
 
-**Positive scale:**  
+**Positive Scale**
 - Strong Positive  
   ![#7ACDA7](https://placehold.co/15x15/7ACDA7/7ACDA7.png) `#7ACDA7`  
-  RGB 122,205,167 – CMYK 41,0,19,20  
 - Light Positive  
   ![#C4E8D6](https://placehold.co/15x15/C4E8D6/C4E8D6.png) `#C4E8D6`  
-  RGB 196,232,214 – CMYK 16,0,8,9  
 
-**Negative scale:**  
+**Negative Scale**
 - Strong Negative  
   ![#E98A87](https://placehold.co/15x15/E98A87/E98A87.png) `#E98A87`  
-  RGB 233,138,135 – CMYK 0,41,42,9  
 - Light Negative  
   ![#F4C7C5](https://placehold.co/15x15/F4C7C5/F4C7C5.png) `#F4C7C5`  
-  RGB 244,199,197 – CMYK 0,18,19,4  
 
-**Neutral:**  
-- Neutral Grey
-  ![#F4C7C5](https://placehold.co/15x15/F4C7C5/F4C7C5.png) `#F4C7C5`  
-  RGB 244,199,197 – CMYK 0,18,19,4  
+**Neutral**
+- Neutral Grey  
+  ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) `#afafaf`  
 
-### Node Style  
-- White background  
-- Minimal border: px and color  
+### Node Style
+- Background: **white**  
+- Border: **minimal**, no shadows  
+- Shape: **rounded rectangle (preferred)**  
 
+### Typography
+- **Inter**, 18 px  
 
-### Typography  
-- **Inter:** 18 px  
-
-### Style Guidance  
-- No drop shadows  
+### Style Guidance
 - No gradients  
-
-## 3.2 Feature Distribution
-
-## 3.3 Regression Plot
-
-## 3.4 Regression Plot
-
-## 3.5 Feature Importance
-
-## 3.6 Strength & Weakness Over Time
-
-## 3.7 Balance Sheet
-
-## 3.8 P&L
+- No drop shadows  
+- No 3D effects  
 
 ---
 
-# 4. Report Visualization
+## 3.3 Feature Distribution  
+(Define histogram bar colors, KDE line thickness, opacity rules.)
 
 ---
 
-# 5. Social Media Guidelines
+## 3.4 Regression Plot  
+(Define regression line color, scatter style, confidence band.)
 
-### Titles & Headings
-(Define title font sizes, placement rules, and line spacing here.)
+---
 
-### Body Text
-(Define body font usage, contrast requirements, and line height here.)
+## 3.5 Feature Importance  
+(Define color scale usage, label sizes, bar formatting.)
 
-### Logo Position
-(Define padding, safe-zone, corner placement, and size constraints.)
+---
+
+## 3.6 Strength & Weakness Over Time  
+(Define green/red scale mapping, trending line weights.)
+
+---
+
+## 3.7 Balance Sheet  
+(Define asset/liability color coding, bar style.)
+
+---
+
+## 3.8 P&L  
+(Define revenue/expense/profit palette, chart format rules.)
+
+---
+
+# 4. Report Visualization  
+(Define report typography, layout rules, table formatting, header hierarchy.)
+
+---
+
+# 5. Website Guidelines
+
+## 5.1 Website / Dashboard Font Sizes
+
+### Headings
+- H1: 40–48 px  
+- H2: 32–36 px  
+- H3: 24–28 px  
+
+### Body
+- Normal text: 16–18 px  
+- Small text: 14–15 px  
+
+### Charts
+- Chart title: 20–22 px  
+- Axis labels: 14–16 px  
+- Data labels: 14–16 px  
+- Legends: 14–16 px  
+
+### Ranking Tables
+- Header: 18 px  
+- Values: 16–18 px  
+- ECR highlight number: 20–22 px (Inter Medium, Tabular)
+
+---
+
+# 6. Social Media Guidelines
+
+### Titles & Headings  
+(Define title sizes, contrast rules, spacing.)
+
+### Body Text  
+(Define caption typography, spacing, color usage.)
+
+### Logo Position  
+(Define safe zones, padding, alignment, size constraints.)
 
 ---
 
