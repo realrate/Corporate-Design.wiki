@@ -163,6 +163,9 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
 - No drop shadows  
 - No 3D effects  
 
+**ECR Numbers**
+only keep number splitting
+
 ---
 
 ## 3.3 Feature Distribution  
@@ -221,6 +224,9 @@ CMYK:
 - No drop shadows  
 - No 3D effects  
 - Bars sorted in **descending order** of importance  
+
+**ECR Numbers**
+only keep number splitting
 
 ---
 
