@@ -7,14 +7,14 @@ This page defines all official RealRate corporate design standards for **company
 ## 1.1 Core Colors
 
 ### RealRate Light Blue
-![#3ebacd](https://placehold.co/15x15/3ebacd/3ebacd.png) `#3ebacd`  
-- RGB: 62, 186, 205  
-- CMYK: 70, 9, 0, 20  
+![#3dbacd](https://placehold.co/15x15/3dbacd/3dbacd.png) `#3dbacd`  
+- RGB: 61, 186, 205  
+- CMYK: 70, 0, 20, 0  
 
 ### RealRate Dark Blue
-![#01679b](https://placehold.co/15x15/01679b/01679b.png) `#01679b`  
-- RGB: 1, 103, 155  
-- CMYK: 99, 34, 0, 39  
+![#00679b](https://placehold.co/15x15/00679b/00679b.png) `#00679b`  
+- RGB: 0, 103, 155  
+- CMYK: 100, 50, 0, 20  
 
 ### RealRate Black
 ![#000000](https://placehold.co/15x15/000000/000000.png) `#000000`  
@@ -24,7 +24,7 @@ This page defines all official RealRate corporate design standards for **company
 ### RealRate Grey
 ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) `#afafaf`  
 - RGB: 175, 175, 175  
-- CMYK: 0, 0, 0, 31  
+- CMYK: 0, 0, 0, 40 
 
 ---
 
