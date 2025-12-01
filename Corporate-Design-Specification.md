@@ -59,7 +59,7 @@ https://drive.google.com/file/d/1mV6lcx7BLp_ccAgBK6foSyTkdkLuFzpw/view?usp=drive
 
 ![Primary Icon](https://github.com/realrate/Design/assets/76914289/00a4b24a-e396-482b-85e2-29e4a5f9c00f)
 
-![Arrow light blue white](https://github.com/realrate/Design/assets/76914289/82e06808-caed-4ba9-869c-4bf8896e1ecc)
+![Arrow light blue white](https://github.com/realrate/Design/assets/76914289/82e06808-caed-4ba9-869c-4bf8896e1ecc)  
 ![Arrow dark blue white](https://github.com/realrate/Design/assets/76914289/d2a35a0b-9154-4b46-95ab-8b4af2f63db7)
 
 ![RealRate Logo Horizontal](https://github.com/realrate/Design/assets/76914289/14893533-592c-43ea-906d-8246f1164569)
@@ -98,40 +98,36 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
 ## 3.2 Causal Graphs
 
 ### Edge Thickness
-- **Strong:** 2.0 px  
-- **Medium:** 1.5 px  
-- **Weak:** 1.0 px  
+- Strong: **13 px**  
+- Medium: **5 px**  
 
 ### Node Border Specifications
 
 **Border Thickness**
 - Standard node: **1.5 px**  
 - Highlighted node: **2.0 px**  
-- Weak/secondary node: **1.0 px**  
 
 **Border Color**
-- Standard border: `#afafaf` (RealRate Grey)  
-- Highlighted node: `#01679b` (RealRate Dark Blue)  
-- Positive node: `#7ACDA7` (Medium Positive)  
-- Negative node: `#E98A87` (Medium Negative)  
+- RealRate Black  
+  ![#000000](https://placehold.co/15x15/000000/000000.png) `#000000`  
 
 ### Color Scales
 
 **Positive Scale**
 - Strong Positive  
-  ![#7ACDA7](https://placehold.co/15x15/7ACDA7/7ACDA7.png) `#7ACDA7`  
+  ![#74c080](https://placehold.co/15x15/74c080/74c080.png) `#74c080`  
 - Light Positive  
-  ![#C4E8D6](https://placehold.co/15x15/C4E8D6/C4E8D6.png) `#C4E8D6`  
+  ![#cce3c4](https://placehold.co/15x15/cce3c4/cce3c4.png) `#cce3c4`  
 
 **Negative Scale**
 - Strong Negative  
-  ![#E98A87](https://placehold.co/15x15/E98A87/E98A87.png) `#E98A87`  
+  ![#e54b4b](https://placehold.co/15x15/e54b4b/e54b4b.png) `#e54b4b`  
 - Light Negative  
-  ![#F4C7C5](https://placehold.co/15x15/F4C7C5/F4C7C5.png) `#F4C7C5`  
+  ![#f09e9e](https://placehold.co/15x15/f09e9e/f09e9e.png) `#f09e9e`  
 
 **Neutral**
 - Neutral Grey  
-  ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) `#afafaf`  
+  ![#dcdada](https://placehold.co/15x15/dcdada/dcdada.png) `#dcdada`  
 
 ### Node Style
 - Background: **white**  
@@ -159,7 +155,36 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
 ---
 
 ## 3.5 Feature Importance  
-(Define color scale usage, label sizes, bar formatting.)
+
+Feature importance visualizations follow the **same minimal style as causal graphs**, but are restricted to **two colors** and **one standard edge thickness**.
+
+### Edge / Bar Outline Thickness
+- Standard edge or bar outline: **1.5 px** (single thickness for all elements)
+
+### Colors
+- **Primary / high importance:** RealRate Dark Blue  
+  ![#01679b](https://placehold.co/15x15/01679b/01679b.png) `#01679b`  
+- **Secondary / lower importance:** RealRate Grey  
+  ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) `#afafaf`  
+
+**Usage**
+- Top / key drivers: filled and/or outlined in RealRate Dark Blue.  
+- All other drivers: filled and/or outlined in RealRate Grey.  
+- No red/green positive–negative scale for this chart type.
+
+### Node / Bar Style
+- Background: **white**  
+- Border: **minimal**, no shadows  
+- Shape: rectangular or rounded-rectangle bars  
+
+### Typography
+- **Inter**, 16–18 px  
+
+### Style Guidance
+- No gradients  
+- No drop shadows  
+- No 3D effects  
+- Bars sorted in **descending order** of importance  
 
 ---
 
