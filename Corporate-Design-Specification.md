@@ -216,10 +216,16 @@ CMYK:
 ### Node border Outline Thickness
 - Standard edge or bar outline: **1.5 px** 
 
-### Edge (arrow) Thickness
-- Max: 13 px
-- Regular: 9 px
-- Min: 5 px
+### Edge (arrow) Specification
+**Thickness**
+- Max: **13 px**  
+- Medium: **9 px** 
+- Min: **5 px** 
+
+**Colors**
+- Max same as realrate dark blue
+- Medium same as realrate light blue
+- Min is same as realrate secondary grey
 
 ### Typography
 - **Inter**, 18 px  
