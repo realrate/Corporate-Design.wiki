@@ -117,38 +117,38 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
 **Border Color**
 - RealRate Black  
   ![#000000](https://placehold.co/15x15/000000/000000.png) `#000000`  
-RGB: 0, 0, 0
-CMYK: 0, 0, 0, 100
+- RGB: 0, 0, 0
+- CMYK: 0, 0, 0, 100
 
 ### Color Scales
 
 **Positive Scale**
 - Strong Positive  
   ![#74c080](https://placehold.co/15x15/74c080/74c080.png) `#74c080`  
-RGB: 
-CMYK:
+- RGB: 
+- CMYK:
 
 - Light Positive  
   ![#cce3c4](https://placehold.co/15x15/cce3c4/cce3c4.png) `#cce3c4`  
-RGB: 
-CMYK:
+- RGB: 
+- CMYK:
 
 **Negative Scale**
 - Strong Negative  
   ![#e54b4b](https://placehold.co/15x15/e54b4b/e54b4b.png) `#e54b4b`  
-RGB: 
-CMYK:
+- RGB: 
+- CMYK:
 
 - Light Negative  
   ![#f09e9e](https://placehold.co/15x15/f09e9e/f09e9e.png) `#f09e9e`  
-RGB: 
-CMYK:
+- RGB: 
+- CMYK:
 
 **Neutral**
 - RealRate Secondary Grey  
   ![#dcdada](https://placehold.co/15x15/dcdada/dcdada.png) `#dcdada`  
-RGB: 
-CMYK:
+- RGB: 
+- CMYK:
 
 ### Node Style
 - Background: **white**  
