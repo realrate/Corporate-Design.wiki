@@ -67,7 +67,7 @@ Inter is the default UI and body typeface for the entire RealRate ecosystem.
 
 ---
 
-# 2.2. Logo Specifications
+# 2.2 Logo Specifications
 
 ### Logo Font
 - **Yellix Bold**
@@ -105,13 +105,11 @@ https://drive.google.com/file/d/1mV6lcx7BLp_ccAgBK6foSyTkdkLuFzpw/view?usp=drive
 
 <img width="382" height="400" alt="RealRate_logo_vertical" src="https://github.com/user-attachments/assets/f5267fa5-7ae4-40b1-9530-f295700a19f1" />
 
-<img width="382" height="400" alt="RealRate_logo_vertical white" src="https://github.com/user-attachments/assets/34f48d87-a7e3-4056-b4cc-682605cbc52d" />
-
 ---
 
 # 3. Data Graphic Visualization Specification
 
-RealRate graphic 2qjhswaqwvisualizations follow a **minimal, data-focused, flat design**, with consistent line weights, color scales, and typography.
+RealRate graphic visualizations follow a **minimal, data-focused, flat design**, with consistent line weights, color scales, and typography.
 
 ### **Graphics Standards**
 
@@ -125,7 +123,6 @@ RealRate graphic 2qjhswaqwvisualizations follow a **minimal, data-focused, flat 
 ### Edge Thickness  
 - **Strong:**  
 - **Normal:**  
-
 
 ### Color Scales
 
@@ -145,8 +142,8 @@ RealRate graphic 2qjhswaqwvisualizations follow a **minimal, data-focused, flat 
   ![#F4C7C5](https://placehold.co/15x15/F4C7C5/F4C7C5.png) `#F4C7C5`  
   RGB 244,199,197 – CMYK 0,18,19,4  
 
-**No Impact scale:**  
-- Light Negative  
+**Neutral:**  
+- Neutral Grey
   ![#F4C7C5](https://placehold.co/15x15/F4C7C5/F4C7C5.png) `#F4C7C5`  
   RGB 244,199,197 – CMYK 0,18,19,4  
 
@@ -162,9 +159,27 @@ RealRate graphic 2qjhswaqwvisualizations follow a **minimal, data-focused, flat 
 - No drop shadows  
 - No gradients  
 
+## 3.2 Feature Distribution
+
+## 3.3 Regression Plot
+
+## 3.4 Regression Plot
+
+## 3.5 Feature Importance
+
+## 3.6 Strength & Weakness Over Time
+
+## 3.7 Balance Sheet
+
+## 3.8 P&L
+
 ---
 
-# 4. Social Media Guidelines
+# 4. Report Visualization
+
+---
+
+# 5. Social Media Guidelines
 
 ### Titles & Headings
 (Define title font sizes, placement rules, and line spacing here.)
