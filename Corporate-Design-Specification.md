@@ -108,23 +108,23 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
 
 **Positive Scale**
 - Strong Positive  
-  ![#76df75](https://placehold.co/15x15/76df75/76df75.png) `#76df75`  
+  ![#57b84b](https://placehold.co/15x15/57b84b/57b84b.png) `#57b84b`  
 - RGB: 
 - CMYK:
 
 - Light Positive  
-  ![#cce3c4](https://placehold.co/15x15/cce3c4/cce3c4.png) `#cce3c4`  
+  ![#9fd49f](https://placehold.co/15x15/#fd49f/9fd49f.png) `#9fd49f`  
 - RGB: 
 - CMYK:
 
 **Negative Scale**
 - Strong Negative  
-  ![#e54b4b](https://placehold.co/15x15/e54b4b/e54b4b.png) `#e54b4b`  
+  ![#e45648](https://placehold.co/15x15/#45648/#45648.png) `#e45648`  
 - RGB: 
 - CMYK:
 
 - Light Negative  
-  ![#f09e9e](https://placehold.co/15x15/f09e9e/f09e9e.png) `#f09e9e`  
+  ![#eb8f8f](https://placehold.co/15x15/eb8f8f/eb8f8f.png) `#eb8f8f`  
 - RGB: 
 - CMYK:
 
@@ -136,9 +136,9 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
 
 ### Edge (arrow) Specification
 **Thickness**
-- Max: **13 px**  
-- Medium: **9 px** 
-- Min: **5 px** 
+- Max: **28 px**  
+- Medium: **18 px** 
+- Min: **8 px** 
 
 **Colors**
 - Max same as either strong positive or negative, depending on node color
@@ -150,7 +150,7 @@ The max should be determined based on the largest absolute number percentages, t
 
 ### Border Specification
 **Thickness**
-- Standard node: **1.5 px**  
+- Standard node: **1 px**  
 
 **Border Color**
 - RealRate Black  
@@ -164,7 +164,7 @@ The max should be determined based on the largest absolute number percentages, t
 - Shape: **rounded rectangle**  
 
 ### Typography
-- **Inter**, 18 px  
+- **Inter**, 18 px, Black 
 
 ### Style Guidance
 - No gradients  
