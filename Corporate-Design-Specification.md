@@ -119,7 +119,7 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
 
 **Negative Scale**
 - Strong Negative  
-  ![#e45648](https://placehold.co/15x15/45648/45648.png) `#e45648`  
+  ![#e45648](https://placehold.co/15x15/e45648/e45648.png) `#e45648`  
 - RGB: 
 - CMYK:
 
