@@ -217,13 +217,13 @@ CMYK:
 - Shape: rounded rectangular or square 
 
 ### Node border Outline Thickness
-- Standard edge or bar outline: **1.5 px** 
+- Standard edge or bar outline: **1 px** 
 
 ### Edge (arrow) Specification
 **Thickness**
-- Max: **13 px**  
-- Medium: **9 px** 
-- Min: **5 px** 
+- Max: **28 px**  
+- Medium: **18 px** 
+- Min: **8 px** 
 
 **Colors**
 - Max same as realrate dark blue
@@ -234,7 +234,7 @@ CMYK:
 The max should be determined based on the largest absolute number percentages, the medium will be the mid range of the absolute value number percentages, and the min will follow the absolute value of the smallest number percentage.
 
 ### Typography
-- **Inter**, 18 px  
+- **Inter**, 18 px, black 
 
 ### Style Guidance
 - No gradients  
