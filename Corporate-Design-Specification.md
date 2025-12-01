@@ -1,4 +1,4 @@
-This page defines all official RealRate corporate design standards for **website**, **presentations**, **reports**, **graphs**, and **product dashboards**.
+This page defines all official RealRate corporate design standards for **website**, **social media**, **reports**, **graphs**, and **product dashboards**.
 
 ---
 
