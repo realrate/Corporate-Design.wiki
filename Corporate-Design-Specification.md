@@ -2,10 +2,18 @@ This page defines all official RealRate corporate design standards for **website
 
 ---
 
-# 1. Typography (Web & Screen)
+# 1. Typography 
 
 ### Web Font Family
-- **Inter** (primary web + UI font)
+- **Inter** — the primary RealRate font used across **all mediums**, including:
+  - Website & dashboards  
+  - Reports  
+  - Presentations (PPTX)  
+  - Product interfaces  
+  - Data visualizations  
+  - Tables and ranking outputs  
+
+Inter is the default UI and body typeface for the entire RealRate ecosystem.
 
 ---
 
