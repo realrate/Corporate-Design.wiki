@@ -71,8 +71,16 @@ This page defines all official RealRate corporate design standards for **website
 ### Logo Font
 - **Yellix Bold**
 
-### EPS Logo File
-- **RealRate_logo_CMYK.eps** (available from Holger)
+### Main Logo File
+White PNG [Download](https://drive.google.com/file/d/1fqwBUGbLgz8S0ObZ2Yxopx8tfmc7YVPr/view?usp=drive_link)
+
+Transparent BG [Download](https://drive.google.com/file/d/1QecrwHhDyvCMwEvQCtnbiHrF5Ekdd7ff/view?usp=drive_link)
+
+### Secondary Logo File
+White PNG [Download](https://drive.google.com/file/d/1wf2mctAUOfMH8gr_yLF19Ktr-Y1EKKqs/view?usp=drive_link)
+
+Transparent BG [Download](https://drive.google.com/file/d/1mV6lcx7BLp_ccAgBK6foSyTkdkLuFzpw/view?usp=drive_link)
+
 
 ### Brand Mark Images
 ![Primary Icon](https://github.com/realrate/Design/assets/76914289/00a4b24a-e396-482b-85e2-29e4a5f9c00f)
@@ -82,6 +90,9 @@ This page defines all official RealRate corporate design standards for **website
 
 ![RealRate Logo Horizontal](https://github.com/realrate/Design/assets/76914289/14893533-592c-43ea-906d-8246f1164569)
 
+! <img width="382" height="400" alt="RealRate_logo_vertical" src="https://github.com/user-attachments/assets/f5267fa5-7ae4-40b1-9530-f295700a19f1" />
+
+! <img width="382" height="400" alt="RealRate_logo_vertical white" src="https://github.com/user-attachments/assets/34f48d87-a7e3-4056-b4cc-682605cbc52d" />
 ---
 
 # 5. Visualization Color Scales
