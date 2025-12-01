@@ -145,6 +145,9 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
 - Medium same as either light positive or negative, depending on node color
 - Min is same as realrate secondary grey
 
+**How to determine edge thickness and color:**
+The max should be determined based on the largest absolute number percentages, the medium will be the mid range of the absolute value number percentages, and the min will follow the absolute value of the smallest number percentage.
+
 ### Border Specification
 **Thickness**
 - Standard node: **1.5 px**  
@@ -226,6 +229,9 @@ CMYK:
 - Max same as realrate dark blue
 - Medium same as realrate light blue
 - Min is same as realrate secondary grey
+
+**How to determine edge thickness and color:**
+The max should be determined based on the largest absolute number percentages, the medium will be the mid range of the absolute value number percentages, and the min will follow the absolute value of the smallest number percentage.
 
 ### Typography
 - **Inter**, 18 px  
