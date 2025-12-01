@@ -124,7 +124,7 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
 - CMYK:
 
 - Light Negative  
-  ![#eb8f8f](https://placehold.co/15x15/eb8f8f/eb8f8f.png) `#eb8f8f`  
+  ![#ffb39a](https://placehold.co/15x15/ffb39a/ffb39a.png) `#ffb39a`  
 - RGB: 
 - CMYK:
 
