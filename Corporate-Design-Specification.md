@@ -165,29 +165,14 @@ Transparent BG [Download](https://drive.google.com/file/d/1mV6lcx7BLp_ccAgBK6foS
 
 ---
 
-# 7. Presentation Typography (PPTX)
+# 7. Social Media Guidelines
 
 ### Titles & Headings
-- **Title slide:** 48–54 pt  
-- **Section headline:** 40–44 pt  
-- **Slide title:** 32–36 pt
+
 
 ### Body Text
-- **Main body:** 20–24 pt  
-- **Two-column body:** 18–20 pt  
-- **Footnotes:** 12–14 pt
 
-### Tables
-- **Header:** 20 pt  
-- **Body:** 18 pt  
-- **Dense tables:** 16 pt  
-- **Ranking highlight number:** 22 pt (Inter Medium, Tabular)
-
-### Charts
-- **Chart title:** 28–32 pt  
-- **Axis labels:** 16–18 pt  
-- **Data labels:** 16 pt  
-- **Legends:** 16–18 pt
+### Logo Position
 
 ---
 
