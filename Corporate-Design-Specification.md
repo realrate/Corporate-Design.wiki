@@ -2,6 +2,106 @@ This page defines all official RealRate corporate design standards for **company
 
 ---
 
+# Corporate Color Palette
+
+This page defines the official RealRate brand color system. It includes core colors, approved tints and shades, usage rules, accessibility guidance, and variants for charts, dashboards, reports, and social media.
+
+---
+
+# 1. Core Brand Colors
+
+RealRate uses four core colors. The logo uses the first three.
+
+| Role | Color | HEX | RGB |
+|------|--------|--------|----------------|
+| Primary Light Blue | ![#3DBACD](https://placehold.co/20x20/3DBACD/3DBACD.png) | `#3DBACD` | 61, 186, 205 |
+| Primary Dark Blue | ![#00679B](https://placehold.co/20x20/00679B/00679B.png) | `#00679B` | 0, 103, 155 |
+| Primary Black | ![#000000](https://placehold.co/20x20/000000/000000.png) | `#000000` | 0, 0, 0 |
+| Secondary Grey | ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) | `#AFAFAF` | 175, 175, 175 |
+
+---
+
+# 2. Color Usage Rules
+
+To ensure brand consistency and accessibility:
+
+- Designers must **only use the approved palette**.
+- No ad-hoc or manually created tints/shades.
+- Colors must not be modified beyond the variants listed below.
+- For charts: use defined color scales only.
+- For UI: use neutrals for layout, primaries for highlights, and black for typography.
+
+---
+
+# 3. Approved Variants: Tints and Shades
+
+Each primary color has **3 lighter tints** and **3 darker shades**, forming a 7-step palette. This system provides consistent design flexibility across reports, dashboards, and infographics.
+
+---
+
+## 3.1 Primary Light Blue (#3DBACD)
+
+### Tints
+- Tint +10%: `#76D6E3`
+- Tint +25%: `#A6E2EB`
+- Tint +40%: `#C7EEF3`
+
+### Base
+- RealRate Light Blue: `#3DBACD`
+
+### Shades
+- Shade –15%: `#34A2B3`
+- Shade –30%: `#2C8B9A`
+- Shade –45%: `#206D78`
+
+---
+
+## 3.2 Primary Dark Blue (#00679B)
+
+### Tints
+- Tint +10%: `#3389B1`
+- Tint +25%: `#66AACC`
+- Tint +40%: `#99CBE0`
+
+### Base
+- RealRate Dark Blue: `#00679B`
+
+### Shades
+- Shade –15%: `#005884`
+- Shade –30%: `#004A6E`
+- Shade –45%: `#003B57`
+
+---
+
+## 3.3 Primary Black (#000000)
+
+Black does not use shades (already fully dark). Only controlled tints permitted.
+
+### Tints
+- Tint +40%: `#4A4A4A`
+- Tint +60%: `#8A8A8A`
+
+### Base
+- `#000000`
+
+---
+
+## 3.4 Secondary Grey (#AFAFAF)
+
+Greys are used for UI, structure, and non-data elements.
+
+### Tints
+- `#D6D6D6`
+- `#E8E8E8`
+- `#F5F5F5`
+
+### Shades
+- `#8A8A8A`
+- `#6A6A6A`
+- `#4A4A4A`
+
+---
+
 # 1. Company Branding
 
 ## 1.1 Core Colors
