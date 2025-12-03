@@ -453,65 +453,85 @@ Arrow color must match the **effect direction**, not the node color.
 
 ---
 
-## 4.5 Feature Importance  
+## 4.5 Feature Importance Graph Specification
 
-### Colors
-- **High importance:** 
-![#00679b](https://placehold.co/15x15/00679b/00679b.png) `#00679b`  
-- RGB: 0, 103, 155  
-- CMYK: 100, 50, 0, 20  
+Feature Importance graphs indicate **High**, **Low**, and **Neutral** importance using **RealRate brand colors**.  
 
-- **Lower importance:** 
-![#3dbacd](https://placehold.co/15x15/3dbacd/3dbacd.png) `#3dbacd`  
-- RGB: 61, 186, 205  
-- CMYK: 70, 0, 20, 0 
+---
 
-- **Neutral:** 
-- RealRate Secondary Grey  
-  ![#dcdada](https://placehold.co/15x15/dcdada/dcdada.png) `#dcdada`  
-RGB: 
-CMYK:  
+## 4.5.1 Importance Color Scale (Nodes AND Arrows)
 
-**Usage**
-- Top drivers: filled in RealRate Dark Blue.  
-- Bottom drivers: filled in RealRate Light Blue.  
-- No effect: filled in RealRate Grey.  
-- No red/green positive–negative scale for this chart type.
+| Importance Level | Color | HEX | RGB | CMYK |
+|------------------|--------|--------|----------------|----------------|
+| **High Importance** | ![#00679B](https://placehold.co/20x20/00679B/00679B.png) | `#00679B` | 0, 103, 155 | 100, 34, 0, 39 |
+| **Low Importance** | ![#3DBACD](https://placehold.co/20x20/3DBACD/3DBACD.png) | `#3DBACD` | 61, 186, 205 | 70, 9, 0, 20 |
+| **Neutral Importance** | ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png) | `#D6D6D6` | 214, 214, 214 | 0, 0, 0, 16 |
 
-### Node / Bar Style
-- Background: **white**  
-- Border: **minimal**, no shadows  
-- Shape: rounded rectangular or square 
+**Rules:**
 
-### Node border Outline Thickness
-- Standard edge or bar outline: **1 px** 
+- Nodes and arrows use the **same** RealRate brand colors.  
 
-### Edge (arrow) Specification
-**Thickness**
-- Max: **28 px**  
-- Medium: **18 px** 
-- Min: **8 px** 
+---
 
-**Colors**
-- Max same as realrate dark blue
-- Medium same as realrate light blue
-- Min is same as realrate secondary grey
+## 4.5.2 Arrow Thickness Rules
 
-**How to determine edge thickness and color:**
-The max should be determined based on the largest absolute number percentages, the medium will be the mid range of the absolute value number percentages, and the min will follow the absolute value of the smallest number percentage.
+Same as causal graph:
 
-### Typography
-- **Inter**, 18 px, black 
+| Category | Thickness |
+|----------|-----------|
+| **Max Importance** | 28 px |
+| **Medium Importance** | 18 px |
+| **Low Importance** | 8 px |
 
-### Style Guidance
-- No gradients  
-- No drop shadows  
-- No 3D effects  
-- Bars sorted in **descending order** of importance  
+**Thickness assignment:**
+- Highest numeric importance → 28 px  
+- Middle values → 18 px  
+- Smallest values → 8 px  
 
-**ECR Numbers**
-only keep number splitting
+---
 
+## 4.5.3 Node Styling
+
+| Element | Specification |
+|--------|----------------|
+| Border | 1 px Black (`#000000`) |
+| Shape | Rounded rectangle |
+| Text | Inter, 18 px, Black |
+| Shadows | Not permitted |
+| Gradients | Not permitted |
+| 3D | Not permitted |
+| Layout | Nodes sorted in **descending** importance |
+
+---
+
+## 4.5.4 Labeling Rules
+
+### Node Text
+- Use **black** (`#000000`)  
+- Show feature names only  
+- Do **not** duplicate importance values inside nodes
+
+### Arrow Text
+- Show only the **importance value** (e.g.,`37%`)
+- Inter, 16 px, black
+
+---
+
+## 4.5.5 ECR Value Rules (Inherited from Causal Graph)
+
+- **Default:** Numeric values appear only on arrows  
+- **Exception:** If a node splits into multiple outgoing edges with different values  
+  → Show the **main value inside the node** + **child values on arrows**
+
+---
+
+## 4.5.6 Style Constraints
+
+- Background must remain **white** (`#FFFFFF`)  
+- Only RealRate brand colors + greys may be used  
+- No green/red positive-negative scale here (importance ≠ effect direction)  
+- Absolutely no shadows, gradients, bevels, or glows  
+- Fully flat, analytical RealRate style  
 ---
 
 ## 4.6 Strength & Weakness Over Time  
