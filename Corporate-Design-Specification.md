@@ -469,7 +469,7 @@ Feature Importance graphs indicate **High**, **Low**, and **Neutral** importance
 
 **Rules:**
 
-- Nodes and arrows use the **same** RealRate brand colors.  
+- Nodes and arrows use the RealRate secondary brand colors.  
 
 ---
 
