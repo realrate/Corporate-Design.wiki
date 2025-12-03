@@ -6,8 +6,6 @@ This page defines all official RealRate corporate design standards for **company
 
 This section defines the official RealRate brand color system. It includes core colors, approved tints and shades, usage rules, accessibility guidance, and variants for charts, dashboards, reports, and social media.
 
----
-
 ## 1.1 Core Brand Colors
 
 RealRate uses four core colors. The logo uses the first three.
@@ -166,8 +164,6 @@ https://drive.google.com/file/d/16mesD4foCsgdfQP35tEr1WT59J_8dag9/view?usp=drive
 Typography is a core part of the RealRate identity.  
 The RealRate system uses **one primary typeface** across all products, and **one approved fallback typeface** when the primary font cannot be loaded.
 
----
-
 ## 3.1 Primary Font — Manrope
 
 **Manrope** is the official RealRate typeface used across:
@@ -212,8 +208,6 @@ Use Open Sans **only** when Manrope cannot be technically loaded or embedded.
 
 ## 3.1 Typography Color Rules
 To ensure maximum readability, accessibility, and brand consistency, typography colors must follow the rules below.
-
----
 
 ### 3.1.1 Primary Text Color
 
