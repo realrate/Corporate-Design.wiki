@@ -324,78 +324,123 @@ This section defines the official RealRate color scales, edge (arrow) rules, and
 
 ---
  
+# 4.1 Causal Graph Design Specification
 
-## 4.1 Causal Graphs
+## 4.1.2 Background
 
-### Color Scales
+- Always use **white** `#FFFFFF` ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) as the graph background.
+- No gradients, no shadows, no textures, no tints.
 
-**Positive Scale**
-- Strong Positive  
-  ![#57b84b](https://placehold.co/15x15/57b84b/57b84b.png) `#57b84b`  
-- RGB: 
-- CMYK:
+---
 
-- Light Positive  
-  ![#9fd49f](https://placehold.co/15x15/9fd49f/9fd49f.png) `#9fd49f`  
-- RGB: 
-- CMYK:
+## 4.1.3 Pastel Node Colors (Effect-Based)
 
-**Negative Scale**
-- Strong Negative  
-  ![#e45648](https://placehold.co/15x15/e45648/e45648.png) `#e45648`  
-- RGB: 
-- CMYK:
+Nodes use pastel RealRate effect colors to remain readable and data-friendly.
 
-- Light Negative  
-  ![#ffb39a](https://placehold.co/15x15/ffb39a/ffb39a.png) `#ffb39a`  
-- RGB: 
-- CMYK:
+### **Positive Scale (Pastel)**
 
-**Neutral**
-- RealRate Secondary Grey  
-  ![#d6d6d6](https://placehold.co/15x15/d6d6d6/d6d6d6.png) `#d6d6d6`  
-- RGB: 
-- CMYK:
+| Meaning | Color | HEX | RGB |
+|---------|--------|--------|----------------|
+| Strong Positive | ![#A8DCA3](https://placehold.co/20x20/A8DCA3/A8DCA3.png) | `#A8DCA3` | 168, 220, 163 |
+| Light Positive | ![#D7EFD7](https://placehold.co/20x20/D7EFD7/D7EFD7.png) | `#D7EFD7` | 215, 239, 215 |
 
-### Edge (arrow) Specification
-**Thickness**
-- Max: **28 px**  
-- Medium: **18 px** 
-- Min: **8 px** 
+---
 
-**Colors**
-- Max same as either strong positive or negative, depending on node color
-- Medium same as either light positive or negative, depending on node color
-- Min is same as realrate secondary grey
+### **Negative Scale (Pastel)**
 
-**How to determine edge thickness and color:**
-The max should be determined based on the largest absolute number percentages, the medium will be the mid range of the absolute value number percentages, and the min will follow the absolute value of the smallest number percentage.
+| Meaning | Color | HEX | RGB |
+|---------|--------|--------|----------------|
+| Strong Negative | ![#F4A9A1](https://placehold.co/20x20/F4A9A1/F4A9A1.png) | `#F4A9A1` | 244, 169, 161 |
+| Light Negative | ![#FFE0D8](https://placehold.co/20x20/FFE0D8/FFE0D8.png) | `#FFE0D8` | 255, 224, 216 |
 
-### Border Specification
-**Thickness**
-- Standard node: **1 px**  
+---
 
-**Border Color**
-- RealRate Black  
-  ![#000000](https://placehold.co/15x15/000000/000000.png) `#000000`  
-- RGB: 0, 0, 0
-- CMYK: 0, 0, 0, 100
+### **Neutral**
 
-### Node Style
-- Background: **white**  
-- Border: **minimal**, no shadows  
-- Shape: **rounded rectangle**  
+| Meaning | Color | HEX | RGB |
+|---------|--------|--------|----------------|
+| Neutral Grey | ![#EFEFEF](https://placehold.co/20x20/EFEFEF/EFEFEF.png) | `#EFEFEF` | 239, 239, 239 |
 
-### Typography
-- **Inter**, 18 px, Black 
+---
 
-### Style Guidance
-- No gradients  
-- No drop shadows  
-- No 3D effects  
+## 4.1.4 Node Styling Rules
 
-**ECR Numbers**
-only keep number splitting
+| Element | Specification |
+|--------|----------------|
+| Shape | Rounded rectangle |
+| Border | 1 px solid RealRate Black |
+| Border Color | Black `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png)|
+| Typography | Inter, 18 px, Black |
+
+Nodes must remain clean, minimal, and highly readable.
+
+---
+
+## 4.1.5 ECR Value Placement
+
+### **Default Rule (No Redundancy)**
+
+- ECR values must be displayed **only on arrows**, not inside nodes.
+
+### **Exception Rule (Split Effects)**
+
+If one node produces multiple outgoing effects with different magnitudes:
+
+- The **main value** is shown **inside the node**, and  
+- Each **individual effect value** is shown **on its respective arrow**.
+
+This prevents losing clarity when one ECR value branches into multiple influences.
+
+---
+
+## 4.1.6 Edge (Arrow) Specification
+
+### **Edge Thickness (3 Sizes Only)**
+
+| Category | Thickness | Meaning |
+|----------|-----------|---------|
+| **Max** | **28 px** | Largest absolute effect |
+| **Medium** | **18 px** | Middle range |
+| **Min** | **8 px** | Smallest effects |
+
+### **How to Determine Edge Thickness**
+
+Let `e` = effect value  
+Let `ae` = abs(e)
+
+1. Identify the **maximum absolute effect** in the graph.  
+2. Assign:
+   - **Max thickness** → highest absolute effect  
+   - **Medium thickness** → mid-range effects  
+   - **Min thickness** → smallest effects  
+
+This ensures consistent visual hierarchy.
+
+---
+
+### 4.1.7 Edge Colors
+
+| Effect Type | Color | HEX | RGB |
+|-------------|--------|--------|----------------|
+| Strong Positive | ![#57B84B](https://placehold.co/20x20/57B84B/57B84B.png) | `#57B84B |
+| Light Positive | ![#9FD49F](https://placehold.co/20x20/9FD49F/9FD49F.png) | `#9FD49F` |
+| Strong Negative | ![#E45648](https://placehold.co/20x20/E45648/E45648.png) | `#E45648` |
+| Light Negative | ![#FFB39A](https://placehold.co/20x20/FFB39A/FFB39A.png) | `#FFB39A` |
+| Neutral | ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png) | `#D6D6D6` |
+
+Arrow color must match the **effect direction**, not the node color.
+
+---
+
+## 4.1.8 Arrow Labeling
+
+| Element | Specification |
+|---------|---------------|
+| Text | Effect percentage only (e.g., “+11.2%”) |
+| Color | Black `#000000` |
+| Font | Inter |
+| Size | 16 px |
+| Units | Only `%` is allowed |
 
 ---
 
