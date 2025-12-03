@@ -2,13 +2,13 @@ This page defines all official RealRate corporate design standards for **company
 
 ---
 
-# Corporate Color Palette
+# 1. Corporate Color Palette
 
-This page defines the official RealRate brand color system. It includes core colors, approved tints and shades, usage rules, accessibility guidance, and variants for charts, dashboards, reports, and social media.
+This section defines the official RealRate brand color system. It includes core colors, approved tints and shades, usage rules, accessibility guidance, and variants for charts, dashboards, reports, and social media.
 
 ---
 
-# 1. Core Brand Colors
+## 1.1 Core Brand Colors
 
 RealRate uses four core colors. The logo uses the first three.
 
@@ -21,11 +21,11 @@ RealRate uses four core colors. The logo uses the first three.
 
 ---
 
-# 2. Color Usage Rules
+## 1.2. Color Usage Rules
 
 To ensure brand consistency and accessibility:
 
-- Designers must **only use the approved palette**.
+- We must **only use the approved palette**.
 - No ad-hoc or manually created tints/shades.
 - Colors must not be modified beyond the variants listed below.
 - For charts: use defined color scales only.
@@ -33,110 +33,96 @@ To ensure brand consistency and accessibility:
 
 ---
 
-# 3. Approved Variants: Tints and Shades
+## 1.3 Approved Variants: Tints and Shades
 
 Each primary color has **3 lighter tints** and **3 darker shades**, forming a 7-step palette. This system provides consistent design flexibility across reports, dashboards, and infographics.
 
 ---
 
-## 3.1 Primary Light Blue (#3DBACD)
+### 1.3.1 Primary Light Blue (#3DBACD)
 
-### Tints
-- Tint +10%: `#76D6E3`
-- Tint +25%: `#A6E2EB`
-- Tint +40%: `#C7EEF3`
+### **Tints**
 
-### Base
-- RealRate Light Blue: `#3DBACD`
+| Variant | Color | HEX | RGB |
+|--------|--------|---------|----------------|
+| Tint 10% | ![#76D6E3](https://placehold.co/20x20/76D6E3/76D6E3.png) | `#76D6E3` | 118, 214, 227 |
+| Tint 25% | ![#A6E2EB](https://placehold.co/20x20/A6E2EB/A6E2EB.png) | `#A6E2EB` | 166, 226, 235 |
+| Tint 40% | ![#C7EEF3](https://placehold.co/20x20/C7EEF3/C7EEF3.png) | `#C7EEF3` | 199, 238, 243 |
 
-### Shades
-- Shade –15%: `#34A2B3`
-- Shade –30%: `#2C8B9A`
-- Shade –45%: `#206D78`
+### **Shades**
 
----
+| Variant | Color | HEX | RGB |
+|--------|--------|---------|----------------|
+| Shade 15% | ![#34A2B3](https://placehold.co/20x20/34A2B3/34A2B3.png) | `#34A2B3` | 52, 162, 179 |
+| Shade 30% | ![#2C8B9A](https://placehold.co/20x20/2C8B9A/2C8B9A.png) | `#2C8B9A` | 44, 139, 154 |
+| Shade 45% | ![#206D78](https://placehold.co/20x20/206D78/206D78.png) | `#206D78` | 32, 109, 120 |
 
-## 3.2 Primary Dark Blue (#00679B)
-
-### Tints
-- Tint +10%: `#3389B1`
-- Tint +25%: `#66AACC`
-- Tint +40%: `#99CBE0`
-
-### Base
-- RealRate Dark Blue: `#00679B`
-
-### Shades
-- Shade –15%: `#005884`
-- Shade –30%: `#004A6E`
-- Shade –45%: `#003B57`
 
 ---
 
-## 3.3 Primary Black (#000000)
+## 1.3.2 Primary Dark Blue (#00679B)
+
+### **Tints** 
+ 
+| Variant | Color | HEX | RGB |
+|--------|--------|---------|----------------|
+| Tint 10% | ![#3389B1](https://placehold.co/20x20/3389B1/3389B1.png) | `#3389B1` | 51, 137, 177 |
+| Tint 25% | ![#66AACC](https://placehold.co/20x20/66AACC/66AACC.png) | `#66AACC` | 102, 170, 204 |
+| Tint 40% | ![#99CBE0](https://placehold.co/20x20/99CBE0/99CBE0.png) | `#99CBE0` | 153, 203, 224 |
+
+### **Shades**
+
+| Variant | Color | HEX | RGB |
+|--------|--------|---------|----------------|
+| Shade 15% | ![#005884](https://placehold.co/20x20/005884/005884.png) | `#005884` | 0, 88, 132 |
+| Shade 30% | ![#004A6E](https://placehold.co/20x20/004A6E/004A6E.png) | `#004A6E` | 0, 74, 110 |
+| Shade 45% | ![#003B57](https://placehold.co/20x20/003B57/003B57.png) | `#003B57` | 0, 59, 87 |
+
+---
+
+## 1.3.3 Primary Black (#000000)
 
 Black does not use shades (already fully dark). Only controlled tints permitted.
 
-### Tints
-- Tint +40%: `#4A4A4A`
-- Tint +60%: `#8A8A8A`
+### **Tints**
 
-### Base
-- `#000000`
+| Variant | Color | HEX | RGB |
+|--------|--------|---------|----------------|
+| Tint 40% | ![#4A4A4A](https://placehold.co/20x20/4A4A4A/4A4A4A.png) | `#4A4A4A` | 74, 74, 74 |
+| Tint 60% | ![#8A8A8A](https://placehold.co/20x20/8A8A8A/8A8A8A.png) | `#8A8A8A` | 138, 138, 138 |
 
 ---
 
-## 3.4 Secondary Grey (#AFAFAF)
+## 1.3.4 Secondary Grey (#AFAFAF)
 
 Greys are used for UI, structure, and non-data elements.
 
-### Tints
-- `#D6D6D6`
-- `#E8E8E8`
-- `#F5F5F5`
+### **Tints**
 
-### Shades
-- `#8A8A8A`
-- `#6A6A6A`
-- `#4A4A4A`
+| Variant | Color | HEX | RGB |
+|--------|--------|---------|----------------|
+| Tint | ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png) | `#D6D6D6` | 214, 214, 214 |
+| Tint | ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png) | `#E8E8E8` | 232, 232, 232 |
+| Tint | ![#F5F5F5](https://placehold.co/20x20/F5F5F5/F5F5F5.png) | `#F5F5F5` | 245, 245, 245 | 
+
+### **Shades**
+
+| Variant | Color | HEX | RGB |
+|--------|--------|---------|----------------|
+| Shade | ![#8A8A8A](https://placehold.co/20x20/8A8A8A/8A8A8A.png) | `#8A8A8A` | 138, 138, 138 |
+| Shade | ![#6A6A6A](https://placehold.co/20x20/6A6A6A/6A6A6A.png) | `#6A6A6A` | 106, 106, 106 |
+| Shade | ![#4A4A4A](https://placehold.co/20x20/4A4A4A/4A4A4A.png) | `#4A4A4A` | 74, 74, 74 |
 
 ---
 
-# 1. Company Branding
-
-## 1.1 Core Colors
-
-### RealRate Light Blue
-![#3dbacd](https://placehold.co/15x15/3dbacd/3dbacd.png) `#3dbacd`  
-- RGB: 61, 186, 205  
-- CMYK: 70, 0, 20, 0  
-
-### RealRate Dark Blue
-![#00679b](https://placehold.co/15x15/00679b/00679b.png) `#00679b`  
-- RGB: 0, 103, 155  
-- CMYK: 100, 50, 0, 20  
-
-### RealRate Black
-![#000000](https://placehold.co/15x15/000000/000000.png) `#000000`  
-- RGB: 0, 0, 0  
-- CMYK: 0, 0, 0, 100  
-
-### RealRate Grey
-![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) `#afafaf`  
-- RGB: 175, 175, 175  
-- CMYK: 0, 0, 0, 40 
-
-## 1.2 Secondary Colors 
----
-
-## 1.3 Logo Specifications
+## 2. Logo Specifications
 
 ### Logo Font
 - **Yellix Bold**
 
 ---
 
-## 1.4 Main Logo Files
+## 2.1 Main Logo Files
 
 **White PNG**  
 https://drive.google.com/file/d/1fqwBUGbLgz8S0ObZ2Yxopx8tfmc7YVPr/view?usp=drive_link  
@@ -149,7 +135,7 @@ https://drive.google.com/file/d/1lBwaZVKMsRB-XZOpan4IBZBkfuH6wrQa/view?usp=drive
 
 ---
 
-## 1.5 Secondary Logo Files
+## 2.2 Secondary Logo Files
 
 **White PNG**  
 https://drive.google.com/file/d/1wf2mctAUOfMH8gr_yLF19Ktr-Y1EKKqs/view?usp=drive_link  
@@ -162,7 +148,7 @@ https://drive.google.com/file/d/16mesD4foCsgdfQP35tEr1WT59J_8dag9/view?usp=drive
 
 ---
 
-## 1.6 Brand Mark Images
+## 2.3 Brand Mark Images
 
 ![Primary Icon](https://github.com/realrate/Design/assets/76914289/00a4b24a-e396-482b-85e2-29e4a5f9c00f)
 
@@ -175,7 +161,7 @@ https://drive.google.com/file/d/16mesD4foCsgdfQP35tEr1WT59J_8dag9/view?usp=drive
 
 ---
 
-# 2. Typography (All Mediums)
+# 3. Typography (All Mediums)
 
 - **Inter** — the primary RealRate typeface used across:
   - Website & dashboards  
@@ -190,11 +176,11 @@ Inter is the default UI and body typeface for the entire RealRate ecosystem.
 
 ---
 
-# 3. Data Graphic Visualization Specification
+# 4. Data Graphic Visualization Specification
 
 RealRate graphics follow a **minimal, data-focused, flat design**, with consistent line weights, color scales, and typography.
 
-## 3.1 Global Graphics Standards
+## 4.1 Global Graphics Standards
 
 - Background: **white**  
 - Grid lines: **black**  
@@ -202,7 +188,7 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
 
 ---
 
-## 3.2 Causal Graphs
+## 4.2 Causal Graphs
 
 ### Color Scales
 
@@ -276,17 +262,17 @@ only keep number splitting
 
 ---
 
-## 3.3 Feature Distribution  
+## 4.3 Feature Distribution  
 (Define histogram bar colors, KDE line thickness, opacity rules.)
 
 ---
 
-## 3.4 Regression Plot  
+## 4.4 Regression Plot  
 (Define regression line color, scatter style, confidence band.)
 
 ---
 
-## 3.5 Feature Importance  
+## 4.5 Feature Importance  
 
 ### Colors
 - **High importance:** 
@@ -347,29 +333,29 @@ only keep number splitting
 
 ---
 
-## 3.6 Strength & Weakness Over Time  
+## 4.6 Strength & Weakness Over Time  
 (Define green/red scale mapping, trending line weights.)
 
 ---
 
-## 3.7 Balance Sheet  
+## 4.7 Balance Sheet  
 (Define asset/liability color coding, bar style.)
 
 ---
 
-## 3.8 P&L  
+## 4.8 P&L  
 (Define revenue/expense/profit palette, chart format rules.)
 
 ---
 
-# 4. Report Visualization  
+# 5. Report Visualization  
 (Define report typography, layout rules, table formatting, header hierarchy.)
 
 ---
 
-# 5. Website Guidelines
+# 6. Website Guidelines
 
-## 5.1 Website / Dashboard Font Sizes
+## 6.1 Website / Dashboard Font Sizes
 
 ### Headings
 - H1: 40–48 px  
@@ -393,7 +379,7 @@ only keep number splitting
 
 ---
 
-# 6. Social Media Guidelines
+# 7. Social Media Guidelines
 
 ### Titles & Headings  
 (Define title sizes, contrast rules, spacing.)
