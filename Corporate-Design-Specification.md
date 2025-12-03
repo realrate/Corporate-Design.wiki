@@ -17,8 +17,6 @@ RealRate uses four core colors. The logo uses the first three.
 | Primary Black | ![#000000](https://placehold.co/20x20/000000/000000.png) | `#000000` | 0, 0, 0 | 0, 0, 0, 100 |
 | Secondary Grey | ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) | `#AFAFAF` | 175, 175, 175 | 0, 0, 0, 31 |
 
----
-
 ## 1.2. Color Usage Rules
 
 To ensure brand consistency and accessibility:
@@ -30,13 +28,9 @@ To ensure brand consistency and accessibility:
 - For UI: use neutrals for layout, primaries for highlights, and black for typography.
 - White #FFFFFF ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) will be used as core functional color, like in data visualization, main content, and text when background is very dark.
 
----
-
 ## 1.3 Approved Variants: Tints and Shades
 
 Each primary color has **3 lighter tints** and **3 darker shades**, forming a 7-step palette. This system provides consistent design flexibility across reports, dashboards, and infographics.
-
----
 
 ### 1.3.1 Primary Light Blue (#3DBACD) ![#3DBACD](https://placehold.co/20x20/3DBACD/3DBACD.png)
 
@@ -56,8 +50,6 @@ Each primary color has **3 lighter tints** and **3 darker shades**, forming a 7-
 | Shade 30% | ![#2C8B9A](https://placehold.co/20x20/2C8B9A/2C8B9A.png) | `#2C8B9A` | 44, 139, 154 | 71, 10, 0, 40 |
 | Shade 45% | ![#206D78](https://placehold.co/20x20/206D78/206D78.png) | `#206D78` | 32, 109, 120 | 73, 9, 0, 53 |
 
----
-
 ## 1.3.2 Primary Dark Blue (#00679B) ![#00679B](https://placehold.co/20x20/00679B/00679B.png)
 
 ### **Tints**
@@ -76,8 +68,6 @@ Each primary color has **3 lighter tints** and **3 darker shades**, forming a 7-
 | Shade 30% | ![#004A6E](https://placehold.co/20x20/004A6E/004A6E.png) | `#004A6E` | 0, 74, 110 | 100, 33, 0, 57 |
 | Shade 45% | ![#003B57](https://placehold.co/20x20/003B57/003B57.png) | `#003B57` | 0, 59, 87 | 100, 32, 0, 66 |
 
----
-
 ## 1.3.3 Primary Black (#000000) ![#000000](https://placehold.co/20x20/000000/000000.png)
 
 Black does not use shades (already fully dark). Only controlled tints permitted.
@@ -88,8 +78,6 @@ Black does not use shades (already fully dark). Only controlled tints permitted.
 |--------|--------|---------|----------------|----------------|
 | Tint 40% | ![#4A4A4A](https://placehold.co/20x20/4A4A4A/4A4A4A.png) | `#4A4A4A` | 74, 74, 74 | 0, 0, 0, 71 |
 | Tint 60% | ![#8A8A8A](https://placehold.co/20x20/8A8A8A/8A8A8A.png) | `#8A8A8A` | 138, 138, 138 | 0, 0, 0, 46 |
-
----
 
 ## 1.3.4 Secondary Grey (#AFAFAF) ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png)
 
@@ -118,8 +106,6 @@ Greys are used for UI, structure, and non-data elements.
 ### 2.1 Logo Font
 - 
 
----
-
 ## 2.2 Main Logo Files
 
 **White PNG**  
@@ -131,8 +117,6 @@ https://drive.google.com/file/d/1QecrwHhDyvCMwEvQCtnbiHrF5Ekdd7ff/view?usp=drive
 **SVG**  
 https://drive.google.com/file/d/1lBwaZVKMsRB-XZOpan4IBZBkfuH6wrQa/view?usp=drive_link
 
----
-
 ## 2.3 Secondary Logo Files
 
 **White PNG**  
@@ -143,8 +127,6 @@ https://drive.google.com/file/d/1mV6lcx7BLp_ccAgBK6foSyTkdkLuFzpw/view?usp=drive
 
 **SVG** 
 https://drive.google.com/file/d/16mesD4foCsgdfQP35tEr1WT59J_8dag9/view?usp=drive_link
-
----
 
 ## 2.4 Brand Mark Images
 
@@ -182,8 +164,6 @@ It provides a clean, modern, highly readable typographic backbone across all Rea
 **Download:**  
 [manrope.2.zip](https://github.com/user-attachments/files/23910524/manrope.2.zip)
 
----
-
 ## 3.2 Fallback Font — Open Sans (Use Only When Manrope Fails)
 
 **Open Sans** is approved only as a **fallback typeface**, never as a primary brand font.
@@ -203,8 +183,6 @@ It provides a clean, modern, highly readable typographic backbone across all Rea
 
 **Rule:**  
 Use Open Sans **only** when Manrope cannot be technically loaded or embedded.
-
----
 
 ## 3.1 Typography Color Rules
 To ensure maximum readability, accessibility, and brand consistency, typography colors must follow the rules below.
@@ -227,8 +205,6 @@ Color: #000000 (Black) ![#000000](https://placehold.co/20x20/000000/000000.png)
 
 - UI labels and controls
 
----
-
 ### 3.1.2 Secondary Text Color
 
 Secondary Text / Subheadings / Supporting Information
@@ -245,8 +221,6 @@ Captions
 
 Metadata or supporting notes
 
----
-
 ### 3.1.3 Tertiary Text Color
 Muted / Low-Emphasis Text
 
@@ -261,8 +235,6 @@ Annotation text
 Disabled UI elements
 
 Low-priority information
-
----
 
 ### 3.1.4 Text on Light Backgrounds
 
@@ -283,8 +255,6 @@ Dark Grey #4A4A4A ![#4A4A4A](https://placehold.co/20x20/4A4A4A/4A4A4A.png) for s
 White text
 
 Medium grey text 
-
----
 
 ### 3.1.5 Text on Dark Backgrounds
 
@@ -310,8 +280,6 @@ Black text
 
 Mid-grey text
 (Contrast fails against dark brand colors)
-
----
 
 ### 3.1.6 Heading and Body Rules
 
@@ -348,8 +316,6 @@ On dark backgrounds: White text with underline
 # 4. Data Graphic Visualization Specification
 
 This section defines the official RealRate color scales, edge (arrow) rules, and node styling for all graphs and all analytical visualizations. RealRate graphics follow a **minimal, data-focused, flat design**, with consistent line weights, color scales, and typography.
-
----
  
 # 4.1 Causal Graph Design Specification
 
@@ -401,8 +367,6 @@ Nodes use pastel RealRate effect colors to remain readable and data-friendly.
 
 Nodes must remain clean, minimal, and highly readable.
 
----
-
 ## 4.1.5 ECR Value Placement
 
 ### **Default Rule (No Redundancy)**
@@ -417,8 +381,6 @@ If one node produces multiple outgoing effects with different magnitudes:
 - Each **individual effect value** is shown **on its respective arrow**.
 
 This prevents losing clarity when one ECR value branches into multiple influences.
-
----
 
 ## 4.1.6 Edge (Arrow) Specification
 
@@ -443,8 +405,6 @@ Let `ae` = abs(e)
 
 This ensures consistent visual hierarchy.
 
----
-
 ### 4.1.7 Edge Colors
 
 | Effect Type | Edge Color (Pastel) | HEX | RGB | CMYK |
@@ -456,8 +416,6 @@ This ensures consistent visual hierarchy.
 | Neutral Grey | ![#EFEFEF](https://placehold.co/20x20/EFEFEF/EFEFEF.png) | `#EFEFEF` | 239, 239, 239 | 0, 0, 0, 6 |
 
 Arrow color must match the **effect direction**, not the node color.
-
----
 
 ## 4.1.8 Arrow Labeling
 
@@ -471,21 +429,21 @@ Arrow color must match the **effect direction**, not the node color.
 
 ---
 
-## 4.3 Feature Distribution  
+## 4.2 Feature Distribution  
 (Define histogram bar colors, KDE line thickness, opacity rules.)
 
 ---
 
-## 4.4 Regression Plot  
+## 4.3 Regression Plot  
 (Define regression line color, scatter style, confidence band.)
 
 ---
 
-## 4.5 Feature Importance Graph Specification
+## 4.4 Feature Importance Graph Specification
 
 Feature Importance graphs indicate **High**, **Low**, and **Neutral** importance using **RealRate brand colors**.  
 
-### 4.5.1 Importance Color Scale (Nodes AND Arrows)
+### 4.4.1 Importance Color Scale (Nodes AND Arrows)
 
 | Importance Level | Color | HEX | RGB | CMYK |
 |------------------|--------|--------|----------------|----------------|
@@ -497,9 +455,7 @@ Feature Importance graphs indicate **High**, **Low**, and **Neutral** importance
 
 - Nodes and arrows use the RealRate secondary brand colors.  
 
----
-
-### 4.5.2 Arrow Thickness Rules
+### 4.4.2 Arrow Thickness Rules
 
 Same as causal graph:
 
@@ -514,9 +470,7 @@ Same as causal graph:
 - Middle values → 18 px  
 - Smallest values → 8 px  
 
----
-
-### 4.5.3 Node Styling
+### 4.4.3 Node Styling
 
 | Element | Specification |
 |--------|----------------|
@@ -528,9 +482,7 @@ Same as causal graph:
 | 3D | Not permitted |
 | Layout | Nodes sorted in **descending** importance |
 
----
-
-### 4.5.4 Labeling Rules
+### 4.4.4 Labeling Rules
 
 ### Node Text
 - Use **black** (`#000000`)  
@@ -541,36 +493,33 @@ Same as causal graph:
 - Show only the **importance value** (e.g.,`37%`)
 - Manrope, 16 px, black
 
----
-
-### 4.5.5 ECR Value Rules (Inherited from Causal Graph)
+### 4.4.5 ECR Value Rules (Inherited from Causal Graph)
 
 - **Default:** Numeric values appear only on arrows  
 - **Exception:** If a node splits into multiple outgoing edges with different values  
   → Show the **main value inside the node** + **child values on arrows**
 
----
-
-### 4.5.6 Style Constraints
+### 4.4.6 Style Constraints
 
 - Background must remain **white** (`#FFFFFF`)  
 - Only RealRate brand colors + greys may be used  
 - No green/red positive-negative scale here (importance ≠ effect direction)  
 - Absolutely no shadows, gradients, bevels, or glows  
-- Fully flat, analytical RealRate style  
+- Fully flat, analytical RealRate style 
+ 
 ---
 
-## 4.6 Strength & Weakness Over Time  
+## 4.5 Strength & Weakness Over Time  
 (Define green/red scale mapping, trending line weights.)
 
 ---
 
-## 4.7 Balance Sheet  
+## 4.6 Balance Sheet  
 (Define asset/liability color coding, bar style.)
 
 ---
 
-## 4.8 P&L  
+## 4.7 P&L  
 (Define revenue/expense/profit palette, chart format rules.)
 
 ---
