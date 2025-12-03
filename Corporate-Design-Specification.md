@@ -155,7 +155,7 @@ https://drive.google.com/file/d/16mesD4foCsgdfQP35tEr1WT59J_8dag9/view?usp=drive
 
 ![RealRate Logo Horizontal](https://github.com/realrate/Design/assets/76914289/14893533-592c-43ea-906d-8246f1164569)
 
-<img width="382" height="400" alt="RealRate_logo_vertical" src="https://github.com/user-attachments/assets/f5267fa5-7ae4-40b1-9530-f295700a19f1" />
+<img width="382" height="400" alt="RealRate_logo_vertical" src="https://github.com/user-attachments/assets/6fc5ee38-6abe-4e06-8f46-115b1a3ac5e2" />
 
 ---
 
