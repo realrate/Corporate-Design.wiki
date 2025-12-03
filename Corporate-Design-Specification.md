@@ -30,7 +30,7 @@ To ensure brand consistency and accessibility:
 - Colors must not be modified beyond the variants listed below.
 - For charts: use defined color scales only.
 - For UI: use neutrals for layout, primaries for highlights, and black for typography.
-- White #FFFFFF ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) will be used as core functional color, like in data visualization, main content, and text as accent color or when background is very dark.
+- White #FFFFFF ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) will be used as core functional color, like in data visualization, main content, and text when background is very dark.
 
 ---
 
@@ -174,6 +174,147 @@ https://drive.google.com/file/d/16mesD4foCsgdfQP35tEr1WT59J_8dag9/view?usp=drive
   - Social media  
 
 Inter is the default UI and body typeface for the entire RealRate ecosystem.
+
+---
+
+## 3.1 Typography Color Rules
+To ensure maximum readability, accessibility, and brand consistency, typography colors must follow the rules below.
+
+---
+
+### 3.1.1 Primary Text Color
+
+Primary Text (Body, Paragraphs, Standard Labels)
+
+Color: #000000 (Black) ![#000000](https://placehold.co/20x20/000000/000000.png)
+
+**Usage:**
+
+- All main text
+
+- Long-form content
+
+- Data explanations
+
+- Reports & articles
+
+- UI labels and controls
+
+---
+
+### 3.1.2 Secondary Text Color
+
+Secondary Text / Subheadings / Supporting Information
+
+Color: #4A4A4A (Dark Grey) ![#4A4A4A](https://placehold.co/20x20/4A4A4A/4A4A4A.png)
+
+**Usage:**
+
+Subtitles
+
+Secondary labels
+
+Captions
+
+Metadata or supporting notes
+
+---
+
+### 3.1.3 Tertiary Text Color
+Muted / Low-Emphasis Text
+
+Color: #6A6A6A ![#6A6A6A](https://placehold.co/20x20/6A6A6A/6A6A6A.png)
+
+**Usage:**
+
+Footnotes
+
+Annotation text
+
+Disabled UI elements
+
+Low-priority information
+
+---
+
+### 3.1.4 Text on Light Backgrounds
+
+**Allowed Backgrounds:**
+
+White #FFFFFF 
+
+Light Grey #F5F5F5 ![#F5F5F5](https://placehold.co/20x20/F5F5F5/F5F5F5.png), #E8E8E8 ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png), #D6D6D6 ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png)
+
+**Required Text Color:**
+
+Black #000000 ![#000000](https://placehold.co/20x20/000000/000000.png)
+
+Dark Grey #4A4A4A ![#4A4A4A](https://placehold.co/20x20/4A4A4A/4A4A4A.png) for secondary text
+
+**Not allowed:**
+
+White text
+
+Medium grey text 
+
+---
+
+### 3.1.5 Text on Dark Backgrounds
+
+**Allowed Dark Backgrounds:**
+
+Dark Blue #00679B ![#00679B](https://placehold.co/20x20/00679B/00679B.png) 
+
+Dark Blue Shades #005884 ![#005884](https://placehold.co/20x20/005884/005884.png), #004A6E ![#004A6E](https://placehold.co/20x20/004A6E/004A6E.png), #003B57 ![#003B57](https://placehold.co/20x20/003B57/003B57.png)
+
+Black #000000 (only for inverted sections)
+
+Dark Grey #4A4A4A ![#4A4A4A](https://placehold.co/20x20/4A4A4A/4A4A4A.png) (for UI components)
+
+**Required Text Color:**
+
+White #FFFFFF (primary)
+
+Light Grey #F5F5F5 ![#F5F5F5](https://placehold.co/20x20/F5F5F5/F5F5F5.png) (optional secondary)
+
+**Do NOT use:**
+
+Black text
+
+Mid-grey text
+(Contrast fails against dark brand colors)
+
+---
+
+### 3.1.6 Heading and Body Rules
+
+**Headings (H1–H3)**
+
+Color: Black #000000
+
+On dark backgrounds: White #FFFFFF
+
+Font: Inter, bold or semibold
+
+Purpose: Provide strong visual hierarchy
+
+**Body Text**
+
+Color: Black #000000
+
+On dark backgrounds: White #FFFFFF
+
+Font: Inter, regular
+
+Size: 16–18 px (web), 10–12 pt (print)
+
+**Links**
+
+Color: Dark Blue #00679B ![#005884](https://placehold.co/20x20/005884/005884.png)
+
+Hover: darker shade (#004A6E) ![#005884](https://placehold.co/20x20/005884/005884.png)
+
+On dark backgrounds: White text with underline
 
 ---
 
