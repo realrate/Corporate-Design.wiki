@@ -457,8 +457,6 @@ Arrow color must match the **effect direction**, not the node color.
 
 Feature Importance graphs indicate **High**, **Low**, and **Neutral** importance using **RealRate brand colors**.  
 
----
-
 ## 4.5.1 Importance Color Scale (Nodes AND Arrows)
 
 | Importance Level | Color | HEX | RGB | CMYK |
