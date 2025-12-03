@@ -39,7 +39,7 @@ Each primary color has **3 lighter tints** and **3 darker shades**, forming a 7-
 
 ---
 
-### 1.3.1 Primary Light Blue (#3DBACD)
+### 1.3.1 Primary Light Blue (#3DBACD) ![#3DBACD](https://placehold.co/20x20/3DBACD/3DBACD.png)
 
 ### **Tints**
 
@@ -60,7 +60,7 @@ Each primary color has **3 lighter tints** and **3 darker shades**, forming a 7-
 
 ---
 
-## 1.3.2 Primary Dark Blue (#00679B)
+## 1.3.2 Primary Dark Blue (#00679B) ![#00679B](https://placehold.co/20x20/00679B/00679B.png)
 
 ### **Tints** 
  
@@ -80,7 +80,7 @@ Each primary color has **3 lighter tints** and **3 darker shades**, forming a 7-
 
 ---
 
-## 1.3.3 Primary Black (#000000)
+## 1.3.3 Primary Black (#000000) ![#000000](https://placehold.co/20x20/000000/000000.png)
 
 Black does not use shades (already fully dark). Only controlled tints permitted.
 
@@ -93,7 +93,7 @@ Black does not use shades (already fully dark). Only controlled tints permitted.
 
 ---
 
-## 1.3.4 Secondary Grey (#AFAFAF)
+## 1.3.4 Secondary Grey (#AFAFAF) ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png)
 
 Greys are used for UI, structure, and non-data elements.
 
