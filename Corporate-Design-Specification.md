@@ -320,17 +320,12 @@ On dark backgrounds: White text with underline
 
 # 4. Data Graphic Visualization Specification
 
-RealRate graphics follow a **minimal, data-focused, flat design**, with consistent line weights, color scales, and typography.
-
-## 4.1 Global Graphics Standards
-
-- Background: **white**  
-- Grid lines: **black**  
-- Style: **flat, minimal, data-centric**  
+This section defines the official RealRate color scales, edge (arrow) rules, and node styling for all graphs and all analytical visualizations. RealRate graphics follow a **minimal, data-focused, flat design**, with consistent line weights, color scales, and typography.
 
 ---
+ 
 
-## 4.2 Causal Graphs
+## 4.1 Causal Graphs
 
 ### Color Scales
 
