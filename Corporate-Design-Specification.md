@@ -163,7 +163,7 @@ https://drive.google.com/file/d/16mesD4foCsgdfQP35tEr1WT59J_8dag9/view?usp=drive
 
 # 3. Typography (All Mediums)
 
-- **Inter** — the primary RealRate typeface used across:
+- **Manrope** — the primary RealRate typeface used across:
   - Website & dashboards  
   - Reports  
   - Presentations (PPTX)  
@@ -172,7 +172,7 @@ https://drive.google.com/file/d/16mesD4foCsgdfQP35tEr1WT59J_8dag9/view?usp=drive
   - Tables and ranking outputs  
   - Social media  
 
-Inter is the default UI and body typeface for the entire RealRate ecosystem.
+Manrope is the default UI and body typeface for the entire RealRate ecosystem.
 
 ---
 
@@ -293,7 +293,7 @@ Color: Black #000000
 
 On dark backgrounds: White #FFFFFF
 
-Font: Inter, bold or semibold
+Font: Manrope, bold or semibold
 
 Purpose: Provide strong visual hierarchy
 
@@ -303,7 +303,7 @@ Color: Black #000000
 
 On dark backgrounds: White #FFFFFF
 
-Font: Inter, regular
+Font: Manrope, regular
 
 Size: 16–18 px (web), 10–12 pt (print)
 
@@ -369,7 +369,7 @@ Nodes use pastel RealRate effect colors to remain readable and data-friendly.
 | Shape | Rounded rectangle |
 | Border | 1 px solid RealRate Black |
 | Border Color | Black `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png)|
-| Typography | Inter, 18 px, Black |
+| Typography | Manrope, 18 px, Black |
 
 Nodes must remain clean, minimal, and highly readable.
 
@@ -437,7 +437,7 @@ Arrow color must match the **effect direction**, not the node color.
 |---------|---------------|
 | Text | Effect percentage only (e.g., “+11.2%”) |
 | Color | Black `#000000` |
-| Font | Inter |
+| Font | Manrope |
 | Size | 16 px |
 | Units | Only `%` is allowed |
 
@@ -494,7 +494,7 @@ Same as causal graph:
 |--------|----------------|
 | Border | 1 px Black (`#000000`) |
 | Shape | Rounded rectangle |
-| Text | Inter, 18 px, Black |
+| Text | Manrope, 18 px, Black |
 | Shadows | Not permitted |
 | Gradients | Not permitted |
 | 3D | Not permitted |
@@ -511,7 +511,7 @@ Same as causal graph:
 
 ### Arrow Text
 - Show only the **importance value** (e.g.,`37%`)
-- Inter, 16 px, black
+- Manrope, 16 px, black
 
 ---
 
