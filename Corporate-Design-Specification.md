@@ -463,9 +463,9 @@ Feature Importance graphs indicate **High**, **Low**, and **Neutral** importance
 
 | Importance Level | Color | HEX | RGB | CMYK |
 |------------------|--------|--------|----------------|----------------|
-| **High Importance** | ![#00679B](https://placehold.co/20x20/00679B/00679B.png) | `#00679B` | 0, 103, 155 | 100, 34, 0, 39 |
-| **Low Importance** | ![#3DBACD](https://placehold.co/20x20/3DBACD/3DBACD.png) | `#3DBACD` | 61, 186, 205 | 70, 9, 0, 20 |
-| **Neutral Importance** | ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png) | `#D6D6D6` | 214, 214, 214 | 0, 0, 0, 16 |
+| **High Importance** | ![#3389B1](https://placehold.co/20x20/3389B1/3389B1.png) | `#3389B1` |
+| **Low Importance** | ![#A6E2EB](https://placehold.co/20x20/A6E2EB/A6E2EB.png) | `#A6E2EB` |
+| **Neutral Importance** | ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png) | `#D6D6D6` |
 
 **Rules:**
 
