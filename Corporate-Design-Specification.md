@@ -163,19 +163,50 @@ https://drive.google.com/file/d/16mesD4foCsgdfQP35tEr1WT59J_8dag9/view?usp=drive
 
 # 3. Typography (All Mediums)
 
-- **Manrope** — the primary RealRate typeface used across:
-  - Website & dashboards  
-  - Reports  
-  - Presentations (PPTX)  
-  - Product interfaces  
-  - Data visualizations  
-  - Tables and ranking outputs  
-  - Social media  
+Typography is a core part of the RealRate identity.  
+The RealRate system uses **one primary typeface** across all products, and **one approved fallback typeface** when the primary font cannot be loaded.
 
-Manrope is the default UI and body typeface for the entire RealRate ecosystem.
+---
 
-You can download here 
-[manrope 2.zip](https://github.com/user-attachments/files/23910484/manrope.2.zip)
+## 3.1 Primary Font — Manrope
+
+**Manrope** is the official RealRate typeface used across:
+
+- Website & dashboards  
+- Reports and PDFs  
+- Presentations (PPTX)  
+- Product interfaces  
+- Data visualizations  
+- Tables and ranking outputs  
+- Social media graphics  
+
+Manrope is the **default UI and body typeface** for the entire RealRate ecosystem.  
+It provides a clean, modern, highly readable typographic backbone across all RealRate products.
+
+**Download:**  
+[manrope.2.zip](https://github.com/user-attachments/files/23910524/manrope.2.zip)
+
+---
+
+## 3.2 Fallback Font — Open Sans (Use Only When Manrope Fails)
+
+**Open Sans** is approved only as a **fallback typeface**, never as a primary brand font.
+
+### When Open Sans is permitted:
+
+- When a browser or platform cannot load Manrope  
+- When embedding Manrope in third-party tools fails (e.g., Tableau, Power BI, auto-generated PDFs, D3 servers)  
+- When rendering exports that do not support variable fonts  
+- When email clients or system restrictions block custom webfonts  
+
+### Not permitted:
+
+- As the main typeface on website, dashboards, reports, presentations  
+- As the default font in marketing materials  
+- As a substitute in branded content where Manrope is available  
+
+**Rule:**  
+Use Open Sans **only** when Manrope cannot be technically loaded or embedded.
 
 ---
 
