@@ -457,7 +457,7 @@ Arrow color must match the **effect direction**, not the node color.
 
 Feature Importance graphs indicate **High**, **Low**, and **Neutral** importance using **RealRate brand colors**.  
 
-## 4.5.1 Importance Color Scale (Nodes AND Arrows)
+### 4.5.1 Importance Color Scale (Nodes AND Arrows)
 
 | Importance Level | Color | HEX | RGB | CMYK |
 |------------------|--------|--------|----------------|----------------|
@@ -471,7 +471,7 @@ Feature Importance graphs indicate **High**, **Low**, and **Neutral** importance
 
 ---
 
-## 4.5.2 Arrow Thickness Rules
+### 4.5.2 Arrow Thickness Rules
 
 Same as causal graph:
 
@@ -488,7 +488,7 @@ Same as causal graph:
 
 ---
 
-## 4.5.3 Node Styling
+### 4.5.3 Node Styling
 
 | Element | Specification |
 |--------|----------------|
@@ -502,7 +502,7 @@ Same as causal graph:
 
 ---
 
-## 4.5.4 Labeling Rules
+### 4.5.4 Labeling Rules
 
 ### Node Text
 - Use **black** (`#000000`)  
@@ -515,7 +515,7 @@ Same as causal graph:
 
 ---
 
-## 4.5.5 ECR Value Rules (Inherited from Causal Graph)
+### 4.5.5 ECR Value Rules (Inherited from Causal Graph)
 
 - **Default:** Numeric values appear only on arrows  
 - **Exception:** If a node splits into multiple outgoing edges with different values  
@@ -523,7 +523,7 @@ Same as causal graph:
 
 ---
 
-## 4.5.6 Style Constraints
+### 4.5.6 Style Constraints
 
 - Background must remain **white** (`#FFFFFF`)  
 - Only RealRate brand colors + greys may be used  
