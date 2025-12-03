@@ -30,6 +30,7 @@ To ensure brand consistency and accessibility:
 - Colors must not be modified beyond the variants listed below.
 - For charts: use defined color scales only.
 - For UI: use neutrals for layout, primaries for highlights, and black for typography.
+- White #FFFFFF ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) will be used as core functional color, like in data visualization, main content, and text when background is dark.
 
 ---
 
