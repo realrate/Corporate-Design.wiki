@@ -118,7 +118,7 @@ Greys are used for UI, structure, and non-data elements.
 ## 2. Logo Specifications
 
 ### 2.1 Logo Font
-- **Yellix Bold**
+- 
 
 ---
 
@@ -173,6 +173,9 @@ https://drive.google.com/file/d/16mesD4foCsgdfQP35tEr1WT59J_8dag9/view?usp=drive
   - Social media  
 
 Manrope is the default UI and body typeface for the entire RealRate ecosystem.
+
+You can download here 
+[manrope 2.zip](https://github.com/user-attachments/files/23910484/manrope.2.zip)
 
 ---
 
