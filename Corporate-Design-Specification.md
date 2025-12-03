@@ -574,7 +574,7 @@ Same as causal graph:
 ### Ranking Tables
 - Header: 18 px  
 - Values: 16–18 px  
-- ECR highlight number: 20–22 px (Inter Medium, Tabular)
+- ECR highlight number: 20–22 px (Manrope Medium, Tabular)
 
 ---
 
