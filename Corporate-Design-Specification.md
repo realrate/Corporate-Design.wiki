@@ -421,11 +421,11 @@ This ensures consistent visual hierarchy.
 
 | Effect Type | Edge Color (Pastel) | HEX | RGB | CMYK |
 |-------------|----------------------|--------|----------------|----------------|
-| Strong Positive | ![#8FCC8B](https://placehold.co/20x20/8FCC8B/8FCC8B.png) | `#8FCC8B` | 143, 204, 139 | 30, 0, 32, 20 |
-| Light Positive | ![#C6E6C6](https://placehold.co/20x20/C6E6C6/C6E6C6.png) | `#C6E6C6` | 198, 230, 198 | 14, 0, 14, 10 |
-| Strong Negative | ![#EFAFA7](https://placehold.co/20x20/EFAFA7/EFAFA7.png) | `#EFAFA7` | 239, 175, 167 | 0, 27, 30, 6 |
-| Light Negative | ![#F9D6CE](https://placehold.co/20x20/F9D6CE/F9D6CE.png) | `#F9D6CE` | 249, 214, 206 | 0, 14, 17, 2 |
-| Neutral | ![#DCDCDC](https://placehold.co/20x20/DCDCDC/DCDCDC.png) | `#DCDCDC` | 220, 220, 220 | 0, 0, 0, 14 |
+| Strong Positive | ![#A8DCA3](https://placehold.co/20x20/A8DCA3/A8DCA3.png) | `#A8DCA3` | 168, 220, 163 | 24, 0, 26, 14 |
+| Light Positive | ![#D7EFD7](https://placehold.co/20x20/D7EFD7/D7EFD7.png) | `#D7EFD7` | 215, 239, 215 | 10, 0, 10, 6 |
+| Strong Negative | ![#F4A9A1](https://placehold.co/20x20/F4A9A1/F4A9A1.png) | `#F4A9A1` | 244, 169, 161 | 0, 31, 34, 4 |
+| Light Negative | ![#FFE0D8](https://placehold.co/20x20/FFE0D8/FFE0D8.png) | `#FFE0D8` | 255, 224, 216 | 0, 12, 15, 0 |
+| Neutral Grey | ![#EFEFEF](https://placehold.co/20x20/EFEFEF/EFEFEF.png) | `#EFEFEF` | 239, 239, 239 | 0, 0, 0, 6 |
 
 Arrow color must match the **effect direction**, not the node color.
 
