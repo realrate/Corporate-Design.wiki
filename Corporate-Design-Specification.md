@@ -117,12 +117,12 @@ Greys are used for UI, structure, and non-data elements.
 
 ## 2. Logo Specifications
 
-### Logo Font
+### 2.1 Logo Font
 - **Yellix Bold**
 
 ---
 
-## 2.1 Main Logo Files
+## 2.2 Main Logo Files
 
 **White PNG**  
 https://drive.google.com/file/d/1fqwBUGbLgz8S0ObZ2Yxopx8tfmc7YVPr/view?usp=drive_link  
@@ -135,7 +135,7 @@ https://drive.google.com/file/d/1lBwaZVKMsRB-XZOpan4IBZBkfuH6wrQa/view?usp=drive
 
 ---
 
-## 2.2 Secondary Logo Files
+## 2.3 Secondary Logo Files
 
 **White PNG**  
 https://drive.google.com/file/d/1wf2mctAUOfMH8gr_yLF19Ktr-Y1EKKqs/view?usp=drive_link  
@@ -148,7 +148,7 @@ https://drive.google.com/file/d/16mesD4foCsgdfQP35tEr1WT59J_8dag9/view?usp=drive
 
 ---
 
-## 2.3 Brand Mark Images
+## 2.4 Brand Mark Images
 
 ![Primary Icon](https://github.com/realrate/Design/assets/76914289/00a4b24a-e396-482b-85e2-29e4a5f9c00f)
 
