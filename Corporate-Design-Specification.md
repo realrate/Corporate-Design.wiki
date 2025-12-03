@@ -12,12 +12,12 @@ This section defines the official RealRate brand color system. It includes core 
 
 RealRate uses four core colors. The logo uses the first three.
 
-| Role | Color | HEX | RGB |
-|------|--------|--------|----------------|
-| Primary Light Blue | ![#3DBACD](https://placehold.co/20x20/3DBACD/3DBACD.png) | `#3DBACD` | 61, 186, 205 |
-| Primary Dark Blue | ![#00679B](https://placehold.co/20x20/00679B/00679B.png) | `#00679B` | 0, 103, 155 |
-| Primary Black | ![#000000](https://placehold.co/20x20/000000/000000.png) | `#000000` | 0, 0, 0 |
-| Secondary Grey | ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) | `#AFAFAF` | 175, 175, 175 |
+| Role | Color | HEX | RGB | CMYK |
+|------|--------|--------|----------------|----------------|
+| Primary Light Blue | ![#3DBACD](https://placehold.co/20x20/3DBACD/3DBACD.png) | `#3DBACD` | 61, 186, 205 | 70, 9, 0, 20 |
+| Primary Dark Blue | ![#00679B](https://placehold.co/20x20/00679B/00679B.png) | `#00679B` | 0, 103, 155 | 100, 34, 0, 39 |
+| Primary Black | ![#000000](https://placehold.co/20x20/000000/000000.png) | `#000000` | 0, 0, 0 | 0, 0, 0, 100 |
+| Secondary Grey | ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) | `#AFAFAF` | 175, 175, 175 | 0, 0, 0, 31 |
 
 ---
 
@@ -44,40 +44,39 @@ Each primary color has **3 lighter tints** and **3 darker shades**, forming a 7-
 
 ### **Tints**
 
-| Variant | Color | HEX | RGB |
-|--------|--------|---------|----------------|
-| Tint 10% | ![#76D6E3](https://placehold.co/20x20/76D6E3/76D6E3.png) | `#76D6E3` | 118, 214, 227 |
-| Tint 25% | ![#A6E2EB](https://placehold.co/20x20/A6E2EB/A6E2EB.png) | `#A6E2EB` | 166, 226, 235 |
-| Tint 40% | ![#C7EEF3](https://placehold.co/20x20/C7EEF3/C7EEF3.png) | `#C7EEF3` | 199, 238, 243 |
+| Variant | Color | HEX | RGB | CMYK |
+|--------|--------|---------|----------------|----------------|
+| Tint 10% | ![#76D6E3](https://placehold.co/20x20/76D6E3/76D6E3.png) | `#76D6E3` | 118, 214, 227 | 48, 6, 0, 11 |
+| Tint 25% | ![#A6E2EB](https://placehold.co/20x20/A6E2EB/A6E2EB.png) | `#A6E2EB` | 166, 226, 235 | 29, 4, 0, 8 |
+| Tint 40% | ![#C7EEF3](https://placehold.co/20x20/C7EEF3/C7EEF3.png) | `#C7EEF3` | 199, 238, 243 | 18, 2, 0, 5 |
 
 ### **Shades**
 
-| Variant | Color | HEX | RGB |
-|--------|--------|---------|----------------|
-| Shade 15% | ![#34A2B3](https://placehold.co/20x20/34A2B3/34A2B3.png) | `#34A2B3` | 52, 162, 179 |
-| Shade 30% | ![#2C8B9A](https://placehold.co/20x20/2C8B9A/2C8B9A.png) | `#2C8B9A` | 44, 139, 154 |
-| Shade 45% | ![#206D78](https://placehold.co/20x20/206D78/206D78.png) | `#206D78` | 32, 109, 120 |
-
+| Variant | Color | HEX | RGB | CMYK |
+|--------|--------|---------|----------------|----------------|
+| Shade 15% | ![#34A2B3](https://placehold.co/20x20/34A2B3/34A2B3.png) | `#34A2B3` | 52, 162, 179 | 71, 9, 0, 30 |
+| Shade 30% | ![#2C8B9A](https://placehold.co/20x20/2C8B9A/2C8B9A.png) | `#2C8B9A` | 44, 139, 154 | 71, 10, 0, 40 |
+| Shade 45% | ![#206D78](https://placehold.co/20x20/206D78/206D78.png) | `#206D78` | 32, 109, 120 | 73, 9, 0, 53 |
 
 ---
 
 ## 1.3.2 Primary Dark Blue (#00679B) ![#00679B](https://placehold.co/20x20/00679B/00679B.png)
 
-### **Tints** 
- 
-| Variant | Color | HEX | RGB |
-|--------|--------|---------|----------------|
-| Tint 10% | ![#3389B1](https://placehold.co/20x20/3389B1/3389B1.png) | `#3389B1` | 51, 137, 177 |
-| Tint 25% | ![#66AACC](https://placehold.co/20x20/66AACC/66AACC.png) | `#66AACC` | 102, 170, 204 |
-| Tint 40% | ![#99CBE0](https://placehold.co/20x20/99CBE0/99CBE0.png) | `#99CBE0` | 153, 203, 224 |
+### **Tints**
+
+| Variant | Color | HEX | RGB | CMYK |
+|--------|--------|---------|----------------|----------------|
+| Tint 10% | ![#3389B1](https://placehold.co/20x20/3389B1/3389B1.png) | `#3389B1` | 51, 137, 177 | 71, 23, 0, 31 |
+| Tint 25% | ![#66AACC](https://placehold.co/20x20/66AACC/66AACC.png) | `#66AACC` | 102, 170, 204 | 50, 17, 0, 20 |
+| Tint 40% | ![#99CBE0](https://placehold.co/20x20/99CBE0/99CBE0.png) | `#99CBE0` | 153, 203, 224 | 32, 9, 0, 12 |
 
 ### **Shades**
 
-| Variant | Color | HEX | RGB |
-|--------|--------|---------|----------------|
-| Shade 15% | ![#005884](https://placehold.co/20x20/005884/005884.png) | `#005884` | 0, 88, 132 |
-| Shade 30% | ![#004A6E](https://placehold.co/20x20/004A6E/004A6E.png) | `#004A6E` | 0, 74, 110 |
-| Shade 45% | ![#003B57](https://placehold.co/20x20/003B57/003B57.png) | `#003B57` | 0, 59, 87 |
+| Variant | Color | HEX | RGB | CMYK |
+|--------|--------|---------|----------------|----------------|
+| Shade 15% | ![#005884](https://placehold.co/20x20/005884/005884.png) | `#005884` | 0, 88, 132 | 100, 33, 0, 48 |
+| Shade 30% | ![#004A6E](https://placehold.co/20x20/004A6E/004A6E.png) | `#004A6E` | 0, 74, 110 | 100, 33, 0, 57 |
+| Shade 45% | ![#003B57](https://placehold.co/20x20/003B57/003B57.png) | `#003B57` | 0, 59, 87 | 100, 32, 0, 66 |
 
 ---
 
@@ -87,10 +86,10 @@ Black does not use shades (already fully dark). Only controlled tints permitted.
 
 ### **Tints**
 
-| Variant | Color | HEX | RGB |
-|--------|--------|---------|----------------|
-| Tint 40% | ![#4A4A4A](https://placehold.co/20x20/4A4A4A/4A4A4A.png) | `#4A4A4A` | 74, 74, 74 |
-| Tint 60% | ![#8A8A8A](https://placehold.co/20x20/8A8A8A/8A8A8A.png) | `#8A8A8A` | 138, 138, 138 |
+| Variant | Color | HEX | RGB | CMYK |
+|--------|--------|---------|----------------|----------------|
+| Tint 40% | ![#4A4A4A](https://placehold.co/20x20/4A4A4A/4A4A4A.png) | `#4A4A4A` | 74, 74, 74 | 0, 0, 0, 71 |
+| Tint 60% | ![#8A8A8A](https://placehold.co/20x20/8A8A8A/8A8A8A.png) | `#8A8A8A` | 138, 138, 138 | 0, 0, 0, 46 |
 
 ---
 
@@ -100,19 +99,19 @@ Greys are used for UI, structure, and non-data elements.
 
 ### **Tints**
 
-| Variant | Color | HEX | RGB |
-|--------|--------|---------|----------------|
-| Tint | ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png) | `#D6D6D6` | 214, 214, 214 |
-| Tint | ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png) | `#E8E8E8` | 232, 232, 232 |
-| Tint | ![#F5F5F5](https://placehold.co/20x20/F5F5F5/F5F5F5.png) | `#F5F5F5` | 245, 245, 245 | 
+| Variant | Color | HEX | RGB | CMYK |
+|--------|--------|---------|----------------|----------------|
+| Tint | ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png) | `#D6D6D6` | 214, 214, 214 | 0, 0, 0, 16 |
+| Tint | ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png) | `#E8E8E8` | 232, 232, 232 | 0, 0, 0, 9 |
+| Tint | ![#F5F5F5](https://placehold.co/20x20/F5F5F5/F5F5F5.png) | `#F5F5F5` | 245, 245, 245 | 0, 0, 0, 4 |
 
 ### **Shades**
 
-| Variant | Color | HEX | RGB |
-|--------|--------|---------|----------------|
-| Shade | ![#8A8A8A](https://placehold.co/20x20/8A8A8A/8A8A8A.png) | `#8A8A8A` | 138, 138, 138 |
-| Shade | ![#6A6A6A](https://placehold.co/20x20/6A6A6A/6A6A6A.png) | `#6A6A6A` | 106, 106, 106 |
-| Shade | ![#4A4A4A](https://placehold.co/20x20/4A4A4A/4A4A4A.png) | `#4A4A4A` | 74, 74, 74 |
+| Variant | Color | HEX | RGB | CMYK |
+|--------|--------|---------|----------------|----------------|
+| Shade | ![#8A8A8A](https://placehold.co/20x20/8A8A8A/8A8A8A.png) | `#8A8A8A` | 138, 138, 138 | 0, 0, 0, 46 |
+| Shade | ![#6A6A6A](https://placehold.co/20x20/6A6A6A/6A6A6A.png) | `#6A6A6A` | 106, 106, 106 | 0, 0, 0, 58 |
+| Shade | ![#4A4A4A](https://placehold.co/20x20/4A4A4A/4A4A4A.png) | `#4A4A4A` | 74, 74, 74 | 0, 0, 0, 71 |
 
 ---
 
@@ -339,27 +338,27 @@ Nodes use pastel RealRate effect colors to remain readable and data-friendly.
 
 ### **Positive Scale (Pastel)**
 
-| Meaning | Color | HEX | RGB |
-|---------|--------|--------|----------------|
-| Strong Positive | ![#A8DCA3](https://placehold.co/20x20/A8DCA3/A8DCA3.png) | `#A8DCA3` | 168, 220, 163 |
-| Light Positive | ![#D7EFD7](https://placehold.co/20x20/D7EFD7/D7EFD7.png) | `#D7EFD7` | 215, 239, 215 |
+| Meaning | Color | HEX | RGB | CMYK |
+|---------|--------|--------|----------------|----------------|
+| Strong Positive | ![#A8DCA3](https://placehold.co/20x20/A8DCA3/A8DCA3.png) | `#A8DCA3` | 168, 220, 163 | 24, 0, 26, 14 |
+| Light Positive | ![#D7EFD7](https://placehold.co/20x20/D7EFD7/D7EFD7.png) | `#D7EFD7` | 215, 239, 215 | 10, 0, 10, 6 |
 
 ---
 
 ### **Negative Scale (Pastel)**
 
-| Meaning | Color | HEX | RGB |
-|---------|--------|--------|----------------|
-| Strong Negative | ![#F4A9A1](https://placehold.co/20x20/F4A9A1/F4A9A1.png) | `#F4A9A1` | 244, 169, 161 |
-| Light Negative | ![#FFE0D8](https://placehold.co/20x20/FFE0D8/FFE0D8.png) | `#FFE0D8` | 255, 224, 216 |
+| Meaning | Color | HEX | RGB | CMYK |
+|---------|--------|--------|----------------|----------------|
+| Strong Negative | ![#F4A9A1](https://placehold.co/20x20/F4A9A1/F4A9A1.png) | `#F4A9A1` | 244, 169, 161 | 0, 31, 34, 4 |
+| Light Negative | ![#FFE0D8](https://placehold.co/20x20/FFE0D8/FFE0D8.png) | `#FFE0D8` | 255, 224, 216 | 0, 12, 15, 0 |
 
 ---
 
 ### **Neutral**
 
-| Meaning | Color | HEX | RGB |
-|---------|--------|--------|----------------|
-| Neutral Grey | ![#EFEFEF](https://placehold.co/20x20/EFEFEF/EFEFEF.png) | `#EFEFEF` | 239, 239, 239 |
+| Meaning | Color | HEX | RGB | CMYK |
+|---------|--------|--------|----------------|----------------|
+| Neutral Grey | ![#EFEFEF](https://placehold.co/20x20/EFEFEF/EFEFEF.png) | `#EFEFEF` | 239, 239, 239 | 0, 0, 0, 6 |
 
 ---
 
@@ -420,13 +419,13 @@ This ensures consistent visual hierarchy.
 
 ### 4.1.7 Edge Colors
 
-| Effect Type | Color | HEX | RGB |
-|-------------|--------|--------|----------------|
-| Strong Positive | ![#57B84B](https://placehold.co/20x20/57B84B/57B84B.png) | `#57B84B |
-| Light Positive | ![#9FD49F](https://placehold.co/20x20/9FD49F/9FD49F.png) | `#9FD49F` |
-| Strong Negative | ![#E45648](https://placehold.co/20x20/E45648/E45648.png) | `#E45648` |
-| Light Negative | ![#FFB39A](https://placehold.co/20x20/FFB39A/FFB39A.png) | `#FFB39A` |
-| Neutral | ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png) | `#D6D6D6` |
+| Effect Type | Edge Color (Pastel) | HEX | RGB | CMYK |
+|-------------|----------------------|--------|----------------|----------------|
+| Strong Positive | ![#8FCC8B](https://placehold.co/20x20/8FCC8B/8FCC8B.png) | `#8FCC8B` | 143, 204, 139 | 30, 0, 32, 20 |
+| Light Positive | ![#C6E6C6](https://placehold.co/20x20/C6E6C6/C6E6C6.png) | `#C6E6C6` | 198, 230, 198 | 14, 0, 14, 10 |
+| Strong Negative | ![#EFAFA7](https://placehold.co/20x20/EFAFA7/EFAFA7.png) | `#EFAFA7` | 239, 175, 167 | 0, 27, 30, 6 |
+| Light Negative | ![#F9D6CE](https://placehold.co/20x20/F9D6CE/F9D6CE.png) | `#F9D6CE` | 249, 214, 206 | 0, 14, 17, 2 |
+| Neutral | ![#DCDCDC](https://placehold.co/20x20/DCDCDC/DCDCDC.png) | `#DCDCDC` | 220, 220, 220 | 0, 0, 0, 14 |
 
 Arrow color must match the **effect direction**, not the node color.
 
