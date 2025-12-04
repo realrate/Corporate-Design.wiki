@@ -103,10 +103,7 @@ Greys are used for UI, structure, and non-data elements.
 
 ## 2. Logo Specifications
 
-### 2.1 Logo Font
-- 
-
-## 2.2 Main Logo Files
+## 2.1 Main Logo Files
 
 **White PNG**  
 https://drive.google.com/file/d/1fqwBUGbLgz8S0ObZ2Yxopx8tfmc7YVPr/view?usp=drive_link  
@@ -117,7 +114,7 @@ https://drive.google.com/file/d/1QecrwHhDyvCMwEvQCtnbiHrF5Ekdd7ff/view?usp=drive
 **SVG**  
 https://drive.google.com/file/d/1lBwaZVKMsRB-XZOpan4IBZBkfuH6wrQa/view?usp=drive_link
 
-## 2.3 Secondary Logo Files
+## 2.2 Secondary Logo Files
 
 **White PNG**  
 https://drive.google.com/file/d/1wf2mctAUOfMH8gr_yLF19Ktr-Y1EKKqs/view?usp=drive_link  
@@ -128,7 +125,7 @@ https://drive.google.com/file/d/1mV6lcx7BLp_ccAgBK6foSyTkdkLuFzpw/view?usp=drive
 **SVG** 
 https://drive.google.com/file/d/16mesD4foCsgdfQP35tEr1WT59J_8dag9/view?usp=drive_link
 
-## 2.4 Brand Mark Images
+## 2.3 Brand Mark Images
 
 ![Primary Icon](https://github.com/realrate/Design/assets/76914289/00a4b24a-e396-482b-85e2-29e4a5f9c00f)
 
@@ -326,15 +323,15 @@ This section defines the official RealRate color scales, edge (arrow) rules, and
 
 ---
 
-## 4.1.3 Pastel Node Colors (Effect-Based)
+## 4.1.3 Node Colors (Effect-Based)
 
-Nodes use pastel RealRate effect colors to remain readable and data-friendly.
+Nodes use RealRate effect colors to remain readable and data-friendly.
 
-### **Positive Scale (Pastel)**
+### **Positive Scale**
 
 | Meaning | Color | HEX | RGB | CMYK |
 |---------|--------|--------|----------------|----------------|
-| Strong Positive | ![#A8DCA3](https://placehold.co/20x20/A8DCA3/A8DCA3.png) | `#A8DCA3` | 168, 220, 163 | 24, 0, 26, 14 |
+| Strong Positive | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) | `#86CC82` | 168, 220, 163 | 24, 0, 26, 14 |
 | Light Positive | ![#D7EFD7](https://placehold.co/20x20/D7EFD7/D7EFD7.png) | `#D7EFD7` | 215, 239, 215 | 10, 0, 10, 6 |
 
 ---
@@ -343,7 +340,7 @@ Nodes use pastel RealRate effect colors to remain readable and data-friendly.
 
 | Meaning | Color | HEX | RGB | CMYK |
 |---------|--------|--------|----------------|----------------|
-| Strong Negative | ![#F4A9A1](https://placehold.co/20x20/F4A9A1/F4A9A1.png) | `#F4A9A1` | 244, 169, 161 | 0, 31, 34, 4 |
+| Strong Negative | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) | `#F08F82` | 244, 169, 161 | 0, 31, 34, 4 |
 | Light Negative | ![#FFE0D8](https://placehold.co/20x20/FFE0D8/FFE0D8.png) | `#FFE0D8` | 255, 224, 216 | 0, 12, 15, 0 |
 
 ---
