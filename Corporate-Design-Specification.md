@@ -336,7 +336,7 @@ Nodes use RealRate effect colors to remain readable and data-friendly.
 
 ---
 
-### **Negative Scale (Pastel)**
+### **Negative Scale**
 
 | Meaning | Color | HEX | RGB | CMYK |
 |---------|--------|--------|----------------|----------------|
