@@ -349,7 +349,7 @@ Nodes use RealRate effect colors to remain readable and data-friendly.
 
 | Meaning | Color | HEX | RGB | CMYK |
 |---------|--------|--------|----------------|----------------|
-| Neutral Grey | ![#EFEFEF](https://placehold.co/20x20/EFEFEF/EFEFEF.png) | `#EFEFEF` | 239, 239, 239 | 0, 0, 0, 6 |
+| Neutral Grey | ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png) | `#D6D6D6` | 239, 239, 239 | 0, 0, 0, 6 |
 
 ---
 
@@ -385,9 +385,9 @@ This prevents losing clarity when one ECR value branches into multiple influence
 
 | Category | Thickness | Meaning |
 |----------|-----------|---------|
-| **Max** | **28 px** | Largest absolute effect |
-| **Medium** | **18 px** | Middle range |
-| **Min** | **8 px** | Smallest effects |
+| **Max** | **18 px** | Largest absolute effect |
+| **Medium** | **10 px** | Middle range |
+| **Min** | **6 px** | Smallest effects |
 
 ### **How to Determine Edge Thickness**
 
@@ -404,13 +404,13 @@ This ensures consistent visual hierarchy.
 
 ### 4.1.7 Edge Colors
 
-| Effect Type | Edge Color (Pastel) | HEX | RGB | CMYK |
+| Effect Type | Edge Color | HEX | RGB | CMYK |
 |-------------|----------------------|--------|----------------|----------------|
-| Strong Positive | ![#A8DCA3](https://placehold.co/20x20/A8DCA3/A8DCA3.png) | `#A8DCA3` | 168, 220, 163 | 24, 0, 26, 14 |
+| Strong Positive | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) | `#86CC82` | 168, 220, 163 | 24, 0, 26, 14 |
 | Light Positive | ![#D7EFD7](https://placehold.co/20x20/D7EFD7/D7EFD7.png) | `#D7EFD7` | 215, 239, 215 | 10, 0, 10, 6 |
-| Strong Negative | ![#F4A9A1](https://placehold.co/20x20/F4A9A1/F4A9A1.png) | `#F4A9A1` | 244, 169, 161 | 0, 31, 34, 4 |
+| Strong Negative | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) | `#F08F82` | 244, 169, 161 | 0, 31, 34, 4 |
 | Light Negative | ![#FFE0D8](https://placehold.co/20x20/FFE0D8/FFE0D8.png) | `#FFE0D8` | 255, 224, 216 | 0, 12, 15, 0 |
-| Neutral Grey | ![#EFEFEF](https://placehold.co/20x20/EFEFEF/EFEFEF.png) | `#EFEFEF` | 239, 239, 239 | 0, 0, 0, 6 |
+| Neutral Grey | ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png) | `#D6D6D6` | 239, 239, 239 | 0, 0, 0, 6 |
 
 Arrow color must match the **effect direction**, not the node color.
 
@@ -458,14 +458,14 @@ Same as causal graph:
 
 | Category | Thickness |
 |----------|-----------|
-| **Max Importance** | 28 px |
-| **Medium Importance** | 18 px |
-| **Low Importance** | 8 px |
+| **Max Importance** | 18 px |
+| **Medium Importance** | 10 px |
+| **Low Importance** | 6 px |
 
 **Thickness assignment:**
-- Highest numeric importance → 28 px  
-- Middle values → 18 px  
-- Smallest values → 8 px  
+- Highest numeric importance → 18 px  
+- Middle values → 10 px  
+- Smallest values → 6 px  
 
 ### 4.4.3 Node Styling
 
