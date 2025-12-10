@@ -426,8 +426,30 @@ Arrow color must match the **effect direction**, not the node color.
 
 ---
 
-## 4.2 Feature Distribution  
-(Define histogram bar colors, KDE line thickness, opacity rules.)
+## 4.2 Feature Distribution 
+ 
+4.2.1 Background
+
+Always use white #FFFFFF
+
+No gradients, textures, shadows, or colored backgrounds
+
+The distribution plot must remain clean and analytical
+
+4.2.2 Histogram Bar Colors
+
+Histogram bars represent empirical feature distributions. 
+
+Standard Distribution (Most Common Case)
+
+Bars: RealRate Light Blue #3DBACD
+
+Bar Edge:
+
+Color: Black #000000
+
+Thickness: 1 px
+
 
 ---
 
