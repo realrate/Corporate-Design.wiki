@@ -321,8 +321,6 @@ This section defines the official RealRate color scales, edge (arrow) rules, and
 - Always use **white** `#FFFFFF` ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) as the graph background.
 - No gradients, no shadows, no textures, no tints.
 
----
-
 ## 4.1.3 Node Colors (Effect-Based)
 
 Nodes use RealRate effect colors to remain readable and data-friendly.
@@ -334,8 +332,6 @@ Nodes use RealRate effect colors to remain readable and data-friendly.
 | Strong Positive | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) | `#86CC82` | 168, 220, 163 | 24, 0, 26, 14 |
 | Light Positive | ![#D7EFD7](https://placehold.co/20x20/D7EFD7/D7EFD7.png) | `#D7EFD7` | 215, 239, 215 | 10, 0, 10, 6 |
 
----
-
 ### **Negative Scale**
 
 | Meaning | Color | HEX | RGB | CMYK |
@@ -343,15 +339,11 @@ Nodes use RealRate effect colors to remain readable and data-friendly.
 | Strong Negative | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) | `#F08F82` | 244, 169, 161 | 0, 31, 34, 4 |
 | Light Negative | ![#FFE0D8](https://placehold.co/20x20/FFE0D8/FFE0D8.png) | `#FFE0D8` | 255, 224, 216 | 0, 12, 15, 0 |
 
----
-
 ### **Neutral**
 
 | Meaning | Color | HEX | RGB | CMYK |
 |---------|--------|--------|----------------|----------------|
 | Neutral Grey | ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png) | `#D6D6D6` | 239, 239, 239 | 0, 0, 0, 6 |
-
----
 
 ## 4.1.4 Node Styling Rules
 
