@@ -607,6 +607,15 @@ Legend entries must represent the **exact** color and thickness of both lines.
 
 Gridlines must align with major ticks. 
 
+### 4.3.9 Legend
+- Font: Manrope, **black** `#000000`  
+  ![#000000](https://placehold.co/20x20/000000/000000.png)
+- Background: **transparent** 
+  ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png)
+- Border: Optional 1 px grey `#AFAFAF`  
+  ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png)
+- Line samples must match the exact plot color and thickness
+
 ---
 
 # 4.4 Feature Importance Graph Specification
