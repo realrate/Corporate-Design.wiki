@@ -476,6 +476,33 @@ Arrow color must match the **effect direction**, not the node color.
 | Outer Frame        | Allowed         | **No**                                                                 | RealRate charts must remain open & minimal |
 | Background         | Color           | ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) `#FFFFFF`    | White background always |
 
+### 4.2.5 Typography for Numbers, Labels, and Titles
+
+#### **Font Family**
+- **Manrope** (primary RealRate typeface)  
+
+#### **Text Color**
+- **Black `#000000`** for all text  
+
+#### **Axis Tick Labels (Numbers)**
+- Font: **Manrope**  
+- Size: **12–14 px**  
+- Color: **Black `#000000`**  
+- Weight: Regular  
+- Rotation: Avoid unless necessary  
+
+#### **Axis Labels (X and Y Titles)**
+- Font: **Manrope**  
+- Size: **14–16 px**  
+- Color: **Black `#000000`**  
+- Weight: Regular or Medium  
+
+#### **Chart Title**
+- Font: **Manrope**  
+- Size: **20–22 px**  
+- Color: **Black `#000000`**  
+- Weight: Semibold or Medium   
+
 ---
 
 ## 4.3 Regression Plot  
