@@ -315,108 +315,135 @@ On dark backgrounds: White text with underline
 This section defines the official RealRate color scales, edge (arrow) rules, and node styling for all graphs and all analytical visualizations. RealRate graphics follow a **minimal, data-focused, flat design**, with consistent line weights, color scales, and typography.
  
 # 4.1 Causal Graph Design Specification
+# 4.1 Causal Graph Design Specification
 
 ## 4.1.2 Background
 
-- Always use **white** `#FFFFFF` ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) as the graph background.
-- No gradients, no shadows, no textures, no tints.
+- Background color: **White** `#FFFFFF`
+- No gradients, shadows, textures, or tints.
+- Graph must remain flat, minimal, and data-centric.
+
+---
 
 ## 4.1.3 Node Colors (Effect-Based)
 
-Nodes use RealRate effect colors to remain readable and data-friendly.
+Nodes always use RealRate effect colors.
 
-### **Positive Scale**
+### Positive Scale
 
-| Meaning | Color | HEX | RGB | CMYK |
-|---------|--------|--------|----------------|----------------|
-| Strong Positive | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) | `#86CC82` | 168, 220, 163 | 24, 0, 26, 14 |
-| Light Positive | ![#D7EFD7](https://placehold.co/20x20/D7EFD7/D7EFD7.png) | `#D7EFD7` | 215, 239, 215 | 10, 0, 10, 6 |
+| Meaning          | Swatch                                                               | HEX       | RGB           | CMYK         |
+|------------------|----------------------------------------------------------------------|-----------|---------------|--------------|
+| Strong Positive  | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png)             | `#86CC82` | 168, 220, 163 | 24, 0, 26, 14 |
+| Light Positive   | ![#D7EFD7](https://placehold.co/20x20/D7EFD7/D7EFD7.png)             | `#D7EFD7` | 215, 239, 215 | 10, 0, 10, 6 |
 
-### **Negative Scale**
+### Negative Scale
 
-| Meaning | Color | HEX | RGB | CMYK |
-|---------|--------|--------|----------------|----------------|
-| Strong Negative | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) | `#F08F82` | 244, 169, 161 | 0, 31, 34, 4 |
-| Light Negative | ![#FFE0D8](https://placehold.co/20x20/FFE0D8/FFE0D8.png) | `#FFE0D8` | 255, 224, 216 | 0, 12, 15, 0 |
+| Meaning          | Swatch                                                               | HEX       | RGB           | CMYK         |
+|------------------|----------------------------------------------------------------------|-----------|---------------|--------------|
+| Strong Negative  | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png)             | `#F08F82` | 244, 169, 161 | 0, 31, 34, 4 |
+| Light Negative   | ![#FFE0D8](https://placehold.co/20x20/FFE0D8/FFE0D8.png)             | `#FFE0D8` | 255, 224, 216 | 0, 12, 15, 0 |
 
-### **Neutral**
+### Neutral
 
-| Meaning | Color | HEX | RGB | CMYK |
-|---------|--------|--------|----------------|----------------|
-| Neutral Grey | ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png) | `#E8E8E8` | 239, 239, 239 | 0, 0, 0, 6 |
+| Meaning      | Swatch                                                               | HEX       | RGB           | CMYK      |
+|--------------|----------------------------------------------------------------------|-----------|---------------|-----------|
+| Neutral Grey | ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png)             | `#E8E8E8` | 239, 239, 239 | 0, 0, 0, 6 |
+
+---
 
 ## 4.1.4 Node Styling Rules
 
-| Element | Specification |
-|--------|----------------|
-| Shape | Rounded rectangle |
-| Border | 1 px solid RealRate Black |
-| Border Color | Black `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png)|
-| Typography | Manrope, 18 px, Black |
+| Element       | Specification                    |
+|---------------|----------------------------------|
+| Shape         | Rounded rectangle                |
+| Fill Color    | According to effect scale        |
+| Border        | 1 px solid black                 |
+| Border Color  | `#000000`                        |
+| Typography    | Manrope, 18 px, black            |
+| Layout        | Clean, minimal, highly readable  |
 
-Nodes must remain clean, minimal, and highly readable.
+- All node text must be **black, 18 px, centered and justified**.
+
+---
 
 ## 4.1.5 ECR Value Placement
 
-### **Default Rule (No Redundancy)**
+### Default Rule
 
-- ECR values must be displayed **only on arrows**, not inside nodes.
+- ECR values appear **only on arrows**, not inside nodes.
 
-### **Exception Rule (Split Effects)**
+### Exception: Split Effects
 
-If one node produces multiple outgoing effects with different magnitudes:
+When one node has multiple outgoing effects with different magnitudes:
 
-- The **main value** is shown **inside the node**, and  
-- Each **individual effect value** is shown **on its respective arrow**.
+1. Show the **main ECR value inside the node**.
+2. Show each **individual effect value on its arrow**.
 
-This prevents losing clarity when one ECR value branches into multiple influences.
+This avoids ambiguity when one ECR value branches into multiple influences.
+
+---
 
 ## 4.1.6 Edge (Arrow) Specification
 
-### **Edge Thickness (3 Sizes Only)**
+### Arrow Thickness (3 Sizes Only)
 
-| Category | Thickness | Meaning |
-|----------|-----------|---------|
-| **Max** | **18 px** | Largest absolute effect |
-| **Medium** | **10 px** | Middle range |
-| **Min** | **6 px** | Smallest effects |
+| Category | Thickness | Meaning               |
+|----------|-----------|-----------------------|
+| Max      | **18 px** | Largest absolute effect |
+| Medium   | **10 px** | Mid-range effects     |
+| Min      | **6 px**  | Smallest effects      |
 
-### **How to Determine Edge Thickness**
+### Determination Method
 
-Let `e` = effect value  
-Let `ae` = abs(e)
+Let `e = effect`, `ae = abs(e)`:
 
-1. Identify the **maximum absolute effect** in the graph.  
+1. Identify the **maximum absolute effect** in the graph.
 2. Assign:
-   - **Max thickness** → highest absolute effect  
-   - **Medium thickness** → mid-range effects  
-   - **Min thickness** → smallest effects  
+   - **18 px** to the highest absolute effect.
+   - **10 px** to mid-range effects.
+   - **6 px** to the smallest effects.
 
-This ensures consistent visual hierarchy.
+This enforces a consistent visual hierarchy.
 
-### 4.1.7 Edge Colors
+---
 
-| Effect Type | Edge Color | HEX | Node Thickness |
-|-------------|----------------------|--------|----------------|
-| Strong Positive | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) | `#86CC82` | Max 18 px | 
-| Light Positive | ![#D7EFD7](https://placehold.co/20x20/D7EFD7/D7EFD7.png) | `#D7EFD7` | Medium 10 px |
-| Strong Negative | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) | `#F08F82` | Max 18 px |
-| Light Negative | ![#FFE0D8](https://placehold.co/20x20/FFE0D8/FFE0D8.png) | `#FFE0D8` | Medium 10 px |
-| Neutral Grey | ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png) | `#E8E8E8` | Min 6 px |
+## 4.1.7 Edge Colors
 
-The arrow color must always represent the effect direction and strength — NOT the color of the node.
-The node that the arrow points into determines which semantic color family is used.
+Arrow color reflects **effect direction and strength**, not node color.  
+The **target node** defines the semantic color family.
 
-The arrow body and arrowhead must always use the exact same color and thickness, scaling together as a single unified visual element representing the effect’s direction and strength.
+| Effect Type      | Swatch                                                               | HEX       | Thickness  |
+|------------------|----------------------------------------------------------------------|-----------|-----------|
+| Strong Positive  | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png)             | `#86CC82` | Max 18 px |
+| Light Positive   | ![#D7EFD7](https://placehold.co/20x20/D7EFD7/D7EFD7.png)             | `#D7EFD7` | Medium 10 px |
+| Strong Negative  | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png)             | `#F08F82` | Max 18 px |
+| Light Negative   | ![#FFE0D8](https://placehold.co/20x20/FFE0D8/FFE0D8.png)             | `#FFE0D8` | Medium 10 px |
+| Neutral Grey     | ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png)             | `#E8E8E8` | Min 6 px  |
+
+Required:
+
+- Arrow **body and arrowhead** must use the **same color and thickness**.
+- Arrow is a **single unified element** representing the effect’s direction and strength.
+
+---
+
 ## 4.1.8 Arrow Labeling
 
-| Element | Specification |
-|---------|---------------|
-| Text | Effect percentage only (e.g., “+11.2%”) |
-| Color | Black `#000000` |
-| Font | Manrope |
-| Size | 16 px |
-| Units | Only `%` is allowed |
+| Element   | Specification                      |
+|-----------|------------------------------------|
+| Content   | Effect percentage only (e.g., `+11.2%`) |
+| Font      | Manrope                           |
+| Size      | 16 px                             |
+| Color     | Black `#000000`                   |
+| Units     | Only `%` allowed                  |
+| Position  | Centered along the arrow          |
+
+---
+
+## General Text Rule
+
+- All text in the graph must be **black, 18 px, centered and justified**.
+
 
 ---
 
