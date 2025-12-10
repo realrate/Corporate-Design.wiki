@@ -526,23 +526,87 @@ Required:
 
 ---
 
-## 4.3 Regression Plot  
+## 4.3 Regression Plot
 
-### 4.3.1 Background  
-- Always use **white** `#FFFFFF`  
+### 4.3.1 Background
+- **White** `#FFFFFF` only  
 - No gradients, shadows, textures, or tinted backgrounds  
-- The plot must remain minimal and data-centric  
 
-### 4.3.2 Scatter Points  
-Scatter points represent observed data.
+### 4.3.2 Typography
+- Font: **Manrope**  
+- Color: **Black** `#000000`  
+- Sizes:  
+  - Title: 20–22 px  
+  - Axis labels: 14–16 px  
+  - Tick labels: 12–14 px  
+  - Legend labels: 14–16 px  
 
-| Element | Property | Value | Notes |
-|---------|----------|--------|--------|
-| Scatter Points | Color | ![#3DBACD](https://placehold.co/20x20/3DBACD/3DBACD.png) `#3DBACD` | RealRate Primary Light Blue |
-| Scatter Points | Edge Color | Black `#000000` | Thin outline for contrast |
-| Scatter Points | Edge Width | 0.5–1 px | Minimal |
+### 4.3.3 Scatter Points
+| Element | Specification |
+|--------|---------------|
+| Fill Color | `#3DBACD` ![#3DBACD](https://placehold.co/20x20/3DBACD/3DBACD.png) |
+| Edge Color | `#2C8B9A` ![#2C8B9A](https://placehold.co/20x20/2C8B9A/2C8B9A.png) |
+| Edge Thickness | **1 px** |
+| Size | 4–7 px |
+| Shape | Circle |
+| Labels | Manrope, black |
 
-### 4.3.3 Regression Line
+### 4.3.4 Regression & Theoretical Lines
+
+#### Observed Regression Line
+| Property | Specification |
+|---------|---------------|
+| Color | `#00679B` ![#00679B](https://placehold.co/20x20/00679B/00679B.png) |
+| Thickness | **2 px** |
+| Line Cap | Round |
+| Style | Solid |
+
+#### Theoretical Fit Line
+| Property | Specification |
+|---------|---------------|
+| Color | `#F08F82` ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) |
+| Thickness | **2 px** |
+| Line Cap | Round |
+| Style | Solid |
+
+Legend entries must represent the **exact** color and thickness of both lines.
+
+### 4.3.5 Confidence Band
+| Element | Specification |
+|---------|--------------|
+| Fill Color | `#99CBE0` ![#99CBE0](https://placehold.co/20x20/99CBE0/99CBE0.png) |
+| Opacity | **15%** |
+| Border | None |
+| Style | Flat (no gradient) |
+
+### 4.3.6 Axes
+| Element | Specification |
+|---------|--------------|
+| Visible Spines | Left & bottom only |
+| Color | Black `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png) |
+| Thickness | **1.25 px** |
+| Line Cap | Square |
+| Hidden Spines | Top & right removed |
+
+### 4.3.7 Tick Marks and Labels
+| Element | Specification |
+|---------|--------------|
+| Tick Color | Black `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png) |
+| Thickness | **1 px** |
+| Length | 3–5 px |
+| Direction | Outward |
+| Tick Labels | Manrope, black, 12–14 px |
+
+### 4.3.8 Gridlines
+| Element | Specification |
+|---------|--------------|
+| Major Gridlines | `#AFAFAF` ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) |
+| Thickness | **0.5 px** |
+| Style | Solid |
+| Minor Gridlines | Not permitted |
+
+Gridlines must align with major ticks. 
+
 ---
 
 # 4.4 Feature Importance Graph Specification
