@@ -343,7 +343,7 @@ Nodes use RealRate effect colors to remain readable and data-friendly.
 
 | Meaning | Color | HEX | RGB | CMYK |
 |---------|--------|--------|----------------|----------------|
-| Neutral Grey | ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png) | `#D6D6D6` | 239, 239, 239 | 0, 0, 0, 6 |
+| Neutral Grey | ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png) | `#E8E8E8` | 239, 239, 239 | 0, 0, 0, 6 |
 
 ## 4.1.4 Node Styling Rules
 
@@ -402,7 +402,7 @@ This ensures consistent visual hierarchy.
 | Light Positive | ![#D7EFD7](https://placehold.co/20x20/D7EFD7/D7EFD7.png) | `#D7EFD7` | Medium 10 px |
 | Strong Negative | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) | `#F08F82` | Max 18 px |
 | Light Negative | ![#FFE0D8](https://placehold.co/20x20/FFE0D8/FFE0D8.png) | `#FFE0D8` | Medium 10 px |
-| Neutral Grey | ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png) | `#D6D6D6` | Min 6 px |
+| Neutral Grey | ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png) | `#E8E8E8` | Min 6 px |
 
 The arrow color must always represent the effect direction and strength — NOT the color of the node.
 The node that the arrow points into determines which semantic color family is used.
@@ -528,7 +528,7 @@ Feature Importance graphs indicate **High**, **Low**, and **Neutral** importance
 |------------------|--------|--------|--------|
 | **High Importance** | ![#3389B1](https://placehold.co/20x20/3389B1/3389B1.png) | `#3389B1` | Max 18 px |
 | **Low Importance** | ![#A6E2EB](https://placehold.co/20x20/A6E2EB/A6E2EB.png) | `#A6E2EB` | Medium 10 Px |
-| **Neutral Importance** | ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png) | `#D6D6D6` | Min 6 px |
+| **Neutral Importance** | ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png) | `#E8E8E8` | Min 6 px |
 
 **Rules:**
 
