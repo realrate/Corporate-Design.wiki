@@ -396,15 +396,16 @@ This ensures consistent visual hierarchy.
 
 ### 4.1.7 Edge Colors
 
-| Effect Type | Edge Color | HEX | RGB | CMYK |
-|-------------|----------------------|--------|----------------|----------------|
-| Strong Positive | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) | `#86CC82` | 168, 220, 163 | 24, 0, 26, 14 |
-| Light Positive | ![#D7EFD7](https://placehold.co/20x20/D7EFD7/D7EFD7.png) | `#D7EFD7` | 215, 239, 215 | 10, 0, 10, 6 |
-| Strong Negative | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) | `#F08F82` | 244, 169, 161 | 0, 31, 34, 4 |
-| Light Negative | ![#FFE0D8](https://placehold.co/20x20/FFE0D8/FFE0D8.png) | `#FFE0D8` | 255, 224, 216 | 0, 12, 15, 0 |
-| Neutral Grey | ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png) | `#D6D6D6` | 239, 239, 239 | 0, 0, 0, 6 |
+| Effect Type | Edge Color | HEX | Assigned Thickness |
+|-------------|----------------------|--------|----------------|
+| Strong Positive | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) | `#86CC82` | Max 18 px | 
+| Light Positive | ![#D7EFD7](https://placehold.co/20x20/D7EFD7/D7EFD7.png) | `#D7EFD7` | Medium 10 px |
+| Strong Negative | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) | `#F08F82` | Max 18 px |
+| Light Negative | ![#FFE0D8](https://placehold.co/20x20/FFE0D8/FFE0D8.png) | `#FFE0D8` | Medium 10 px |
+| Neutral Grey | ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png) | `#D6D6D6` | Min 6 px |
 
-Arrow color must match the **effect direction**, not the node color.
+The arrow color must always represent the effect direction and strength — NOT the color of the node.
+The node that the arrow points into determines which semantic color family is used.
 
 ## 4.1.8 Arrow Labeling
 
