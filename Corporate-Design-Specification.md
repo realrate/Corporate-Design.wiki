@@ -407,6 +407,7 @@ This ensures consistent visual hierarchy.
 The arrow color must always represent the effect direction and strength — NOT the color of the node.
 The node that the arrow points into determines which semantic color family is used.
 
+The arrow body and arrowhead must always use the exact same color and thickness, scaling together as a single unified visual element representing the effect’s direction and strength.
 ## 4.1.8 Arrow Labeling
 
 | Element | Specification |
