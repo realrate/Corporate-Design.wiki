@@ -498,8 +498,22 @@ Arrow color must match the **effect direction**, not the node color.
 ---
 
 ## 4.3 Regression Plot  
-(Define regression line color, scatter style, confidence band.)
 
+### 4.3.1 Background  
+- Always use **white** `#FFFFFF`  
+- No gradients, shadows, textures, or tinted backgrounds  
+- The plot must remain minimal and data-centric  
+
+### 4.3.2 Scatter Points  
+Scatter points represent observed data.
+
+| Element | Property | Value | Notes |
+|---------|----------|--------|--------|
+| Scatter Points | Color | ![#3DBACD](https://placehold.co/20x20/3DBACD/3DBACD.png) `#3DBACD` | RealRate Primary Light Blue |
+| Scatter Points | Edge Color | Black `#000000` | Thin outline for contrast |
+| Scatter Points | Edge Width | 0.5–1 px | Minimal |
+
+### 4.3.3 Regression Line
 ---
 
 ## 4.4 Feature Importance Graph Specification
