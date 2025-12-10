@@ -453,33 +453,33 @@ Arrow color must match the **effect direction**, not the node color.
 
 ### 4.2.3 Feature Distribution Line Specification (KDE / Density Line)
 
-| Element                 | Property        | Value                                                                 | Notes |
-|-------------------------|-----------------|------------------------------------------------------------------------|--------|
-| KDE / Density Line      | Color           | ![#00679B](https://placehold.co/20x20/00679B/00679B.png) `#00679B`    | RealRate Primary Dark Blue |
-| KDE / Density Line      | Thickness       | **2 px**                                                               | Must always be 2 px |
-| KDE / Density Line      | Line Cap        | Round                                                                  |        |
+| Element                 | Property        | Value                                                                 | 
+|-------------------------|-----------------|------------------------------------------------------------------------|
+| KDE / Density Line      | Color           | ![#00679B](https://placehold.co/20x20/00679B/00679B.png) `#00679B`    | 
+| KDE / Density Line      | Thickness       | **2 px**                                                               | 
+| KDE / Density Line      | Line Cap        | Round                                                                  | 
 
 ### 4.2.4 Axes, Grid Lines, and Outline Specification
 
-| Element            | Property        | Value                                                                 | Notes |
-|--------------------|-----------------|------------------------------------------------------------------------|-------|
-| Grid Lines         | Color           | ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) `#AFAFAF`    | RealRate Secondary Grey |
-| Grid Lines         | Thickness       | **0.5 px**                                                             | Minimal weight |
-| Grid Lines         | Style           | Solid                                                                  | No dashed/dotted lines |
-| Grid Lines         | Minor Grid      | Not permitted                                                          | Only major grid lines |
-| Tick Marks         | Color           | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000`    | RealRate Black |
-| Tick Marks         | Thickness       | **1 px**                                                               | Consistent across charts |
-| Axes (Spines)      | Visible Sides   | Left & Bottom only                                                     | Top/right spines removed |
-| Axes (Spines)      | Color           | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000`    | RealRate Black |
-| Axes (Spines)      | Thickness       | **1.25 px**                                                            | Standard RealRate weight |
-| Axes (Spines)      | Line Cap        | Square                                                                 | Crisp analytical look |
-| Outer Frame        | Allowed         | **No**                                                                 | RealRate charts must remain open & minimal |
-| Background         | Color           | ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) `#FFFFFF`    | White background always |
+| Element            | Property        | Value                                                                 |
+|--------------------|-----------------|------------------------------------------------------------------------|
+| Grid Lines         | Color           | ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) `#AFAFAF`    |
+| Grid Lines         | Thickness       | **0.5 px**                                                             |
+| Grid Lines         | Style           | Solid                                                                  |
+| Grid Lines         | Minor Grid      | Not permitted                                                          |
+| Tick Marks         | Color           | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000`    |
+| Tick Marks         | Thickness       | **1 px**                                                               |
+| Axes (Spines)      | Visible Sides   | Left & Bottom only                                                     |
+| Axes (Spines)      | Color           | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000`    |
+| Axes (Spines)      | Thickness       | **1.25 px**                                                            |
+| Axes (Spines)      | Line Cap        | Square                                                                 |
+| Outer Frame        | Allowed         | **No**                                                                 |
+| Background         | Color           | ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) `#FFFFFF`    |
 
 ### 4.2.5 Typography for Numbers, Labels, and Titles
 
 #### **Font Family**
-- **Manrope** (primary RealRate typeface)  
+- **Manrope**  
 
 #### **Text Color**
 - **Black `#000000`** for all text  
