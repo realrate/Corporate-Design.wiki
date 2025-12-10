@@ -545,77 +545,85 @@ Scatter points represent observed data.
 ### 4.3.3 Regression Line
 ---
 
-## 4.4 Feature Importance Graph Specification
+# 4.4 Feature Importance Graph Specification
 
-Feature Importance graphs indicate **High**, **Low**, and **Neutral** importance using **RealRate brand colors**.  
+Feature Importance graphs visualize **High**, **Low**, and **Neutral** importance levels using RealRate brand colors.  
 
-### 4.4.1 Importance Color Scale (Nodes AND Arrows)
+## 4.4.2 Background
+
+- Background: **White** `#FFFFFF`
+- No gradients, shadows, textures, or tints
+- Flat, minimal, analytical design
+
+## 4.4.3 Node Colors & Thickness Mapping 
+
+Nodes use RealRate importance colors and follow the same thickness categories as arrows.
 
 | Importance Level | Color | HEX | Node Thickness |
-|------------------|--------|--------|--------|
-| **High Importance** | ![#3389B1](https://placehold.co/20x20/3389B1/3389B1.png) | `#3389B1` | Max 18 px |
-| **Low Importance** | ![#A6E2EB](https://placehold.co/20x20/A6E2EB/A6E2EB.png) | `#A6E2EB` | Medium 10 Px |
-| **Neutral Importance** | ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png) | `#E8E8E8` | Min 6 px |
+|------------------|--------|---------|----------------|
+| **High Importance** | ![#66AACC](https://placehold.co/20x20/66AACC/66AACC.png) | `#66AACC` | **18 px** | 
+| **Low Importance** | ![#A6E2EB](https://placehold.co/20x20/A6E2EB/A6E2EB.png) | `#A6E2EB` | **10 px** | 
+| **Neutral** | ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png) | `#E8E8E8` | **6 px** | 
 
-**Rules:**
+**Rules**
 
-- Nodes and arrows use the RealRate secondary brand colors.  
+- Only these three colors are permitted.  
+- Applies to **nodes and arrows** for semantic consistency.  
+- When in doubt, the **importance ranking** determines thickness and color.
 
-The arrow color must always represent the effect direction and strength — NOT the color of the node. The node that the arrow points into determines which semantic color family is used.
+## 4.4.4 Node Styling Rules
 
-The arrow body and arrowhead must always use the exact same color and thickness, scaling together as a single unified visual element representing the effect’s direction and strength.
+| Element       | Specification |
+|---------------|--------------|
+| Shape         | Rounded rectangle |
+| Fill          | According to unified importance scale |
+| Border        | 1 px solid black (`#000000`) |
+| Typography    | Manrope, 18 px, black |
+| Layout        | Sorted by **descending importance** |
 
-### 4.4.2 Arrow Thickness Rules
+Additional:
+- Centered black text  
+- Node size = **text box + 10% padding**  
+- Strictly no shadows, gradients, or 3D  
 
-Same as causal graph:
+## 4.4.5 Value Placement Rules
 
-| Category | Thickness |
-|----------|-----------|
-| **Max Importance** | 18 px |
-| **Medium Importance** | 10 px |
-| **Low Importance** | 6 px |
+### Default  
+- Numeric importance values appear **only on arrows**.
 
-**Thickness assignment:**
-- Highest numeric importance → 18 px  
-- Middle values → 10 px  
-- Smallest values → 6 px  
+### Exception: Split Importance  
+If one node has multiple outgoing values:
+1. Display the **main value inside the node**, and  
+2. Display all branch values on their arrows.
 
-### 4.4.3 Node Styling
+## 4.4.6 Arrow Specification
 
-| Element | Specification |
-|--------|----------------|
-| Border | 1 px Black (`#000000`) |
-| Shape | Rounded rectangle |
-| Text | Manrope, 18 px, Black |
-| Shadows | Not permitted |
-| Gradients | Not permitted |
-| 3D | Not permitted |
-| Layout | Nodes sorted in **descending** importance |
+### Unified Arrow Importance Scale (Color + Thickness)
 
-### 4.4.4 Labeling Rules
+Arrows use the same mapping as nodes. Arrow color follows the **destination node's** importance.
 
-### Node Text
-- Use **black** (`#000000`)  
-- Show feature names only  
-- Do **not** duplicate importance values inside nodes
+| Importance Level | Arrow Color | HEX | Arrow Thickness |
+|------------------|-------------|---------|----------------|
+| **High Importance** | ![#66AACC](https://placehold.co/20x20/66AACC/66AACC.png) | `#66AACC` | **18 px** | 
+| **Low Importance** | ![#A6E2EB](https://placehold.co/20x20/A6E2EB/A6E2EB.png) | `#A6E2EB` | **10 px** | 
+| **Neutral** | ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png) | `#E8E8E8` | **6 px** | 
 
-### Arrow Text
-- Show only the **importance value** (e.g.,`37%`)
-- Manrope, 16 px, black
+**Rules**
 
-### 4.4.5 ECR Value Rules (Inherited from Causal Graph)
+- Arrow body + arrowhead = same color + same thickness  
+- Arrows must be visually unified, no mismatches  
+- No decorative shapes, shadows, or gradients  
 
-- **Default:** Numeric values appear only on arrows  
-- **Exception:** If a node splits into multiple outgoing edges with different values  
-  → Show the **main value inside the node** + **child values on arrows**
+## 4.4.7 Arrow Labeling
 
-### 4.4.6 Style Constraints
-
-- Background must remain **white** (`#FFFFFF`)  
-- Only RealRate brand colors + greys may be used  
-- No green/red positive-negative scale here (importance ≠ effect direction)  
-- Absolutely no shadows, gradients, bevels, or glows  
-- Fully flat, analytical RealRate style 
+| Element   | Specification |
+|-----------|---------------|
+| Content   | Importance value (e.g., `37%`) |
+| Font      | Manrope |
+| Size      | 16 px |
+| Color     | `#000000` |
+| Units     | Percent only |
+| Position  | Centered on the arrow |
  
 ---
 
