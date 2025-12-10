@@ -426,30 +426,70 @@ Arrow color must match the **effect direction**, not the node color.
 
 ---
 
-## 4.2 Feature Distribution 
- 
-4.2.1 Background
+## 4.2 Feature Distribution  
 
-Always use white #FFFFFF
+### 4.2.1 Background  
+- Always use **white** `#FFFFFF`  
+- No gradients, textures, shadows, or colored backgrounds  
+- The distribution plot must remain clean, flat, and analytical  
 
-No gradients, textures, shadows, or colored backgrounds
+---
 
-The distribution plot must remain clean and analytical
+### 4.2.2 Histogram Bar Colors  
 
-4.2.2 Histogram Bar Colors
+#### **Positive Distribution Bars**
 
-Histogram bars represent empirical feature distributions. 
+| Meaning | Color | HEX | RGB | CMYK |
+|---------|--------|--------|----------------|----------------|
+| Positive Value | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) | `#86CC82` | 168, 220, 163 | 24, 0, 26, 14 |
 
-Standard Distribution (Most Common Case)
+#### **Negative Distribution Bars**
 
-Bars: RealRate Light Blue #3DBACD
+| Meaning | Color | HEX | RGB | CMYK |
+|---------|--------|--------|----------------|----------------|
+| Negative Value | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) | `#F08F82` | 244, 169, 161 | 0, 31, 34, 4 |
 
-Bar Edge:
+**Bar Edge Rules**  
+- Color: Black `#000000`  
+- Thickness: **1 px**  
 
-Color: Black #000000
+---
 
-Thickness: 1 px
+### 4.2.3 Feature Distribution Line Specification (KDE / Density Line)
 
+| Element                 | Property        | Value                                                                 | Notes |
+|-------------------------|-----------------|------------------------------------------------------------------------|--------|
+| KDE / Density Line      | Color           | ![#00679B](https://placehold.co/20x20/00679B/00679B.png) `#00679B`    | RealRate Primary Dark Blue |
+| KDE / Density Line      | RGB             | 0, 103, 155                                                            |        |
+| KDE / Density Line      | CMYK            | 100, 34, 0, 39                                                          |        |
+| KDE / Density Line      | Thickness       | **2 px**                                                               | Must always be 2 px |
+| KDE / Density Line      | Line Cap        | Round                                                                  |        |
+| KDE / Density Line      | Fill            | None                                                                   | No shading or area fill |
+| KDE / Density Line      | Opacity         | 100%                                                                   | Must not be faded |
+
+---
+
+### 4.2.4 Axes, Grid Lines, and Outline Specification
+
+| Element            | Property        | Value                                                                 | Notes |
+|--------------------|-----------------|------------------------------------------------------------------------|-------|
+| Grid Lines         | Color           | ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) `#AFAFAF`    | RealRate Secondary Grey |
+| Grid Lines         | RGB             | 175, 175, 175                                                          |       |
+| Grid Lines         | CMYK            | 0, 0, 0, 31                                                            |       |
+| Grid Lines         | Thickness       | **0.5 px**                                                             | Minimal weight |
+| Grid Lines         | Style           | Solid                                                                  | No dashed/dotted lines |
+| Grid Lines         | Minor Grid      | Not permitted                                                          | Only major grid lines |
+
+| Tick Marks         | Color           | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000`    | RealRate Black |
+| Tick Marks         | Thickness       | **1 px**                                                               | Consistent across charts |
+
+| Axes (Spines)      | Visible Sides   | Left & Bottom only                                                     | Top/right spines removed |
+| Axes (Spines)      | Color           | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000`    | RealRate Black |
+| Axes (Spines)      | Thickness       | **1.25 px**                                                            | Standard RealRate weight |
+| Axes (Spines)      | Line Cap        | Square                                                                 | Crisp analytical look |
+
+| Outer Frame        | Allowed         | **No**                                                                 | RealRate charts must remain open & minimal |
+| Background         | Color           | ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) `#FFFFFF`    | White background always |
 
 ---
 
