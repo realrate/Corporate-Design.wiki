@@ -312,9 +312,8 @@ On dark backgrounds: White text with underline
 
 # 4. Data Graphic Visualization Specification
 
-This section defines the official RealRate color scales, edge (arrow) rules, and node styling for all graphs and all analytical visualizations. RealRate graphics follow a **minimal, data-focused, flat design**, with consistent line weights, color scales, and typography.
+RealRate graphics follow a **minimal, data-focused, flat design**, with consistent line weights, color scales, and typography.
  
-# 4.1 Causal Graph Design Specification
 # 4.1 Causal Graph Design Specification
 
 ## 4.1.2 Background
@@ -363,6 +362,7 @@ Nodes always use RealRate effect colors.
 | Layout        | Clean, minimal, highly readable  |
 
 - All node text must be **black, 18 px, centered and justified**.
+- Node size = text box + 10% padding
 
 ---
 
