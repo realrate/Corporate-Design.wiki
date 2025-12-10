@@ -396,7 +396,7 @@ This ensures consistent visual hierarchy.
 
 ### 4.1.7 Edge Colors
 
-| Effect Type | Edge Color | HEX | Assigned Thickness |
+| Effect Type | Edge Color | HEX | Node Thickness |
 |-------------|----------------------|--------|----------------|
 | Strong Positive | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) | `#86CC82` | Max 18 px | 
 | Light Positive | ![#D7EFD7](https://placehold.co/20x20/D7EFD7/D7EFD7.png) | `#D7EFD7` | Medium 10 px |
@@ -524,15 +524,19 @@ Feature Importance graphs indicate **High**, **Low**, and **Neutral** importance
 
 ### 4.4.1 Importance Color Scale (Nodes AND Arrows)
 
-| Importance Level | Color | HEX | RGB | CMYK |
-|------------------|--------|--------|----------------|----------------|
-| **High Importance** | ![#3389B1](https://placehold.co/20x20/3389B1/3389B1.png) | `#3389B1` |
-| **Low Importance** | ![#A6E2EB](https://placehold.co/20x20/A6E2EB/A6E2EB.png) | `#A6E2EB` |
-| **Neutral Importance** | ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png) | `#D6D6D6` |
+| Importance Level | Color | HEX | Node Thickness |
+|------------------|--------|--------|--------|
+| **High Importance** | ![#3389B1](https://placehold.co/20x20/3389B1/3389B1.png) | `#3389B1` | Max 18 px |
+| **Low Importance** | ![#A6E2EB](https://placehold.co/20x20/A6E2EB/A6E2EB.png) | `#A6E2EB` | Medium 10 Px |
+| **Neutral Importance** | ![#D6D6D6](https://placehold.co/20x20/D6D6D6/D6D6D6.png) | `#D6D6D6` | Min 6 px |
 
 **Rules:**
 
 - Nodes and arrows use the RealRate secondary brand colors.  
+
+The arrow color must always represent the effect direction and strength — NOT the color of the node. The node that the arrow points into determines which semantic color family is used.
+
+The arrow body and arrowhead must always use the exact same color and thickness, scaling together as a single unified visual element representing the effect’s direction and strength.
 
 ### 4.4.2 Arrow Thickness Rules
 
