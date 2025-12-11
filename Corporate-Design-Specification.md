@@ -454,8 +454,7 @@ All shared specifications are defined once below.
 | Negative Value | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) | `#F08F82` |
 
 ### Bar Edge Rules
-- Edge Color: **#000000**
-- Edge Thickness: **1 px**
+- No edges
 
 ### Bar Width
 - Width: **0.8 × bin width**
@@ -473,7 +472,7 @@ All shared specifications are defined once below.
 | Element | Property | Value |
 |---------|----------|--------|
 | **Grid Lines** | Color | ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) `#AFAFAF` |
-|  | Thickness | **0.5 px** |
+|  | Thickness | **1 px** |
 |  | Style | Solid |
 |  | Minor Grid | **Not permitted** |
 | **Tick Marks** | Color | `#000000` |
@@ -510,95 +509,112 @@ The Company-Specific Feature Distribution Chart follows **all rules above**, wit
 
 The bar itself is **not modified** beyond this indicator.
 
+---
+
 ## 4.3 Regression Plot
 
-### 4.3.1 Background
-- **White** `#FFFFFF` only  
-- No gradients, shadows, textures, or tinted backgrounds  
+# 4.3 Regression Plot Specification  
+Regression plots exist in two variants:
+1. **Industry Regression Plot** – all companies visualized neutrally  
+2. **Company-Specific Regression Plot** – one highlighted company, all others in default style  
 
-### 4.3.2 Typography
-- Font: **Manrope**  
-- Color: **Black** `#000000`  
-- Sizes:  
-  - Title: 20–22 px  
-  - Axis labels: 14–16 px  
-  - Tick labels: 12–14 px  
-  - Legend labels: 14–16 px  
+## 4.3.1 Background
+- Color: **White** `#FFFFFF`
+- No gradients, shadows, or textures
+- Flat, analytical style only
 
-### 4.3.3 Scatter Points
+## 4.3.2 Scatter Points
+
+### Industry Scatter Points
 | Element | Specification |
 |--------|---------------|
-| Fill Color | `#3DBACD` ![#3DBACD](https://placehold.co/20x20/3DBACD/3DBACD.png) |
-| Edge Color | `#2C8B9A` ![#2C8B9A](https://placehold.co/20x20/2C8B9A/2C8B9A.png) |
-| Edge Thickness | **1 px** |
-| Size | 4–7 px |
-| Shape | Circle |
-| Labels | Manrope, black |
+| Face Color | RealRate Dark Blue `#00679B` ![#00679B](https://placehold.co/20x20/00679B/00679B.png) |
+| Edge Color | 25% lighter tint: `#3389B1` ![#3389B1](https://placehold.co/20x20/3389B1/3389B1.png) |
+| Size | 35–45 px |
+| Edge Thickness | 0.8 px |
+| Marker | Circle (`o`) |
+| Opacity | 100% |
 
-### 4.3.4 Regression & Theoretical Lines
+### Company Highlight Point
+| Element | Specification |
+|--------|---------------|
+| Face Color | RealRate Positive Green `#86CC82` ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) |
+| Edge Color | 25% lighter tint: `#A8E2A2` ![#A8E2A2](https://placehold.co/20x20/A8E2A2/A8E2A2.png) |
+| Size | 50–70 px |
+| Marker | Circle (`o`) |
+| Must visibly stand out | Yes |
 
-#### Observed Regression Line
+## 4.3.3 Observed Regression Line
 | Property | Specification |
 |---------|---------------|
-| Color | `#00679B` ![#00679B](https://placehold.co/20x20/00679B/00679B.png) |
+| Color | RealRate Dark Blue `#00679B` |
 | Thickness | **2 px** |
-| Line Cap | Round |
 | Style | Solid |
+| Line Cap | Round |
 
-#### Theoretical Fit Line
+## 4.3.4 Theoretical Fit Line
 | Property | Specification |
 |---------|---------------|
-| Color | `#F08F82` ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) |
+| Color | RealRate Negative Soft Red `#F08F82` |
 | Thickness | **2 px** |
-| Line Cap | Round |
 | Style | Solid |
+| Line Cap | Round |
 
-Legend entries must represent the **exact** color and thickness of both lines.
-
-### 4.3.5 Confidence Band
+## 4.3.5 Confidence Band
 | Element | Specification |
 |---------|--------------|
-| Fill Color | `#99CBE0` ![#99CBE0](https://placehold.co/20x20/99CBE0/99CBE0.png) |
-| Opacity | **15%** |
+| Fill Color | RealRate Dark Blue `#00679B` at **15% opacity** |
 | Border | None |
-| Style | Flat (no gradient) |
+| Style | Flat, no gradients |
+| Placement | Behind lines & points |
 
-### 4.3.6 Axes
+## 4.3.6 Axes (Spines)
 | Element | Specification |
-|---------|--------------|
+|--------|---------------|
 | Visible Spines | Left & bottom only |
-| Color | Black `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png) |
+| Spine Color | Black `#000000` |
 | Thickness | **1.25 px** |
 | Line Cap | Square |
-| Hidden Spines | Top & right removed |
 
-### 4.3.7 Tick Marks and Labels
+## 4.3.7 Tick Marks & Labels
 | Element | Specification |
 |---------|--------------|
-| Tick Color | Black `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png) |
+| Tick Color | Black |
 | Thickness | **1 px** |
 | Length | 3–5 px |
 | Direction | Outward |
-| Tick Labels | Manrope, black, 12–14 px |
+| Tick Label Font | Manrope, 12–14 px, Black |
+| Rotation | Avoid unless necessary |
 
-### 4.3.8 Gridlines
+## 4.3.8 Gridlines
 | Element | Specification |
 |---------|--------------|
-| Major Gridlines | `#AFAFAF` ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) |
-| Thickness | **0.5 px** |
+| Major Gridlines | Grey `#AFAFAF` |
+| Thickness | **1 px** |
 | Style | Solid |
 | Minor Gridlines | Not permitted |
+| Position | Behind all plot elements |
 
-Gridlines must align with major ticks. 
-
-### 4.3.9 Legend
-- Font: Manrope, **black** `#000000`  
-  ![#000000](https://placehold.co/20x20/000000/000000.png)
-- Background: **transparent** 
-  ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png)
+## 4.3.9 Legend Rules
+- Font: **Manrope**, black  
+- Background: Transparent  
 - Border: Optional 1 px grey `#AFAFAF`  
-  ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png)
-- Line samples must match the exact plot color and thickness
+- Each legend entry must use the **exact same color, thickness, and marker** as used in the plot.  
+- Required entries:  
+  - Observed Regression Line  
+  - Theoretical Fit Line  
+  - Company Highlight (company-specific chart only)
+
+## 4.3.10 Company-Specific Overrides
+These apply **only** to company-focused regression plots:
+
+| Element | Override |
+|---------|----------|
+| Highlight Point | Must use RealRate Green `#86CC82` with lighter edge `#A8E2A2` |
+| Size | Larger than industry points |
+| Industry Points | Remain Dark Blue `#00679B` |
+| All Lines & Band | Same as industry variant |
+| Legend | Must include “Company” entry |
 
 ---
 
