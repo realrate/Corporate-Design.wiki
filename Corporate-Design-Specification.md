@@ -440,14 +440,10 @@ Two variants exist:
 
 All shared specifications are defined once below.
 
----
-
 ## 4.2.1 Background
 - Background color: **#FFFFFF**
 - No gradients, shadows, textures, or colored backgrounds
 - Clean, flat, analytical style only
-
----
 
 ## 4.2.2 Histogram Bars
 
@@ -465,16 +461,12 @@ All shared specifications are defined once below.
 - Width: **0.8 × bin width**
 - Uniform across all bars
 
----
-
 ## 4.2.3 KDE / Density Line
 | Property | Specification |
 |----------|---------------|
 | Color | ![#00679B](https://placehold.co/20x20/00679B/00679B.png) `#00679B` |
 | Thickness | **2 px** |
 | Line Cap | Round |
-
----
 
 ## 4.2.4 Axes, Grid Lines, and Outline
 
@@ -493,8 +485,6 @@ All shared specifications are defined once below.
 | **Outer Frame** | Allowed | No |
 | **Background** | Color | `#FFFFFF` |
 
----
-
 ## 4.2.5 Typography (Manrope)
 | Element | Size | Weight | Color |
 |---------|-------|---------|--------|
@@ -503,8 +493,6 @@ All shared specifications are defined once below.
 | Axis Tick Labels | 12–14 px | Regular | `#000000` |
 
 Font Family for all text: **Manrope**
-
----
 
 # 4.2.6 Company-Specific Add-On (Only for Company Charts)
 
@@ -521,8 +509,6 @@ The Company-Specific Feature Distribution Chart follows **all rules above**, wit
 | Stroke | None (flat filled shape) |
 
 The bar itself is **not modified** beyond this indicator.
-
----
 
 ## 4.3 Regression Plot
 
