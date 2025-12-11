@@ -530,7 +530,7 @@ Regression plots exist in two variants:
 |--------|---------------|
 | Face Color | RealRate Dark Blue `#00679B` ![#00679B](https://placehold.co/20x20/00679B/00679B.png) |
 | Edge Color | 25% darker tint: `#3389B1` ![#3389B1](https://placehold.co/20x20/3389B1/3389B1.png) |
-| Size | 35–45 px |
+| Size | 70 px |
 | Edge Thickness | 0.8 px |
 | Marker | Circle (`o`) |
 | Opacity | 100% |
@@ -540,7 +540,7 @@ Regression plots exist in two variants:
 |--------|---------------|
 | Face Color | RealRate Positive Green `#86CC82` ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) |
 | Edge Color | 25% darker tint: `#A8E2A2` ![#A8E2A2](https://placehold.co/20x20/A8E2A2/A8E2A2.png) |
-| Size | 50–70 px |
+| Size | 70 px |
 | Marker | Circle (`o`) |
 | Must visibly stand out | Yes |
 
