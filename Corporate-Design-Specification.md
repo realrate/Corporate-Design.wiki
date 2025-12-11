@@ -322,8 +322,6 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
 - No gradients, shadows, textures, or tints.
 - Graph must remain flat, minimal, and data-centric.
 
----
-
 ## 4.1.3 Node Colors (Effect-Based)
 
 Nodes always use RealRate effect colors.
@@ -348,8 +346,6 @@ Nodes always use RealRate effect colors.
 |--------------|----------------------------------------------------------------------|-----------|---------------|-----------|
 | Neutral Grey | ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png)             | `#E8E8E8` | 239, 239, 239 | 0, 0, 0, 6 |
 
----
-
 ## 4.1.4 Node Styling Rules
 
 | Element       | Specification                    |
@@ -363,8 +359,6 @@ Nodes always use RealRate effect colors.
 
 - All node text must be **black, 18 px, centered and justified**.
 - Node size = text box + 10% padding
-
----
 
 ## 4.1.5 ECR Value Placement
 
@@ -380,8 +374,6 @@ When one node has multiple outgoing effects with different magnitudes:
 2. Show each **individual effect value on its arrow**.
 
 This avoids ambiguity when one ECR value branches into multiple influences.
-
----
 
 ## 4.1.6 Edge (Arrow) Specification
 
@@ -405,8 +397,6 @@ Let `e = effect`, `ae = abs(e)`:
 
 This enforces a consistent visual hierarchy.
 
----
-
 ## 4.1.7 Edge Colors
 
 Arrow color reflects **effect direction and strength**, not node color.  
@@ -425,8 +415,6 @@ Required:
 - Arrow **body and arrowhead** must use the **same color and thickness**.
 - Arrow is a **single unified element** representing the effect’s direction and strength.
 
----
-
 ## 4.1.8 Arrow Labeling
 
 | Element   | Specification                      |
@@ -438,91 +426,101 @@ Required:
 | Units     | Only `%` allowed                  |
 | Position  | Centered along the arrow          |
 
----
-
 ## General Text Rule
 
 - All text in the graph must be **black, 18 px, centered and justified**.
 
+---
+
+# 4.2 Feature Distribution Charts  
+Feature Distribution charts visualize the distribution of feature effects (positive and negative) using RealRate’s standardized histogram and KDE design.  
+Two variants exist:  
+1) **Industry Feature Distribution Chart**  
+2) **Company-Specific Feature Distribution Chart** (same as industry + arrow marker)
+
+All shared specifications are defined once below.
 
 ---
 
-## 4.2 Feature Distribution  
+## 4.2.1 Background
+- Background color: **#FFFFFF**
+- No gradients, shadows, textures, or colored backgrounds
+- Clean, flat, analytical style only
 
-### 4.2.1 Background  
-- Always use **white** `#FFFFFF`  
-- No gradients, textures, shadows, or colored backgrounds  
-- The distribution plot must remain clean, flat, and analytical  
+---
 
-### 4.2.2 Histogram Bar Colors  
+## 4.2.2 Histogram Bars
 
-#### **Positive Distribution Bars**
+### Bar Colors
+| Meaning | Color | HEX |
+|--------|--------|------|
+| Positive Value | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) | `#86CC82` |
+| Negative Value | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) | `#F08F82` |
 
-| Meaning | Color | HEX | RGB | CMYK |
-|---------|--------|--------|----------------|----------------|
-| Positive Value | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) | `#86CC82` | 168, 220, 163 | 24, 0, 26, 14 |
+### Bar Edge Rules
+- Edge Color: **#000000**
+- Edge Thickness: **1 px**
 
-#### **Negative Distribution Bars**
+### Bar Width
+- Width: **0.8 × bin width**
+- Uniform across all bars
 
-| Meaning | Color | HEX | RGB | CMYK |
-|---------|--------|--------|----------------|----------------|
-| Negative Value | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) | `#F08F82` | 244, 169, 161 | 0, 31, 34, 4 |
+---
 
-**Bar Edge Rules**  
-- Color: Black `#000000`  
-- Thickness: **1 px**  
+## 4.2.3 KDE / Density Line
+| Property | Specification |
+|----------|---------------|
+| Color | ![#00679B](https://placehold.co/20x20/00679B/00679B.png) `#00679B` |
+| Thickness | **2 px** |
+| Line Cap | Round |
 
-### 4.2.3 Feature Distribution Line Specification (KDE / Density Line)
+---
 
-| Element                 | Property        | Value                                                                 | 
-|-------------------------|-----------------|------------------------------------------------------------------------|
-| KDE / Density Line      | Color           | ![#00679B](https://placehold.co/20x20/00679B/00679B.png) `#00679B`    | 
-| KDE / Density Line      | Thickness       | **2 px**                                                               | 
-| KDE / Density Line      | Line Cap        | Round                                                                  | 
+## 4.2.4 Axes, Grid Lines, and Outline
 
-### 4.2.4 Axes, Grid Lines, and Outline Specification
+| Element | Property | Value |
+|---------|----------|--------|
+| **Grid Lines** | Color | ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) `#AFAFAF` |
+|  | Thickness | **0.5 px** |
+|  | Style | Solid |
+|  | Minor Grid | **Not permitted** |
+| **Tick Marks** | Color | `#000000` |
+|  | Thickness | **1 px** |
+| **Axes (Spines)** | Visible Sides | Left & Bottom only |
+|  | Color | `#000000` |
+|  | Thickness | **1.25 px** |
+|  | Line Cap | Square |
+| **Outer Frame** | Allowed | No |
+| **Background** | Color | `#FFFFFF` |
 
-| Element            | Property        | Value                                                                 |
-|--------------------|-----------------|------------------------------------------------------------------------|
-| Grid Lines         | Color           | ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) `#AFAFAF`    |
-| Grid Lines         | Thickness       | **0.5 px**                                                             |
-| Grid Lines         | Style           | Solid                                                                  |
-| Grid Lines         | Minor Grid      | Not permitted                                                          |
-| Tick Marks         | Color           | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000`    |
-| Tick Marks         | Thickness       | **1 px**                                                               |
-| Axes (Spines)      | Visible Sides   | Left & Bottom only                                                     |
-| Axes (Spines)      | Color           | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000`    |
-| Axes (Spines)      | Thickness       | **1.25 px**                                                            |
-| Axes (Spines)      | Line Cap        | Square                                                                 |
-| Outer Frame        | Allowed         | **No**                                                                 |
-| Background         | Color           | ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) `#FFFFFF`    |
+---
 
-### 4.2.5 Typography for Numbers, Labels, and Titles
+## 4.2.5 Typography (Manrope)
+| Element | Size | Weight | Color |
+|---------|-------|---------|--------|
+| Chart Title | 20–22 px | Medium–Semibold | `#000000` |
+| Axis Labels | 14–16 px | Regular–Medium | `#000000` |
+| Axis Tick Labels | 12–14 px | Regular | `#000000` |
 
-#### **Font Family**
-- **Manrope**  
+Font Family for all text: **Manrope**
 
-#### **Text Color**
-- **Black `#000000`** for all text  
+---
 
-#### **Axis Tick Labels (Numbers)**
-- Font: **Manrope**  
-- Size: **12–14 px**  
-- Color: **Black `#000000`**  
-- Weight: Regular  
-- Rotation: Avoid unless necessary  
+# 4.2.6 Company-Specific Add-On (Only for Company Charts)
 
-#### **Axis Labels (X and Y Titles)**
-- Font: **Manrope**  
-- Size: **14–16 px**  
-- Color: **Black `#000000`**  
-- Weight: Regular or Medium  
+The Company-Specific Feature Distribution Chart follows **all rules above**, with one added indicator:
 
-#### **Chart Title**
-- Font: **Manrope**  
-- Size: **20–22 px**  
-- Color: **Black `#000000`**  
-- Weight: Semibold or Medium   
+## Downward Arrow Indicator
+| Property | Specification |
+|----------|---------------|
+| Shape | Solid downward triangle (▼) or vector arrow |
+| Color | `#000000` |
+| Size | Height 8–12 px; width ≈ 1.2 × height |
+| Position | Centered directly above the company’s bar |
+| Vertical Offset | 2–4 px above bar top |
+| Stroke | None (flat filled shape) |
+
+The bar itself is **not modified** beyond this indicator.
 
 ---
 
