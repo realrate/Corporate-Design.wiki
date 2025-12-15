@@ -715,6 +715,10 @@ Arrows use the same mapping as nodes. Arrow color follows the **destination node
 
 ---
 
+## 4.8 Index 
+
+---
+
 # 5. Report Visualization  
 (Define report typography, layout rules, table formatting, header hierarchy.)
 
