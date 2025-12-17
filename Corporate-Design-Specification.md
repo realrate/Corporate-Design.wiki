@@ -703,8 +703,6 @@ Arrows use the same mapping as nodes. Arrow color follows the **destination node
 # 4.5 Strength & Weakness Over Time  
 (Time Series Effect Chart Specification)
 
----
-
 ## 4.5.1 Background
 
 | Element | Specification |
@@ -714,8 +712,6 @@ Arrows use the same mapping as nodes. Arrow color follows the **destination node
 | Shadows | Not permitted |
 | Textures | Not permitted |
 | Style | Flat, analytical |
-
----
 
 ## 4.5.2 Axes Specification
 
