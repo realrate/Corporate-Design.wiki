@@ -791,8 +791,9 @@ Arrows use the same mapping as nodes. Arrow color follows the **destination node
 | Font | Manrope |
 | Font size | 12–14 px |
 | Text color | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000` |
-| Background | Transparent |
-| Border | None |
+| Background | White ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) `#FFFFFF` (used to mask gridlines beneath the legend) |
+| Border | Black ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000`, **1 px** |
+| Padding | ~10% internal padding |
 
 Legend symbols must exactly match the line color and thickness used in the chart.
 
