@@ -809,10 +809,129 @@ Fallback font (only if Manrope fails): **Open Sans**
 
 ---
 
-## 4.6 Balance Sheet  
-(Define asset/liability color coding, bar style.)
+# 4.6 Balance Sheet  
+
+## 4.6.1 Background
+
+| Element | Specification |
+|------|-------------|
+| Background color | White ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) `#FFFFFF` |
+| Gradients | Not permitted |
+| Shadows | Not permitted |
+| Textures | Not permitted |
+| Style | Flat, analytical |
+
+## 4.6.2 Axes Specification
+
+### X-Axis
+
+| Element | Specification |
+|------|-------------|
+| Content | Year |
+| Axis color | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000` |
+| Axis thickness | **1.25 px** |
+| Tick color | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000` |
+| Tick thickness | **1 px** |
+| Font | Manrope |
+| Tick label size | 12–14 px |
+
+### Y-Axis
+
+| Element | Specification |
+|------|-------------|
+| Content | Monetary values |
+| Axis color | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000` |
+| Axis thickness | **1.25 px** |
+| Tick color | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000` |
+| Tick thickness | **1 px** |
+| Font | Manrope |
+| Tick label size | 12–14 px |
+| Scale | Linear |
+| Units | Monetary units (e.g. USD, EUR, thousands) |
+
+## 4.6.3 Grid Lines
+
+| Element | Specification |
+|------|-------------|
+| Grid color | ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) `#AFAFAF` |
+| Thickness | **0.5 px** |
+| Style | Solid |
+| Orientation | Horizontal and vertical |
+| Minor gridlines | Not permitted |
+| Z-order | Behind all plot elements |
+
+## 4.6.4 Zero Reference Line
+
+| Property | Specification |
+|------|-------------|
+| Position | y = 0 |
+| Color | ![#4A4A4A](https://placehold.co/20x20/4A4A4A/4A4A4A.png) `#4A4A4A` |
+| Thickness | **1.25 px** |
+| Style | Solid |
+
+## 4.6.5 Data Series Styling
+
+### Assets
+
+| Property | Specification |
+|------|-------------|
+| Representation | Line |
+| Color | RealRate Dark Blue ![#00679B](https://placehold.co/20x20/00679B/00679B.png) `#00679B` |
+| Line width | **2.5 px** |
+| Line style | Solid |
+| Markers | Not permitted |
+| Z-order | Above all other series |
+
+### Liabilities
+
+| Property | Specification |
+|------|-------------|
+| Representation | Line |
+| Color | RealRate Negative Soft Red ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) `#F08F82` |
+| Line width | **2.5 px** |
+| Line style | Solid |
+| Markers | Not permitted |
+| Z-order | Above equity area |
+
+### Equity
+
+| Property | Specification |
+|------|-------------|
+| Representation | Area between Assets and Liabilities |
+| Fill color | RealRate Light Blue ![#66AACC](https://placehold.co/20x20/66AACC/66AACC.png) `#66AACC` |
+| Opacity | ~35% |
+| Border | None |
+| Hatching | Not permitted |
+| Z-order | Behind line series |
+
+Equity is a **derived value** and must not be shown as a separate line.
+
+## 4.6.6 Legend Specification
+
+| Element | Specification |
+|------|-------------|
+| Position | Upper left |
+| Font | Manrope |
+| Font size | 12–14 px |
+| Text color | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000` |
+| Background | White ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) `#FFFFFF` (used to mask gridlines beneath the legend) |
+| Border | Black ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000`, **1 px** |
+| Padding | ~10% internal padding |
+
+Legend symbols must exactly match the line color and thickness used in the chart.
+
+## 4.6.7 Typography
+
+| Element | Specification |
+|------|-------------|
+| Chart title | Manrope, 20–22 px, Medium |
+| Axis labels | Manrope, 14–16 px |
+| Axis tick labels | Manrope, 12–14 px |
+| Color | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000` |
 
 ---
+
+
 
 ## 4.7 P&L  
 (Define revenue/expense/profit palette, chart format rules.)
