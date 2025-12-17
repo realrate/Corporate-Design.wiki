@@ -700,8 +700,115 @@ Arrows use the same mapping as nodes. Arrow color follows the **destination node
  
 ---
 
-## 4.5 Strength & Weakness Over Time  
-(Define green/red scale mapping, trending line weights.)
+# 4.5 Strength & Weakness Over Time  
+(Time Series Effect Chart Specification)
+
+---
+
+## 4.5.1 Background
+
+| Element | Specification |
+|------|-------------|
+| Background color | White ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) `#FFFFFF` |
+| Gradients | Not permitted |
+| Shadows | Not permitted |
+| Textures | Not permitted |
+| Style | Flat, analytical |
+
+---
+
+## 4.5.2 Axes Specification
+
+### X-Axis
+
+| Element | Specification |
+|------|-------------|
+| Axis color | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000` |
+| Axis thickness | **1.25 px** |
+| Tick color | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000` |
+| Tick thickness | **1 px** |
+| Font | Manrope |
+| Tick label size | 12–14 px |
+
+### Y-Axis
+
+| Element | Specification |
+|------|-------------|
+| Axis color | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000` |
+| Axis thickness | **1.25 px** |
+| Tick color | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000` |
+| Tick thickness | **1 px** |
+| Font | Manrope |
+| Tick label size | 12–14 px |
+| Scale | Linear |
+| Units | Percent (`%`) |
+
+## 4.5.3 Grid Lines
+
+| Element | Specification |
+|------|-------------|
+| Grid color | ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) `#AFAFAF` |
+| Thickness | **1 px** |
+| Style | Solid |
+| Orientation | Horizontal and vertical |
+| Minor gridlines | Not permitted |
+| Z-order | Behind all plot elements |
+
+## 4.5.4 Zero Reference Line
+
+| Property | Specification |
+|------|-------------|
+| Position | y = 0 |
+| Color | ![#4A4A4A](https://placehold.co/20x20/4A4A4A/4A4A4A.png) `#4A4A4A` |
+| Thickness | **1.25 px** |
+| Style | Solid |
+
+## 4.5.5 Data Series Styling
+
+### Positive Series
+
+| Property | Specification |
+|------|-------------|
+| Color | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) `#86CC82` |
+| Line style | Solid |
+| Line width | **2.5 px** |
+| Markers | Not permitted |
+| Opacity | 100% |
+| Z-order | Above grid |
+
+### Negative Series
+
+| Property | Specification |
+|------|-------------|
+| Color | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) `#F08F82` |
+| Line style | Solid |
+| Line width | **2.5 px** |
+| Markers | Not permitted |
+| Opacity | 100% |
+| Z-order | Above grid |
+
+## 4.5.6 Legend Specification
+
+| Element | Specification |
+|------|-------------|
+| Position | Upper left |
+| Font | Manrope |
+| Font size | 12–14 px |
+| Text color | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000` |
+| Background | Transparent |
+| Border | None |
+
+Legend symbols must exactly match the line color and thickness used in the chart.
+
+## 4.5.7 Typography
+
+| Element | Specification |
+|------|-------------|
+| Chart title | Manrope, 20–22 px, Medium |
+| Axis tick labels | Manrope, 12–14 px |
+| Color | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000` |
+
+Fallback font (only if Manrope fails): **Open Sans**
 
 ---
 
