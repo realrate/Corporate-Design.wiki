@@ -767,7 +767,7 @@ Arrows use the same mapping as nodes. Arrow color follows the **destination node
 |------|-------------|
 | Color | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) `#86CC82` |
 | Line style | Solid |
-| Line width | **2.5 px** |
+| Line width | **4 px** |
 | Markers | Not permitted |
 | Opacity | 100% |
 | Z-order | Above grid |
@@ -778,7 +778,7 @@ Arrows use the same mapping as nodes. Arrow color follows the **destination node
 |------|-------------|
 | Color | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) `#F08F82` |
 | Line style | Solid |
-| Line width | **2.5 px** |
+| Line width | **4 px** |
 | Markers | Not permitted |
 | Opacity | 100% |
 | Z-order | Above grid |
