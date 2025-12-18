@@ -877,7 +877,7 @@ Fallback font (only if Manrope fails): **Open Sans**
 |------|-------------|
 | Representation | Line |
 | Color | RealRate Dark Blue ![#00679B](https://placehold.co/20x20/00679B/00679B.png) `#00679B` |
-| Line width | **2.5 px** |
+| Line width | **4 px** |
 | Line style | Solid |
 | Markers | Not permitted |
 | Z-order | Above all other series |
@@ -888,7 +888,7 @@ Fallback font (only if Manrope fails): **Open Sans**
 |------|-------------|
 | Representation | Line |
 | Color | RealRate Negative Soft Red ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) `#F08F82` |
-| Line width | **2.5 px** |
+| Line width | **4 px** |
 | Line style | Solid |
 | Markers | Not permitted |
 | Z-order | Above equity area |
@@ -930,8 +930,6 @@ Legend symbols must exactly match the line color and thickness used in the chart
 | Color | ![#000000](https://placehold.co/20x20/000000/000000.png) `#000000` |
 
 ---
-
-
 
 ## 4.7 P&L  
 (Define revenue/expense/profit palette, chart format rules.)
