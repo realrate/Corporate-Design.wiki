@@ -932,7 +932,120 @@ Legend symbols must exactly match the line color and thickness used in the chart
 ---
 
 ## 4.7 P&L  
-(Define revenue/expense/profit palette, chart format rules.)
+
+The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived **Profit** over time.  
+
+## 2. Background & Layout
+
+### Background
+- Color: **White** `#FFFFFF`
+- Gradients: **Not permitted**
+- Shadows: **Not permitted**
+- Textures: **Not permitted**
+- Style: Flat, analytical
+
+## 3. Color Palette
+
+Only RealRate-approved colors may be used.
+
+| Element        | Meaning                 | Color Name  | HEX       | Swatch |
+|----------------|--------------------------|-------------|-----------|--------|
+| Revenues       | Primary positive series  | Dark Blue   | `#00679B` | ![#00679B](https://placehold.co/20x20/00679B/00679B.png) |
+| Expenses       | Negative cost series     | Soft Red    | `#F08F82` | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) |
+| Profit         | Derived area             | Light Blue  | `#66AACC` | ![#66AACC](https://placehold.co/20x20/66AACC/66AACC.png) |
+| Gridlines      | Structural reference     | Grey        | `#AFAFAF` | ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) |
+| Text / Axes    | Typography & structure   | Black       | `#000000` | ![#000000](https://placehold.co/20x20/000000/000000.png) |
+| Background     | Chart background         | White       | `#FFFFFF` | ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) |
+
+
+## 4. Axes Specification
+
+| Property         | X-Axis Specification       | Y-Axis Specification                 |
+|------------------|----------------------------|--------------------------------------|
+| Content          | Year                       | Monetary values                      |
+| Units            | —                          | USD / EUR / Thousands                |
+| Scale            | —                          | Linear                               |
+| Axis color       | `#000000`                  | `#000000`                            |
+| Axis thickness   | **1.25 px**                | **1.25 px**                          |
+| Tick color       | `#000000`                  | `#000000`                            |
+| Tick thickness   | **1 px**                   | **1 px**                             |
+| Font             | Manrope                    | Manrope                              |
+| Tick label size  | 12–14 px                   | 12–14 px                             |
+
+## 5. Grid Lines
+
+| Property | Specification |
+|------|--------------|
+| Orientation | Horizontal & vertical |
+| Color | `#AFAFAF` |
+| Thickness | **1 px** |
+| Style | Solid |
+| Minor gridlines | Not permitted |
+| Z-order | Behind all plot elements |
+
+## 6. Data Series Styling
+
+### Revenues
+
+| Property | Specification |
+|----------|---------------|
+| Representation | Line |
+| Color | `#00679B` ![#00679B](https://placehold.co/20x20/00679B/00679B.png) |
+| Line width | **4 px** |
+| Line style | Solid |
+| Markers | Optional (small, circular) |
+| Z-order | Above profit area |
+
+### Expenses
+
+| Property | Specification |
+|----------|---------------|
+| Representation | Line |
+| Color | `#F08F82` ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) |
+| Line width | **4 px** |
+| Line style | Solid |
+| Markers | Optional (small, circular) |
+| Z-order | Above profit area |
+
+### Profit (Derived)
+
+| Property | Specification |
+|----------|---------------|
+| Representation | Area between Revenues and Expenses |
+| Fill color | `#66AACC` ![#66AACC](https://placehold.co/20x20/66AACC/66AACC.png) |
+| Opacity | ~35% |
+| Border | None |
+| Hatching | Not permitted |
+| Z-order | Behind both line series |
+
+**Rule:**  
+Profit is a **derived value** and must **not** be shown as a standalone line.
+
+## 7. Typography
+
+Font family for **all text**: **Manrope**  
+Fallback (only if Manrope fails): **Open Sans**
+
+| Element | Size | Weight | Color |
+|------|------|------|------|
+| Chart title | 20–22 px | Medium | `#000000` |
+| Axis labels | 14–16 px | Regular | `#000000` |
+| Tick labels | 12–14 px | Regular | `#000000` |
+| Legend text | 14 px | Regular | `#000000` |
+
+## 8. Legend Specification
+
+| Property | Specification |
+|------|--------------|
+| Position | Upper left |
+| Font | Manrope |
+| Font size | 12–14 px |
+| Text color | `#000000` |
+| Background | White `#FFFFFF` |
+| Border | 1 px solid `#000000` |
+| Padding | ~10% internal spacing |
+
+Legend symbols **must exactly match** the line color, thickness, and style used in the chart.
 
 ---
 
@@ -940,14 +1053,9 @@ Legend symbols must exactly match the line color and thickness used in the chart
 
 ---
 
-# 5. Report Visualization  
-(Define report typography, layout rules, table formatting, header hierarchy.)
+# 5. Website Guidelines
 
----
-
-# 6. Website Guidelines
-
-## 6.1 Website / Dashboard Font Sizes
+## 5.1 Website / Dashboard Font Sizes
 
 ### Headings
 - H1: 40–48 px  
@@ -971,7 +1079,7 @@ Legend symbols must exactly match the line color and thickness used in the chart
 
 ---
 
-# 7. Social Media Guidelines
+# 6. Social Media Guidelines
 
 ### Titles & Headings  
 (Define title sizes, contrast rules, spacing.)
