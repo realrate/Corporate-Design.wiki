@@ -1051,6 +1051,106 @@ Legend symbols **must exactly match** the line color, thickness, and style used 
 
 ## 4.8 Index 
 
+## Layout Overview
+
+| Element          | Spec                            |
+|------------------|----------------------------------|
+| Layout           | Two vertically stacked subplots |
+| X-axis           | Shared (Year)                   |
+| Background       | White `#FFFFFF` ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) |
+| Style            | Flat, minimal, analytical        |
+| Gradients/Shadows| Not permitted                   |
+| Font             | **Manrope** (fallback: Open Sans) |
+
+## Top Plot — Economic Capital Ratio
+
+### Company Highlight Line
+
+| Property         | Specification |
+|------------------|---------------|
+| Representation   | Line + circular markers |
+| Line Color       | RealRate Dark Blue `#00679B` ![#00679B](https://placehold.co/20x20/00679B/00679B.png) |
+| Line Width       | **2 px** |
+| Marker Style     | Circle (`o`), same color |
+| Marker Size      | Small (8–10 px) |
+| Z-order          | Above bars |
+| Legend Label     | *[Company Name]* (e.g. “Saker Aviation Services Inc”) |
+
+### Industry Percentile Bars
+
+| Element            | Specification |
+|---------------------|---------------|
+| Bar Fill            | RealRate Light Blue `#66AACC` ![#66AACC](https://placehold.co/20x20/66AACC/66AACC.png) |
+| Bar Border          | None |
+| Bar Width           | Uniform |
+| Median Line Color   | Black `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png) |
+| 90th Percentile Cap | Green `#86CC82` ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) |
+| 10th Percentile Cap | Red `#F08F82` ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) |
+| Cap Style           | Horizontal line, thickness: 1.5 px |
+| Value Labels        | Black text above bars, font: Manrope, 12–14 px |
+
+### Y-Axis (Top Plot)
+
+| Property         | Specification |
+|------------------|---------------|
+| Label            | *Economic Capital Ratio* |
+| Units            | Ratio / % |
+| Axis Color       | Black `#000000` |
+| Axis Thickness   | **1.25 px** |
+| Tick Thickness   | **1 px** |
+| Tick Labels      | Manrope, 12–14 px |
+| Gridlines        | Grey `#AFAFAF` ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png), solid, 1 px |
+
+## Bottom Plot — Absolute Change (%-points)
+
+| Property            | Specification |
+|---------------------|---------------|
+| Positive Bars       | RealRate Green `#86CC82` ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) |
+| Negative Bars       | RealRate Red `#F08F82` ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) |
+| Bar Width           | Consistent with top bars |
+| Axis Line at Zero   | Black `#4A4A4A` ![#4A4A4A](https://placehold.co/20x20/4A4A4A/4A4A4A.png), 1.25 px solid |
+| Y-Axis Label        | *Absolute Change (%-points)* |
+| Y-Axis Style        | Same as top plot (black, 1.25 px) |
+
+## Shared X-Axis
+
+| Property         | Specification |
+|------------------|---------------|
+| Label            | *Year* |
+| Axis Color       | Black `#000000` |
+| Axis Thickness   | 1.25 px |
+| Tick Labels      | Manrope, 12–14 px |
+| Tick Color       | Black |
+| Tick Thickness   | 1 px |
+| Gridlines        | Horizontal + vertical, grey `#AFAFAF`, 1 px |
+| Minor Ticks      | Not permitted |
+
+## Legend
+
+| Property        | Specification |
+|------------------|---------------|
+| Position         | Upper right (top plot) |
+| Background       | White `#FFFFFF` |
+| Border           | Black `#000000`, 1 px |
+| Font             | Manrope |
+| Font Size        | 12–14 px |
+| Symbols          | Match line colors + thickness |
+
+## Color Palette (Used in This Chart)
+
+| Element                  | HEX       | Swatch |
+|---------------------------|-----------|--------|
+| Company Line              | `#00679B` | ![#00679B](https://placehold.co/20x20/00679B/00679B.png) |
+| Percentile Bar Fill      | `#66AACC` | ![#66AACC](https://placehold.co/20x20/66AACC/66AACC.png) |
+| 90th Percentile Cap       | `#86CC82` | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) |
+| 10th Percentile Cap       | `#F08F82` | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) |
+| Median Line & Labels      | `#000000` | ![#000000](https://placehold.co/20x20/000000/000000.png) |
+| Gridlines                 | `#AFAFAF` | ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) |
+| Background                | `#FFFFFF` | ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) |
+| Positive Δ Bar            | `#86CC82` | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) |
+| Negative Δ Bar            | `#F08F82` | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) |
+| Zero Reference Line       | `#4A4A4A` | ![#4A4A4A](https://placehold.co/20x20/4A4A4A/4A4A4A.png) |
+
 ---
 
 # 5. Website Guidelines
