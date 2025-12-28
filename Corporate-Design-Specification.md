@@ -364,7 +364,7 @@ Nodes always use RealRate effect colors.
 
 ### Default Rule
 
-- ECR values appear **only on arrows**, not inside nodes.
+- ECR values appear **only in nodes**, with exception below.
 
 ### Exception: Split Effects
 
