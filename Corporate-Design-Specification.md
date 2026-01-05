@@ -1263,7 +1263,7 @@ The legend container must be visually enclosed and clearly separated from the pl
 ### Mandatory Legend Entries
 
 | Legend Label | Meaning | Visual Encoding (Must Match Chart Exactly) |
-|---|
+|---|---|---|
 | Company | Highlighted company ECR | Line with circular markers; color `#3DBACD`; line width 2 px; marker size 8–10 px |
 
 ### 4.8.7 Explicit Exclusions
