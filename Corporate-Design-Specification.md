@@ -1070,12 +1070,20 @@ The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived *
 | Purpose | Subtle boundary reinforcement |
 
 ## 9. Axes & Spines
-| Spine | Color | Thickness |
-|------|------|-----------|
-| Left | `#000000` | 1.25 px |
-| Bottom | `#000000` | 1.25 px |
-| Top | `#AFAFAF` | **0.5 px** |
-| Right | `#AFAFAF` | **0.5 px** |
+
+| Spine | Status | Color | Thickness |
+|------|--------|------|-----------|
+| Left | Visible | `#000000` | 1.25 px |
+| Bottom | Visible | `#000000` | 1.25 px |
+| Top | **Not drawn** | — | — |
+| Right | **Not drawn** | — | — |
+
+**Rules**
+- P&L charts must use an **open frame**.
+- **Top and right spines must not be rendered**.
+- Structural orientation is provided exclusively by the **left (value)** and **bottom (time)** axes.
+- Gridlines may extend across the plot area, but **no bounding line** is allowed on the top or right.
+
 
 ## 10. Typography
 Font family: **Manrope**
