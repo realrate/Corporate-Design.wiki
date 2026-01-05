@@ -1128,7 +1128,7 @@ Legend symbols must **exactly match** line widths, colors, and area styling.
 | Element | Specification |
 |---|---|
 | Layout | **Single chart (one plot)** |
-| Background | White `#FFFFFF` |
+| Background | White `#FFFFFF` ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) |
 | Style | Flat, minimal, analytical |
 | Gradients / Shadows | Not permitted |
 | Font | Manrope (fallback: Open Sans) |
@@ -1143,7 +1143,7 @@ Legend symbols must **exactly match** line widths, colors, and area styling.
 | Property | Specification |
 |---|---|
 | Representation | Line with circular markers |
-| Line Color | `#3DBACD` ![swatch](png_placeholder_3DBACD.png) |
+| Line Color | `#3DBACD` ![#3DBACD](https://placehold.co/20x20/3DBACD/3DBACD.png) |
 | Line Width | 2 px |
 | Marker Style | Circle (`o`) |
 | Marker Size | 8–10 px |
@@ -1154,32 +1154,34 @@ Legend symbols must **exactly match** line widths, colors, and area styling.
 
 ### 4.8.3 Industry Distribution (Percentile-Based)
 
-The industry distribution is shown per year and represents cross-sectional percentiles across all companies.
+The industry distribution is shown **per year** and represents **cross-sectional percentiles** across all companies.
+
+---
 
 #### Industry Interquartile Bars (IQR)
 
 | Property | Lower Industry Bar (25th Percentile) | Upper Industry Bar (75th Percentile) |
 |---|---|---|
 | Representation | Vertical bar segment | Vertical bar segment |
-| Fill Color | `#3DBACD` ![swatch](png_placeholder_3DBACD.png) | `#3DBACD` ![swatch](png_placeholder_3DBACD.png) |
+| Fill Color | `#3DBACD` ![#3DBACD](https://placehold.co/20x20/3DBACD/3DBACD.png) | `#3DBACD` ![#3DBACD](https://placehold.co/20x20/3DBACD/3DBACD.png) |
 | Border | Same as fill | Same as fill |
 | Width | Uniform | Uniform |
-| Cap | **Horizontal cap, 3 px, `#00679B`** ![swatch](png_placeholder_00679B.png) | **Horizontal cap, 3 px, `#00679B`** ![swatch](png_placeholder_00679B.png) |
+| Cap | **3 px, `#00679B`** ![#00679B](https://placehold.co/20x20/00679B/00679B.png) | **3 px, `#00679B`** ![#00679B](https://placehold.co/20x20/00679B/00679B.png) |
 
-Together, the two bars encode the interquartile range (25th–75th percentile).
+Together, the two bars encode the **interquartile range (25th–75th percentile)**.
 
 ---
 
-#### Median Marker
+#### Median Marker — 50th Percentile
 
 | Property | Specification |
 |---|---|
 | Representation | Horizontal marker |
-| Color | Black `#000000` ![swatch](png_placeholder_000000.png) |
+| Color | Black `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png) |
 | Thickness | **3 px** |
 | Placement Rule | Computed from data and rendered directly over the interquartile bars |
 | Z-Order | Above industry bars |
-| Labels | **Numeric median value shown in black (12–14 px) at/just above the marker** |
+| Labels | **Numeric median value shown in black (12–14 px) at or just above the marker** |
 | Legend Entry | Median (50th Percentile) |
 
 ##### Median Connector (Across Years)
@@ -1187,7 +1189,7 @@ Together, the two bars encode the interquartile range (25th–75th percentile).
 | Property | Specification |
 |---|---|
 | Representation | Line segments connecting medians across years |
-| Color | Black `#000000` ![swatch](png_placeholder_000000.png) |
+| Color | Black `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png) |
 | Thickness | 1.5 px |
 | Connection Rule | **Connect only from the right end of the previous year’s median marker to the left end of the next year’s median marker** |
 
@@ -1199,15 +1201,16 @@ Together, the two bars encode the interquartile range (25th–75th percentile).
 
 | Component | Specification |
 |---|---|
-| Vertical Whisker Line | Black `#000000` ![swatch](png_placeholder_000000.png), **0.75 px** |
+| Vertical Whisker Line | Black `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png), **0.75 px** |
 | Layering | **Rendered behind numeric labels** |
+| Meaning | Connects outer percentile caps |
 
 ##### Whisker Caps
 
 | Cap | Specification |
 |---|---|
-| Lower Whisker Cap | `#C04A3A` ![swatch](png_placeholder_C04A3A.png), **2 px** |
-| Upper Whisker Cap | `#419453` ![swatch](png_placeholder_419453.png), **2 px** |
+| Lower Whisker Cap (10th Percentile) | `#C04A3A` ![#C04A3A](https://placehold.co/20x20/C04A3A/C04A3A.png), **2 px** |
+| Upper Whisker Cap (90th Percentile) | `#419453` ![#419453](https://placehold.co/20x20/419453/419453.png), **2 px** |
 
 ---
 
@@ -1215,7 +1218,7 @@ Together, the two bars encode the interquartile range (25th–75th percentile).
 
 | Property | Specification |
 |---|---|
-| Color | Black `#000000` ![swatch](png_placeholder_000000.png) |
+| Color | Black `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png) |
 | Font | Manrope |
 | Size | 12–14 px |
 | Placement | Adjacent to corresponding caps or markers |
@@ -1231,7 +1234,7 @@ Together, the two bars encode the interquartile range (25th–75th percentile).
 |---|---|---|
 | Label | Year | Economic Capital Ratio |
 | Units | — | Ratio / % |
-| Axis Color | Black `#000000` ![swatch](png_placeholder_000000.png) | Black `#000000` ![swatch](png_placeholder_000000.png) |
+| Axis Color | `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png) | `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png) |
 | Axis Thickness | 1.25 px | 1.25 px |
 | Tick Color | Black | Black |
 | Tick Thickness | 1 px | 1 px |
@@ -1242,7 +1245,7 @@ Together, the two bars encode the interquartile range (25th–75th percentile).
 
 | Property | Specification |
 |---|---|
-| Color | Grey `#AFAFAF` ![swatch](png_placeholder_AFAFAF.png) |
+| Color | `#AFAFAF` ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) |
 | Style | Solid |
 | Thickness | **0.5 px** |
 | Orientation | Horizontal + vertical |
@@ -1255,8 +1258,8 @@ Together, the two bars encode the interquartile range (25th–75th percentile).
 |---|---|
 | Top | Removed (open) |
 | Right | Removed (open) |
-| Left | Black `#000000` ![swatch](png_placeholder_000000.png), 1.25 px |
-| Bottom | Black `#000000` ![swatch](png_placeholder_000000.png), 1.25 px |
+| Left | `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png), 1.25 px |
+| Bottom | `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png), 1.25 px |
 
 ---
 
@@ -1271,13 +1274,14 @@ Together, the two bars encode the interquartile range (25th–75th percentile).
 | 90th Percentile | Upper whisker cap |
 | 10th Percentile | Lower whisker cap |
 
-Legend symbols must exactly match the orientation, thickness, and color used in the chart.
+Legend symbols must **exactly match** the orientation, thickness, and color used in the chart.
 
 ---
 
 ### 4.8.7 Explicit Exclusions
 
-The following are not permitted in the Index chart:
+The following are **not permitted** in the Index chart:
+
 - Industry mean markers or labels  
 - Bottom subplot (absolute change)  
 - Zero-forced Y-axis  
