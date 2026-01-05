@@ -1134,8 +1134,6 @@ Legend symbols must **exactly match** line widths, colors, and area styling.
 | Font | Manrope (fallback: Open Sans) |
 | Y-Axis Baseline | Dynamic; must not start at zero and may extend below zero |
 
----
-
 ### 4.8.2 Main Plot — Economic Capital Ratio (ECR)
 
 #### Company Highlight Line
@@ -1150,13 +1148,9 @@ Legend symbols must **exactly match** line widths, colors, and area styling.
 | Z-Order | Above all industry elements |
 | Legend Label | `[Company Name]` |
 
----
-
 ### 4.8.3 Industry Distribution (Percentile-Based)
 
 The industry distribution is shown **per year** and represents **cross-sectional percentiles** across all companies.
-
----
 
 #### Industry Interquartile Bars (IQR)
 
@@ -1169,8 +1163,6 @@ The industry distribution is shown **per year** and represents **cross-sectional
 | Cap | **3 px, `#00679B`** ![#00679B](https://placehold.co/20x20/00679B/00679B.png) | **3 px, `#00679B`** ![#00679B](https://placehold.co/20x20/00679B/00679B.png) |
 
 Together, the two bars encode the **interquartile range (25th–75th percentile)**.
-
----
 
 #### Median Marker — 50th Percentile
 
@@ -1193,8 +1185,6 @@ Together, the two bars encode the **interquartile range (25th–75th percentile)
 | Thickness | 1.5 px |
 | Connection Rule | **Connect only from the right end of the previous year’s median marker to the left end of the next year’s median marker** |
 
----
-
 #### Whiskers — Outer Percentile Range
 
 ##### Whisker Lines
@@ -1212,8 +1202,6 @@ Together, the two bars encode the **interquartile range (25th–75th percentile)
 | Lower Whisker Cap (10th Percentile) | `#C04A3A` ![#C04A3A](https://placehold.co/20x20/C04A3A/C04A3A.png), **2 px** |
 | Upper Whisker Cap (90th Percentile) | `#419453` ![#419453](https://placehold.co/20x20/419453/419453.png), **2 px** |
 
----
-
 #### Percentile Labels
 
 | Property | Specification |
@@ -1223,8 +1211,6 @@ Together, the two bars encode the **interquartile range (25th–75th percentile)
 | Size | 12–14 px |
 | Placement | Adjacent to corresponding caps or markers |
 | Content | Numeric value and/or percentile designation |
-
----
 
 ### 4.8.4 Axes & Grid
 
@@ -1250,8 +1236,6 @@ Together, the two bars encode the **interquartile range (25th–75th percentile)
 | Thickness | **0.5 px** |
 | Orientation | Horizontal + vertical |
 
----
-
 ### 4.8.5 Spines
 
 | Spine | Specification |
@@ -1261,20 +1245,39 @@ Together, the two bars encode the **interquartile range (25th–75th percentile)
 | Left | `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png), 1.25 px |
 | Bottom | `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png), 1.25 px |
 
----
+## 4.8.6 Legend (Mandatory Entries)
 
-### 4.8.6 Legend (Mandatory Entries)
-
-| Legend Label | Meaning |
+### Legend Container Specification
+| Property | Specification |
 |---|---|
-| Company | Highlighted company ECR |
-| 75th Percentile | Upper industry bar (IQR) |
-| Median (50th) | Median marker (with connector segments) |
-| 25th Percentile | Lower industry bar (IQR) |
-| 90th Percentile | Upper whisker cap |
-| 10th Percentile | Lower whisker cap |
+| Position | Upper left (inside plot area) |
+| Background | White `#FFFFFF` |
+| Border | 1 px solid `#000000` |
+| Padding | ~10% uniform internal padding |
+| Font | Manrope |
+| Font Size | 12–14 px |
+| Z-Order | Above all plot elements |
 
-Legend symbols must **exactly match** the orientation, thickness, and color used in the chart.
+The legend container must be visually enclosed and clearly separated from the plotting area using the defined border. Transparent, floating, or borderless legends are not permitted.
+
+### Mandatory Legend Entries
+
+| Legend Label | Meaning | Visual Encoding (Must Match Chart Exactly) |
+|---|---|---|
+| Company | Highlighted company ECR | Line with circular markers; color `#3DBACD`; line width 2 px; marker size 8–10 px |
+| 75th Percentile | Upper industry bar (IQR) | Vertical bar segment; fill `#3DBACD`; cap 3 px in `#00679B` |
+| Median (50th) | Median marker (with connector segments) | Horizontal marker; color `#000000`; thickness 3 px; includes median connector segments (1.5 px) |
+| 25th Percentile | Lower industry bar (IQR) | Vertical bar segment; fill `#3DBACD`; cap 3 px in `#00679B` |
+| 90th Percentile | Upper whisker cap | Horizontal cap; color `#419453`; thickness 2 px |
+| 10th Percentile | Lower whisker cap | Horizontal cap; color `#C04A3A`; thickness 2 px |
+
+### Legend Compliance Rules
+- Legend symbols must **exactly replicate** the geometry, orientation, color, and stroke thickness used in the chart.
+- Abstracted or symbolic legend icons are not permitted.
+- Percentile semantics must be **explicitly labeled**; implicit percentile encoding is not allowed.
+- Industry means, averages, or secondary indicators are **explicitly excluded**.
+- Legend entry order should reflect vertical interpretation logic:  
+  **Company → IQR (75th / 25th) → Median → Whiskers (90th / 10th)**.
 
 ---
 
