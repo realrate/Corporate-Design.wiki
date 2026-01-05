@@ -949,7 +949,7 @@ The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived *
 | Content | Calendar year | Monetary values |
 | Format | **YYYY (4-digit integers only)** | Plain numbers |
 | Decimals | Not permitted | Not permitted |
-| Thousands separator | — | **None** |
+| Thousands separator | — | **Yes** |
 | Scale | — | Linear |
 | Units | — | USD / EUR / thousands |
 | Axis color (primary) | `#000000` | `#000000` (left) |
