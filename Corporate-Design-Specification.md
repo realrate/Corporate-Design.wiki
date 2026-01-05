@@ -933,119 +933,185 @@ Legend symbols must exactly match the line color and thickness used in the chart
 
 ## 4.7 P&L  
 
-The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived **Profit** over time.  
+# 4.7 P&L 
 
-## 2. Background & Layout
+The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived **Profit / Loss** over time.  
 
-### Background
-- Color: **White** `#FFFFFF`
+## 1. Background & Layout
+- Background color: **White `#FFFFFF`**
 - Gradients: **Not permitted**
 - Shadows: **Not permitted**
 - Textures: **Not permitted**
-- Style: Flat, analytical
+- Style: Flat, analytical, data-centric
 
-## 3. Color Palette
+## 2. Axes Specification (X & Y)
 
-Only RealRate-approved colors may be used.
+| Property | X-Axis | Y-Axis |
+|--------|-------|-------|
+| Content | Calendar year | Monetary values |
+| Format | **YYYY (4-digit integers only)** | Plain numbers |
+| Decimals | Not permitted | Not permitted |
+| Thousands separator | — | **None** |
+| Scale | — | Linear |
+| Units | — | USD / EUR / thousands |
+| Axis color (primary) | `#000000` | `#000000` (left) |
+| Axis color (secondary) | — | `#AFAFAF` (right) |
+| Axis thickness | 1.25 px | 1.25 px (left), **0.5 px (right)** |
+| Tick color | `#000000` | `#000000` |
+| Tick thickness | 1 px | 1 px |
+| Font | Manrope | Manrope |
+| Tick label size | 12–14 px | 12–14 px |
 
-| Element        | Meaning                 | Color Name  | HEX       | Swatch |
-|----------------|--------------------------|-------------|-----------|--------|
-| Revenues       | Primary positive series  | Dark Blue   | `#00679B` | ![#00679B](https://placehold.co/20x20/00679B/00679B.png) |
-| Expenses       | Negative cost series     | Soft Red    | `#F08F82` | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) |
-| Profit         | Derived area             | Light Blue  | `#66AACC` | ![#66AACC](https://placehold.co/20x20/66AACC/66AACC.png) |
-| Gridlines      | Structural reference     | Grey        | `#AFAFAF` | ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) |
-| Text / Axes    | Typography & structure   | Black       | `#000000` | ![#000000](https://placehold.co/20x20/000000/000000.png) |
-| Background     | Chart background         | White       | `#FFFFFF` | ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) |
-
-
-## 4. Axes Specification
-
-| Property         | X-Axis Specification       | Y-Axis Specification                 |
-|------------------|----------------------------|--------------------------------------|
-| Content          | Year                       | Monetary values                      |
-| Units            | —                          | USD / EUR / Thousands                |
-| Scale            | —                          | Linear                               |
-| Axis color       | `#000000`                  | `#000000`                            |
-| Axis thickness   | **1.25 px**                | **1.25 px**                          |
-| Tick color       | `#000000`                  | `#000000`                            |
-| Tick thickness   | **1 px**                   | **1 px**                             |
-| Font             | Manrope                    | Manrope                              |
-| Tick label size  | 12–14 px                   | 12–14 px                             |
-
-## 5. Grid Lines
-
+## 3. Gridlines
 | Property | Specification |
-|------|--------------|
+|--------|---------------|
 | Orientation | Horizontal & vertical |
 | Color | `#AFAFAF` |
-| Thickness | **1 px** |
+| Thickness | **0.5 px** |
 | Style | Solid |
 | Minor gridlines | Not permitted |
 | Z-order | Behind all plot elements |
 
-## 6. Data Series Styling
+## 4. Revenues (Line Series)
 
-### Revenues
+### Color
+| Preview | Name | HEX |
+|-------|------|-----|
+| PNG | Revenue Green | `#419453` |
 
+### Styling
 | Property | Specification |
-|----------|---------------|
+|--------|---------------|
 | Representation | Line |
-| Color | `#00679B` ![#00679B](https://placehold.co/20x20/00679B/00679B.png) |
-| Line width | **4 px** |
+| Line width | **3.25 px** |
 | Line style | Solid |
-| Markers | Optional (small, circular) |
-| Z-order | Above profit area |
+| Markers | Circle |
+| Marker size | ~7 px |
+| Marker stroke | ~1.5 px |
+| Marker fill | White |
+| Z-order | Top |
 
-### Expenses
+## 5. Expenses (Line Series)
 
+### Color
+| Preview | Name | HEX |
+|-------|------|-----|
+| PNG | Expense Red | `#C04A3A` |
+
+### Styling
 | Property | Specification |
-|----------|---------------|
+|--------|---------------|
 | Representation | Line |
-| Color | `#F08F82` ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) |
-| Line width | **4 px** |
+| Line width | **3.25 px** |
 | Line style | Solid |
-| Markers | Optional (small, circular) |
-| Z-order | Above profit area |
+| Markers | Circle |
+| Marker size | ~7 px |
+| Marker stroke | ~1.5 px |
+| Marker fill | White |
+| Z-order | Top |
 
-### Profit (Derived)
+## 6. Profit Area (Derived)
 
+### Color
+| Preview | Name | HEX |
+|-------|------|-----|
+| PNG | Profit Green | `#419453` |
+
+### Base Area
 | Property | Specification |
-|----------|---------------|
-| Representation | Area between Revenues and Expenses |
-| Fill color | `#66AACC` ![#66AACC](https://placehold.co/20x20/66AACC/66AACC.png) |
-| Opacity | ~35% |
-| Border | None |
-| Hatching | Not permitted |
-| Z-order | Behind both line series |
+|--------|---------------|
+| Representation | Area between revenue and expense |
+| Fill opacity | **20%** |
+| Border | 0.5 px, same color |
+| Z-order | Below lines |
 
-**Rule:**  
-Profit is a **derived value** and must **not** be shown as a standalone line.
+### Internal Pattern
+| Property | Specification |
+|--------|---------------|
+| Pattern type | Solid horizontal micro-lines |
+| Stroke width | **0.25 px** |
+| Opacity | **50%** |
+| Orientation | Horizontal |
+| Spacing | Very dense (≈ 0.25 px perceived) |
+| Clipping | **Strictly clipped to shaded area** |
+| Z-order | Above fill, below lines |
 
-## 7. Typography
+## 7. Loss Area (Derived)
 
-Font family for **all text**: **Manrope**  
-Fallback (only if Manrope fails): **Open Sans**
+### Color
+| Preview | Name | HEX |
+|-------|------|-----|
+| PNG | Loss Red | `#C04A3A` |
+
+### Base Area
+| Property | Specification |
+|--------|---------------|
+| Representation | Area between revenue and expense |
+| Fill opacity | **20%** |
+| Border | 0.5 px, same color |
+| Z-order | Below lines |
+
+### Internal Pattern
+| Property | Specification |
+|--------|---------------|
+| Pattern type | Solid horizontal micro-lines |
+| Stroke width | **0.25 px** |
+| Opacity | **50%** |
+| Orientation | Horizontal |
+| Spacing | Very dense (≈ 0.25 px perceived) |
+| Clipping | **Strictly clipped to shaded area** |
+| Z-order | Above fill, below lines |
+
+## 8. Contour Lines
+| Property | Specification |
+|--------|---------------|
+| Placement | Revenue & Expense levels |
+| Stroke | **0.5 px** |
+| Opacity | ~60% |
+| Color | Same as respective series |
+| Purpose | Subtle boundary reinforcement |
+
+## 9. Axes & Spines
+| Spine | Color | Thickness |
+|------|------|-----------|
+| Left | `#000000` | 1.25 px |
+| Bottom | `#000000` | 1.25 px |
+| Top | `#AFAFAF` | **0.5 px** |
+| Right | `#AFAFAF` | **0.5 px** |
+
+## 10. Typography
+Font family: **Manrope**
 
 | Element | Size | Weight | Color |
-|------|------|------|------|
+|------|-----|--------|------|
 | Chart title | 20–22 px | Medium | `#000000` |
 | Axis labels | 14–16 px | Regular | `#000000` |
 | Tick labels | 12–14 px | Regular | `#000000` |
 | Legend text | 14 px | Regular | `#000000` |
 
-## 8. Legend Specification
-
+## 11. Legend
 | Property | Specification |
-|------|--------------|
+|--------|---------------|
 | Position | Upper left |
-| Font | Manrope |
-| Font size | 12–14 px |
-| Text color | `#000000` |
 | Background | White `#FFFFFF` |
 | Border | 1 px solid `#000000` |
-| Padding | ~10% internal spacing |
+| Font | Manrope |
+| Font size | 12–14 px |
+| Padding | ~10% |
 
-Legend symbols **must exactly match** the line color, thickness, and style used in the chart.
+### Mandatory Entries
+1. Revenues — green solid line  
+2. Expenses — red solid line  
+3. Profit — green shaded area  
+4. Loss — red shaded area  
+
+Legend symbols must **exactly match** line widths, colors, and area styling.
+
+## 12. Visual Hierarchy (Enforced)
+1. Primary: Revenue & Expense lines (3.25 px)
+2. Secondary: Profit / Loss shaded areas
+3. Tertiary: Area micro-line texture
+4. Structural: Gridlines & soft spines
 
 ---
 
