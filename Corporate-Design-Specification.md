@@ -933,8 +933,6 @@ Legend symbols must exactly match the line color and thickness used in the chart
 
 ## 4.7 P&L  
 
-# 4.7 P&L 
-
 The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived **Profit / Loss** over time.  
 
 ## 1. Background & Layout
@@ -977,7 +975,7 @@ The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived *
 ### Color
 | Preview | Name | HEX |
 |-------|------|-----|
-| PNG | Revenue Green | `#419453` |
+| PNG | Revenue Green | `#419453` |![#419453](https://placehold.co/20x20/419453/419453.png)
 
 ### Styling
 | Property | Specification |
@@ -996,7 +994,7 @@ The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived *
 ### Color
 | Preview | Name | HEX |
 |-------|------|-----|
-| PNG | Expense Red | `#C04A3A` |
+| PNG | Expense Red | `#C04A3A` |![#C04A3A](https://placehold.co/20x20/C04A3A/C04A3A.png)
 
 ### Styling
 | Property | Specification |
@@ -1015,7 +1013,7 @@ The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived *
 ### Color
 | Preview | Name | HEX |
 |-------|------|-----|
-| PNG | Profit Green | `#419453` |
+| PNG | Profit Green | `#419453` |![#419453](https://placehold.co/20x20/419453/419453.png)
 
 ### Base Area
 | Property | Specification |
@@ -1041,7 +1039,7 @@ The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived *
 ### Color
 | Preview | Name | HEX |
 |-------|------|-----|
-| PNG | Loss Red | `#C04A3A` |
+| PNG | Loss Red | `#C04A3A` |![#C04A3A](https://placehold.co/20x20/C04A3A/C04A3A.png)
 
 ### Base Area
 | Property | Specification |
