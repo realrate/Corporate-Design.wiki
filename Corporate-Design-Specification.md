@@ -973,8 +973,8 @@ The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived *
 ## 4. Revenues (Line Series)
 
 ### Color
-| Preview | Name | HEX |
-|-------|------|-----|
+| Preview | Name | HEX | Color|
+|-------|------|-----|-----|
 | PNG | Revenue Green | `#419453` |![#419453](https://placehold.co/20x20/419453/419453.png)
 
 ### Styling
@@ -992,8 +992,8 @@ The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived *
 ## 5. Expenses (Line Series)
 
 ### Color
-| Preview | Name | HEX |
-|-------|------|-----|
+| Preview | Name | HEX | Color|
+|-------|------|-----|-----|
 | PNG | Expense Red | `#C04A3A` |![#C04A3A](https://placehold.co/20x20/C04A3A/C04A3A.png)
 
 ### Styling
@@ -1011,8 +1011,8 @@ The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived *
 ## 6. Profit Area (Derived)
 
 ### Color
-| Preview | Name | HEX |
-|-------|------|-----|
+| Preview | Name | HEX | Color|
+|-------|------|-----|-----|
 | PNG | Profit Green | `#419453` |![#419453](https://placehold.co/20x20/419453/419453.png)
 
 ### Base Area
@@ -1037,8 +1037,8 @@ The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived *
 ## 7. Loss Area (Derived)
 
 ### Color
-| Preview | Name | HEX |
-|-------|------|-----|
+| Preview | Name | HEX | Color|
+|-------|------|-----|-----|
 | PNG | Loss Red | `#C04A3A` |![#C04A3A](https://placehold.co/20x20/C04A3A/C04A3A.png)
 
 ### Base Area
