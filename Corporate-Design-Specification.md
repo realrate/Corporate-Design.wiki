@@ -1123,7 +1123,7 @@ Legend symbols must **exactly match** line widths, colors, and area styling.
 
 ## 4.8 Index 
 
-## Layout Overview
+### Layout Overview
 
 | Element          | Spec                            |
 |------------------|----------------------------------|
