@@ -1263,23 +1263,8 @@ The legend container must be visually enclosed and clearly separated from the pl
 ### Mandatory Legend Entries
 
 | Legend Label | Meaning | Visual Encoding (Must Match Chart Exactly) |
-|---|---|---|
+|---|
 | Company | Highlighted company ECR | Line with circular markers; color `#3DBACD`; line width 2 px; marker size 8–10 px |
-| 75th Percentile | Upper industry bar (IQR) | Vertical bar segment; fill `#3DBACD`; cap 3 px in `#00679B` |
-| Median (50th) | Median marker (with connector segments) | Horizontal marker; color `#000000`; thickness 3 px; includes median connector segments (1.5 px) |
-| 25th Percentile | Lower industry bar (IQR) | Vertical bar segment; fill `#3DBACD`; cap 3 px in `#00679B` |
-| 90th Percentile | Upper whisker cap | Horizontal cap; color `#419453`; thickness 2 px |
-| 10th Percentile | Lower whisker cap | Horizontal cap; color `#C04A3A`; thickness 2 px |
-
-### Legend Compliance Rules
-- Legend symbols must **exactly replicate** the geometry, orientation, color, and stroke thickness used in the chart.
-- Abstracted or symbolic legend icons are not permitted.
-- Percentile semantics must be **explicitly labeled**; implicit percentile encoding is not allowed.
-- Industry means, averages, or secondary indicators are **explicitly excluded**.
-- Legend entry order should reflect vertical interpretation logic:  
-  **Company → IQR (75th / 25th) → Median → Whiskers (90th / 10th)**.
-
----
 
 ### 4.8.7 Explicit Exclusions
 
