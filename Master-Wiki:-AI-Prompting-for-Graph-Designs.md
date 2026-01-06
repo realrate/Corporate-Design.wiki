@@ -32,4 +32,8 @@ Here is what I want you to do. Redesign the attached graph image called P&L with
 
 # Index
 
-Here is what I want you to do. Redesign the attached graph image called Index with the RealRate design specification, however you should take the correct data from this JSON [add website ranking json link]. here are the specifications [add specifications here]
+Here is what I want you to do. Redesign the attached graph image called Index with the RealRate design specification, however you should take the correct data from this JSON [add website ranking json link]. here are the specifications [add specifications here].
+
+<img width="2141" height="1422" alt="Index RE" src="https://github.com/user-attachments/assets/546ede04-0206-42af-9150-37577fbe5acf" />
+<img width="2141" height="1422" alt="Index RE" src="https://github.com/user-attachments/assets/546ede04-0206-42af-9150-37577fbe5acf" />
+
