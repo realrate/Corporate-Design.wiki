@@ -1245,9 +1245,8 @@ Together, the two bars encode the **interquartile range (25th–75th percentile)
 | Left | `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png), 1.25 px |
 | Bottom | `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png), 1.25 px |
 
-## 4.8.6 Legend (Mandatory Entries)
+## 4.8.6 Legend 
 
-### Legend Container Specification
 | Property | Specification |
 |---|---|
 | Position | Upper left (inside plot area) |
@@ -1263,8 +1262,13 @@ The legend container must be visually enclosed and clearly separated from the pl
 ### Mandatory Legend Entries
 
 | Legend Label | Meaning | Visual Encoding (Must Match Chart Exactly) |
-|---|
+|---|---|---|
 | Company | Highlighted company ECR | Line with circular markers; color `#3DBACD`; line width 2 px; marker size 8–10 px |
+| 75th Percentile and 25th Percentile| Upper industry bar (IQR) | Vertical bar segment; fill `#3DBACD`; cap 3 px in `#00679B` |
+| Median (50th) | Median marker (with connector segments) | Horizontal marker; color `#000000`; thickness 3 px; includes median connector segments (1.5 px) |
+| 90th Percentile | Upper whisker cap | Horizontal cap; color `#419453`; thickness 2 px |
+| 10th Percentile | Lower whisker cap | Horizontal cap; color `#C04A3A`; thickness 2 px |
+
 
 ### 4.8.7 Explicit Exclusions
 
