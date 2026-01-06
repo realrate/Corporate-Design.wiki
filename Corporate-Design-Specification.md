@@ -1202,16 +1202,6 @@ Together, the two bars encode the **interquartile range (25th–75th percentile)
 | Lower Whisker Cap (10th Percentile) | `#C04A3A` ![#C04A3A](https://placehold.co/20x20/C04A3A/C04A3A.png), **2 px** |
 | Upper Whisker Cap (90th Percentile) | `#419453` ![#419453](https://placehold.co/20x20/419453/419453.png), **2 px** |
 
-#### Percentile Labels
-
-| Property | Specification |
-|---|---|
-| Color | Black `#000000` ![#000000](https://placehold.co/20x20/000000/000000.png) |
-| Font | Manrope |
-| Size | 12–14 px |
-| Placement | Adjacent to corresponding caps or markers |
-| Content | Numeric value and/or percentile designation |
-
 ### 4.8.4 Axes & Grid
 
 #### Axes (Unified Specification)
