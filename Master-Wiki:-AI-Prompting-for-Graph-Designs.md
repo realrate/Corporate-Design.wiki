@@ -10,13 +10,13 @@
 
 ## Industry-Specific Regression Plot Graph Explanation:
 
-**The graphic is an industry-specific regression scatter plot that evaluates how well a company's Economic Capital Ratio valuation aligns with observed stock market values for a given year and industry. Each point represents one company, positioned by its forecasted valuation metric on the horizontal axis and its observed market valuation metric on the vertical axis. Company labels are shown directly on the plot, enabling firm-level identification, clustering analysis, and outlier detection.
+The graphic is an industry-specific regression scatter plot that evaluates how well a company's Economic Capital Ratio valuation aligns with observed stock market values for a given year and industry. Each point represents one company, positioned by its forecasted valuation metric on the horizontal axis and its observed market valuation metric on the vertical axis. Company labels are shown directly on the plot, enabling firm-level identification, clustering analysis, and outlier detection.
 
 A fitted regression line summarizes the average empirical relationship between forecasted and observed values across the industry. The presence of a shaded band around this line conveys estimation uncertainty, indicating how consistently the relationship holds across companies. An additional theoretical or ideal-fit reference line (typically a 1:1 line) serves as a benchmark for perfect calibration, where forecasted values would exactly match market outcomes.
 
-The overall relationship is characterized by a positive rank correlation reported in the title, indicating that companies with higher model-based valuations tend, on average, to exhibit higher market valuations. However, dispersion around the regression line highlights heterogeneity across firms and limits to explanatory power. Deviations from the theoretical line provide directional signals: observations above the line indicate market valuations exceeding model forecasts (model underestimation), while observations below indicate market valuations falling short of forecasts (model overestimation). Outliers and dense clusters are integral to interpretation, as they may influence both perceived fit and the robustness of the regression.**
+The overall relationship is characterized by a positive rank correlation reported in the title, indicating that companies with higher model-based valuations tend, on average, to exhibit higher market valuations. However, dispersion around the regression line highlights heterogeneity across firms and limits to explanatory power. Deviations from the theoretical line provide directional signals: observations above the line indicate market valuations exceeding model forecasts (model underestimation), while observations below indicate market valuations falling short of forecasts (model overestimation). Outliers and dense clusters are integral to interpretation, as they may influence both perceived fit and the robustness of the regression.
 
-**Graph-Specific Explanation:**
+### Graph-Specific Explanation:
 
 Chart type: Industry-specific regression scatter plot with:
 
@@ -68,7 +68,7 @@ Points above the theoretical line: observed market value > forecast (model under
 
 Points below the theoretical line: observed market value < forecast (model overestimates / market cheaper than model).
 
-## Industry-Specific Prompt: 
+### Industry-Specific Prompt: 
 
 "You are given an industry-specific regression scatter plot comparing an economic capital ratio (x-axis) with an observed stock market value ratio (y-axis) across companies within the same sector.
 
@@ -76,7 +76,9 @@ Explain the graph by first describing what each point represents and why the plo
 
 Discuss the direction and strength of the relationship using the slope of the regression line and the reported correlation measure. Explain how deviations from the reference line indicate systematic under- or overestimation by the model, and how the dispersion and any confidence bands reflect uncertainty and heterogeneity across firms. Conclude by summarizing what the plot implies about model explanatory power, calibration quality, and industry-wide consistency." 
 
-**Results: Each dot is one firm in the Motor Vehicle Parts sector (here, a 2024 cross‑section). Its x‑coordinate is that company’s model output—the RealRate Economic Capital Ratio—and its y‑coordinate is the market outcome—the Observed Stock Market Value Ratio. Because you are looking at many companies at one point in time (one industry/year snapshot) rather than the same company observed repeatedly through time, the scatter reflects cross‑sectional industry dispersion (differences in business mix, leverage, growth expectations, liquidity, governance, special situations, etc.), not time‑series dynamics (no temporal ordering, no trajectories, no within‑firm evolution).
+### Prompt Results:
+
+****Each dot is one firm in the Motor Vehicle Parts sector (here, a 2024 cross‑section). Its x‑coordinate is that company’s model output—the RealRate Economic Capital Ratio—and its y‑coordinate is the market outcome—the Observed Stock Market Value Ratio. Because you are looking at many companies at one point in time (one industry/year snapshot) rather than the same company observed repeatedly through time, the scatter reflects cross‑sectional industry dispersion (differences in business mix, leverage, growth expectations, liquidity, governance, special situations, etc.), not time‑series dynamics (no temporal ordering, no trajectories, no within‑firm evolution).
 
 Regression line vs. reference line
 
@@ -126,7 +128,7 @@ Calibration quality: Because the cloud of points does not cluster tightly around
 
 Industry-wide consistency: The wide dispersion and presence of influential outliers indicate heterogeneous firm behavior within the sector. In other words, the industry does not behave like a single stable mapping from capital ratio to market value ratio; instead, the relationship is inconsistent across firms, implying that segmentation (sub‑industries/business models) or additional drivers would likely be needed for tighter alignment.
 
-If you want to strengthen the diagnostic message of this type of plot, the usual next steps are: report R² (or pseudo‑R²) alongside rank correlation, inspect residuals vs. x for heteroskedasticity, run a robust regression (to reduce outlier leverage), and test whether piecewise slopes (low vs. high capital‑ratio regimes) materially improve fit and calibration.
+If you want to strengthen the diagnostic message of this type of plot, the usual next steps are: report R² (or pseudo‑R²) alongside rank correlation, inspect residuals vs. x for heteroskedasticity, run a robust regression (to reduce outlier leverage), and test whether piecewise slopes (low vs. high capital‑ratio regimes) materially improve fit and calibration.****
 
 ## Industry-Specific Graph-Specific Prompt: 
 
