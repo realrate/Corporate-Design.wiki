@@ -48,13 +48,13 @@ Interpretable as the market-observed valuation / pricing outcome (the “observe
 
 Distribution / notable structure visible in the plot:
 
-A dense cluster of firms appears at similar x-values (roughly around ~1 on the axis), with overlapping labels, implying many companies share comparable forecast ratios but still exhibit variation in observed market ratios.
+A dense cluster of firms appears at similar x-values (eg. roughly around ~1 on the axis), with overlapping labels, implying many companies share comparable forecast ratios but still exhibit variation in observed market ratios.
 
-There is at least one extreme outlier on the y-axis (very large observed ratio, labeled near the top-left). This outlier stretches the y-scale and can visually compress the rest of the points, materially affecting interpretability and potentially the fit.
+There is at least one extreme outlier on the y-axis (eg. very large observed ratio, labeled near the top-left). This outlier stretches the y-scale and can visually compress the rest of the points, materially affecting interpretability and potentially the fit.
 
 Interpretation logic the graphic is designed to support:
 
-Positive association: Higher forecast ratio tends to align with higher observed ratio (consistent with the positive rank correlation = 0.35).
+Positive association: Higher forecast ratio tends to align with higher observed ratio (eg. consistent with the positive rank correlation = 0.35).
 
 Model quality / explanatory power: Assessed by:
 
