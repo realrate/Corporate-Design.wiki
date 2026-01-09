@@ -29,14 +29,14 @@ A shaded uncertainty band around the regression (light blue; typical interpretat
 A theoretical / ideal-fit reference line (orange), visually functioning as a “perfect agreement” benchmark.
 
 Title (industry + year + summary metric):
-“Motor Vehicle Parts 2024 (rank corr: 0.35)”
+"TITLE'
 This indicates:
 
-The industry segment: Motor Vehicle Parts
+The industry segment: [INDUSTRY]
 
-The time slice: 2024
+The time slice: [YEAR]
 
-A rank-based correlation (likely Spearman-style) of 0.35, which is positive but moderate (agreement in ordering exists, but dispersion is meaningful).
+A rank-based correlation (likely Spearman-style) of [NUMBER], which is positive but moderate (agreement in ordering exists, but dispersion is meaningful).
 
 Axes (what is being compared):
 
