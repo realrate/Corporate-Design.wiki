@@ -417,82 +417,92 @@ This enforces a clear visual hierarchy.
 
 ---
 
-# 4.2 Feature Distribution Charts  
-Feature Distribution charts visualize the distribution of feature effects (positive and negative) using RealRate’s standardized histogram and KDE design.  
-Two variants exist:  
-1) **Industry Feature Distribution Chart**  
-2) **Company-Specific Feature Distribution Chart** (same as industry + arrow marker)
+# 4.2 Feature Distribution Charts
 
-All shared specifications are defined once below.
+Feature Distribution Charts visualize the distribution of feature effects (positive and negative) using a standardized RealRate histogram with a KDE overlay.
 
-## 4.2.1 Background
+## Chart Variants
+- **Industry Feature Distribution Chart**
+- **Company-Specific Feature Distribution Chart**  
+  (identical to Industry variant, plus a single arrow indicator)
+
+All common specifications apply to both variants unless explicitly stated otherwise.
+
+---
+
+## 4.2.1 Global Style & Background
 - Background color: **#FFFFFF**
-- No gradients, shadows, textures, or colored backgrounds
-- Clean, flat, analytical style only
+- No gradients, shadows, textures, frames, or colored backgrounds
+- Flat, minimal, analytical appearance
 
 ## 4.2.2 Histogram Bars
 
-### Bar Colors
-| Meaning | Color | HEX |
-|--------|--------|------|
-| Positive Value | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) | `#86CC82` |
-| Negative Value | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) | `#F08F82` |
+### Colors
+| Effect Type | HEX |
+|------------|-----|
+| Positive values | `#419453` ![#419453](https://placehold.co/20x20/419453/419453.png)|
+| Negative values | `#C04A3A` ![#C04A3A](https://placehold.co/20x20/C04A3A/C04A3A.png)|
 
-### Bar Edge Rules
-- No edges
-
-### Bar Width
-- Width: **0.8 × bin width**
-- Uniform across all bars
+### Geometry & Styling
+- Bar width: **0.8 × bin width**
+- Uniform width across all bars
+- No bar edges or outlines
 
 ## 4.2.3 KDE / Density Line
 | Property | Specification |
 |----------|---------------|
-| Color | ![#00679B](https://placehold.co/20x20/00679B/00679B.png) `#00679B` |
+| Color | `#00679B` |
 | Thickness | **2 px** |
-| Line Cap | Round |
 
-## 4.2.4 Axes, Grid Lines, and Outline
+## 4.2.4 Axes & Grid System
 
-| Element | Property | Value |
-|---------|----------|--------|
-| **Grid Lines** | Color | ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) `#AFAFAF` |
-|  | Thickness | **1 px** |
-|  | Style | Solid |
-|  | Minor Grid | **Not permitted** |
-| **Tick Marks** | Color | `#000000` |
-|  | Thickness | **1 px** |
-| **Axes (Spines)** | Visible Sides | Left & Bottom only |
-|  | Color | `#000000` |
-|  | Thickness | **1.25 px** |
-|  | Line Cap | Square |
-| **Outer Frame** | Allowed | No |
-| **Background** | Color | `#FFFFFF` |
+### Grid Lines
+| Property | Value |
+|----------|-------|
+| Color | `#AFAFAF` |
+| Thickness | **0.5 px** |
+| Style | Solid |
+| Minor grid lines | Not permitted |
 
-## 4.2.5 Typography (Manrope)
+### Axes & Ticks
+| Element | Specification |
+|--------|---------------|
+| Visible axes | Left & Bottom only |
+| Axis color | `#000000` |
+| Axis thickness | **1.25 px** |
+| Line cap | Square |
+| Tick color | `#000000` |
+| Tick thickness | **1 px** |
+
+### Frames
+- Outer frame: **Not allowed**
+
+## 4.2.5 Typography
+
+Font family for all text: **Manrope**
+
 | Element | Size | Weight | Color |
-|---------|-------|---------|--------|
-| Chart Title | 20–22 px | Medium–Semibold | `#000000` |
-| Axis Labels | 14–16 px | Regular–Medium | `#000000` |
-| Axis Tick Labels | 12–14 px | Regular | `#000000` |
+|--------|------|--------|-------|
+| Chart title | 20–22 px | Medium–Semibold | `#000000` |
+| Axis labels | 14–16 px | Regular–Medium | `#000000` |
+| Axis tick labels | 12–14 px | Regular | `#000000` |
 
-Font Family for all text: **Manrope**
+## 4.2.6 Company-Specific Indicator (Company Charts Only)
 
-# 4.2.6 Company-Specific Add-On (Only for Company Charts)
+The company-specific variant applies **all specifications above** and adds a single marker to highlight the company’s bar.
 
-The Company-Specific Feature Distribution Chart follows **all rules above**, with one added indicator:
-
-## Downward Arrow Indicator
+### Downward Arrow Indicator
 | Property | Specification |
 |----------|---------------|
 | Shape | Solid downward triangle (▼) or vector arrow |
 | Color | `#000000` |
 | Size | Height 8–12 px; width ≈ 1.2 × height |
-| Position | Centered directly above the company’s bar |
-| Vertical Offset | 2–4 px above bar top |
+| Position | Centered above the corresponding company bar |
+| Vertical offset | 2–4 px above bar top |
 | Stroke | None (flat filled shape) |
 
-The bar itself is **not modified** beyond this indicator.
+- The histogram bar itself remains unchanged.
+- No additional annotations or styling differences are permitted.
 
 ---
 
@@ -535,7 +545,6 @@ Regression plots exist in two variants:
 | Color | RealRate Dark Blue `#00679B` |
 | Thickness | **2 px** |
 | Style | Solid |
-| Line Cap | Round |
 
 ## 4.3.4 Theoretical Fit Line
 | Property | Specification |
@@ -543,7 +552,6 @@ Regression plots exist in two variants:
 | Color | RealRate Negative Soft Red `#F08F82` |
 | Thickness | **2 px** |
 | Style | Solid |
-| Line Cap | Round |
 
 ## 4.3.5 Confidence Band
 | Element | Specification |
@@ -575,7 +583,7 @@ Regression plots exist in two variants:
 | Element | Specification |
 |---------|--------------|
 | Major Gridlines | Grey `#AFAFAF` |
-| Thickness | **1 px** |
+| Thickness | **0.5 px** |
 | Style | Solid |
 | Minor Gridlines | Not permitted |
 | Position | Behind all plot elements |
