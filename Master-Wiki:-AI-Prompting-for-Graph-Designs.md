@@ -156,50 +156,6 @@ Explicitly explain how to read deviations from the theoretical line: points abov
 # Balance Sheet
 ![ameritek_balance_sheet_realrate](https://github.com/user-attachments/assets/f8a2ef9b-73d9-4ffa-8f24-91e13f4cad16)
 
-The balance sheet plot visualizes the development of a company’s financial position over time by comparing assets and liabilities across multiple periods.
-
-Assets are represented as an upward-sloping line, indicating the total economic resources owned by the company in each period.
-
-Liabilities are shown as a separate line, typically below assets, representing the company’s financial obligations.
-
-The difference between assets and liabilities corresponds to equity, which is visually emphasized as the shaded area between the two lines.
-
-The shaded equity area reflects the accumulation of past profits and retained earnings. An expanding shaded area indicates strengthening equity and improving financial resilience, while a narrowing area would suggest pressure on the balance sheet.
-
-The x-axis shows time (e.g., years), enabling comparison across periods.
-The y-axis shows monetary values in consistent units (e.g., thousands of USD), allowing direct magnitude comparison.
-
-From a financial interpretation perspective:
-
-Assets are expected to remain above liabilities in a healthy balance sheet.
-
-Increasing assets combined with decreasing or stable liabilities signal balance sheet strengthening.
-
-Equity growth over time indicates improved solvency and financial stability.
-
-If liabilities were to exceed assets, the shaded equity area would invert, indicating negative equity and financial distress.
-
-Overall, the plot provides a high-level, intuitive summary of balance sheet dynamics, highlighting how assets, liabilities, and equity evolve jointly over time and how financial strength accumulates or erodes across periods.
-
-### Prompt: Balance Sheet Plot Interpretation
-
-You are given a balance sheet plot that shows the evolution of a company’s assets and liabilities over time.
-
-Interpret the graph as follows:
-
-Explain what the assets and liabilities lines represent and how they change across the observed periods.
-
-Describe the shaded area between assets and liabilities as equity, defined as the difference between total assets and total liabilities.
-
-Analyze how equity evolves over time and what this implies about the company’s accumulated profits and financial strength.
-
-Comment on whether assets consistently exceed liabilities and why this is important for balance sheet stability.
-
-Discuss what increasing assets, decreasing liabilities, or an expanding equity area indicate about solvency and long-term financial health.
-
-Refer to the x-axis as time (e.g., years) and the y-axis as monetary values in consistent units (e.g., thousands of USD).
-
-Provide a concise, analytical explanation suitable for a financial audience, focusing on balance sheet dynamics, equity development, and overall financial stability.
 
 ----
 
