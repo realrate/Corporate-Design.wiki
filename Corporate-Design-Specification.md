@@ -1150,7 +1150,7 @@ The industry distribution is shown **per year** and represents **cross-sectional
 | Property | Lower Industry Bar (25th Percentile) | Upper Industry Bar (75th Percentile) |
 |---|---|---|
 | Representation | Vertical bar segment | Vertical bar segment |
-| Fill Color | `#AFAFAF` ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) | `#AFAFAF` ![#AFAFAF](https://placehold.co/20x20/3DBACD/3DBACD.png) |
+| Fill Color | `#AFAFAF` ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) | `#AFAFAF` ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) |
 | Border | Same as fill | Same as fill |
 | Width | Uniform | Uniform |
 | Cap | **2 px, `#00679B`** ![#00679B](https://placehold.co/20x20/00679B/00679B.png) | **2 px, `#00679B`** ![#00679B](https://placehold.co/20x20/00679B/00679B.png) |
