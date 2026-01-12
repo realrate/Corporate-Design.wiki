@@ -2,7 +2,7 @@
 
 Read and extract Causal Graph Charts specification from this link: https://github.com/realrate/Corporate-Design/wiki/Corporate-Design-Specification. Replace and apply the given Causal Graph Charts specification design to the uploaded SVG Company Causal Chart graph. Send me the graph in SVG and PNG format.
 
-<img width="2000" height="1989" alt="company_causal_chart_updated" src="https://github.com/user-attachments/assets/115608f2-136a-418b-8748-586da6a93a9e" />
+![Causal Graph](<img width="2000" height="1989" alt="company_causal_chart_updated" src="https://github.com/user-attachments/assets/115608f2-136a-418b-8748-586da6a93a9e" />)
 
 ----
 
