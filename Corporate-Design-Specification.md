@@ -533,7 +533,7 @@ Regression plots exist in two variants:
 ### Company Highlight Point
 | Element | Specification |
 |--------|---------------|
-| Face Color | RealRate Positive Green `#86CC82` ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) |
+| Face Color | Positive Green `#86CC82` ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) |
 | Edge Color | 25% darker tint: `#A8E2A2` ![#A8E2A2](https://placehold.co/20x20/A8E2A2/A8E2A2.png) |
 | Size | 150 px |
 | Marker | Circle (`o`) |
