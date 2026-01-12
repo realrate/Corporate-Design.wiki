@@ -1153,7 +1153,7 @@ The industry distribution is shown **per year** and represents **cross-sectional
 | Fill Color | `#3DBACD` ![#3DBACD](https://placehold.co/20x20/3DBACD/3DBACD.png) | `#3DBACD` ![#3DBACD](https://placehold.co/20x20/3DBACD/3DBACD.png) |
 | Border | Same as fill | Same as fill |
 | Width | Uniform | Uniform |
-| Cap | **3 px, `#00679B`** ![#00679B](https://placehold.co/20x20/00679B/00679B.png) | **3 px, `#00679B`** ![#00679B](https://placehold.co/20x20/00679B/00679B.png) |
+| Cap | **2 px, `#00679B`** ![#00679B](https://placehold.co/20x20/00679B/00679B.png) | **2 px, `#00679B`** ![#00679B](https://placehold.co/20x20/00679B/00679B.png) |
 
 Together, the two bars encode the **interquartile range (25th–75th percentile)**.
 
