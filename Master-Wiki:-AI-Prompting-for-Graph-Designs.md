@@ -11,6 +11,7 @@ Read and extract Causal Graph Charts specification from this link: https://githu
 ----
 
 # Regression Plot 
+![industry_regression_plot_updated](https://github.com/user-attachments/assets/6ae85bd3-c2ba-4302-abb7-77f6b286e5ad)
 
 ## Industry-Specific Regression Plot Graph Explanation:
 
