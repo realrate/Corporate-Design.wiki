@@ -154,6 +154,10 @@ Explicitly explain how to read deviations from the theoretical line: points abov
 ----
 
 # Balance Sheet
+
+Prompt: Read and extract the balance sheet specification from this link: https://github.com/realrate/Corporate-Design/wiki/Corporate-Design-Specification   
+Replace and apply the Balance Sheet Specification design to the uploaded SVG Balance Sheet graph. Send me the graph in SVG and PNG format.
+
 ![ameritek_balance_sheet_realrate](https://github.com/user-attachments/assets/f8a2ef9b-73d9-4ffa-8f24-91e13f4cad16)
 
 
