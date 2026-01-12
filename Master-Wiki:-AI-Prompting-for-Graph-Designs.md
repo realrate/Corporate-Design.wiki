@@ -153,6 +153,7 @@ Explicitly explain how to read deviations from the theoretical line: points abov
 ----
 
 # Balance Sheet
+![ameritek_balance_sheet_realrate](https://github.com/user-attachments/assets/f8a2ef9b-73d9-4ffa-8f24-91e13f4cad16)
 
 ----
 
