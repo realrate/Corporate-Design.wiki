@@ -505,109 +505,168 @@ The company-specific variant applies **all specifications above** and adds a sin
 - No additional annotations or styling differences are permitted.
 
 ---
+# 4.3 Regression Plot Specification
 
-## 4.3 Regression Plot
+Regression plots visualize the relationship between model-derived values and observed market values. They are used to assess model fit, explanatory power, and relative company positioning within an industry.
 
-# 4.3 Regression Plot Specification  
-Regression plots exist in two variants:
-1. **Industry Regression Plot** – all companies visualized neutrally  
-2. **Company-Specific Regression Plot** – one highlighted company, all others in default style  
+Two standardized variants are supported:
+
+| Variant | Description |
+|------|-------------|
+| Industry Regression Plot | All companies shown neutrally |
+| Company-Specific Regression Plot | One company highlighted, others in default style |
+
+---
 
 ## 4.3.1 Background
-- Color: **White** `#FFFFFF`
-- No gradients, shadows, or textures
-- Flat, analytical style only
+
+| Property | Specification |
+|--------|---------------|
+| Color | White `#FFFFFF` |
+| Style | Flat, minimal, analytical |
+| Gradients | Not permitted |
+| Shadows | Not permitted |
+| Textures | Not permitted |
+
+---
 
 ## 4.3.2 Scatter Points
 
-### Industry Scatter Points
-| Element | Specification |
+### Industry Scatter Points (Default)
+
+| Property | Specification |
 |--------|---------------|
-| Face Color | RealRate Dark Blue `#00679B` ![#00679B](https://placehold.co/20x20/00679B/00679B.png) |
-| Edge Color | 25% darker tint: `#3389B1` ![#3389B1](https://placehold.co/20x20/3389B1/3389B1.png) |
-| Size | 150 px |
-| Edge Thickness | 0.8 px |
 | Marker | Circle (`o`) |
+| Size | 150 px |
+| Face Color | RealRate Dark Blue `#00679B` |
+| Edge Color | 25% darker tint `#3389B1` |
+| Edge Thickness | 0.8 px |
 | Opacity | 100% |
 
-### Company Highlight Point
-| Element | Specification |
+### Highlight Point (Base Rule)
+
+| Property | Specification |
 |--------|---------------|
-| Face Color | Positive Green `#86CC82` ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) |
-| Edge Color | 25% darker tint: `#A8E2A2` ![#A8E2A2](https://placehold.co/20x20/A8E2A2/A8E2A2.png) |
-| Size | 150 px |
 | Marker | Circle (`o`) |
-| Must visibly stand out | Yes |
+| Size | 150 px |
+| Face Color | Positive Green `#419453` |
+| Edge Color | 25% darker tint `#316F3E` |
+| Visibility | Must clearly stand out |
 
-## 4.3.3 Observed Regression Line
+---
+
+## 4.3.3 Regression Lines
+
+### Observed Regression Line
+
 | Property | Specification |
-|---------|---------------|
+|--------|---------------|
 | Color | RealRate Dark Blue `#00679B` |
-| Thickness | **2 px** |
+| Thickness | 2 px |
 | Style | Solid |
 
-## 4.3.4 Theoretical Fit Line
+### Theoretical Fit Line
+
 | Property | Specification |
-|---------|---------------|
-| Color | RealRate Negative Soft Red `#F08F82` |
-| Thickness | **2 px** |
+|--------|---------------|
+| Color | RealRate Negative Red `#C04A3A` |
+| Thickness | 2 px |
 | Style | Solid |
 
-## 4.3.5 Confidence Band
-| Element | Specification |
-|---------|--------------|
-| Fill Color | RealRate Dark Blue `#00679B` at **15% opacity** |
+## 4.3.4 Confidence Band
+
+| Property | Specification |
+|--------|---------------|
+| Fill Color | RealRate Dark Blue `#00679B` |
+| Opacity | 15% |
 | Border | None |
 | Style | Flat, no gradients |
-| Placement | Behind lines & points |
+| Z-Order | Behind points and lines |
 
-## 4.3.6 Axes (Spines)
-| Element | Specification |
+## 4.3.5 Axes (Spines)
+
+| Property | Specification |
 |--------|---------------|
-| Visible Spines | Left & bottom only |
-| Spine Color | Black `#000000` |
-| Thickness | **1.25 px** |
+| Visible Spines | Left and bottom only |
+| Color | Black `#000000` |
+| Thickness | 1.25 px |
 | Line Cap | Square |
 
-## 4.3.7 Tick Marks & Labels
-| Element | Specification |
-|---------|--------------|
+## 4.3.6 Ticks & Labels
+
+| Property | Specification |
+|--------|---------------|
 | Tick Color | Black |
-| Thickness | **1 px** |
-| Length | 3–5 px |
+| Tick Thickness | 1 px |
+| Tick Length | 3–5 px |
 | Direction | Outward |
-| Tick Label Font | Manrope, 12–14 px, Black |
+| Font | Manrope |
+| Font Size | 12–14 px |
 | Rotation | Avoid unless necessary |
 
-## 4.3.8 Gridlines
-| Element | Specification |
-|---------|--------------|
+## 4.3.7 Gridlines
+
+| Property | Specification |
+|--------|---------------|
 | Major Gridlines | Grey `#AFAFAF` |
-| Thickness | **0.5 px** |
+| Thickness | 0.5 px |
 | Style | Solid |
 | Minor Gridlines | Not permitted |
-| Position | Behind all plot elements |
+| Layering | Behind all plot elements |
 
-## 4.3.9 Legend Rules
-- Font: **Manrope**, black  
-- Background: Transparent  
-- Border: Optional 1 px grey `#AFAFAF`  
-- Each legend entry must use the **exact same color, thickness, and marker** as used in the plot.  
-- Required entries:  
-  - Observed Regression Line  
-  - Theoretical Fit Line  
-  - Company Highlight (company-specific chart only)
+## 4.3.8 Legend (Mandatory)
 
-## 4.3.10 Company-Specific Overrides
-These apply **only** to company-focused regression plots:
+### Placement
+
+| Property | Specification |
+|--------|---------------|
+| Position | Top-left corner |
+| Location | Inside plotting area |
+
+### Container
+
+| Property | Specification |
+|--------|---------------|
+| Background | White `#FFFFFF` |
+| Border | 1 px Grey `#AFAFAF` |
+| Transparent / Floating | Not permitted |
+
+### Typography
+
+| Property | Specification |
+|--------|---------------|
+| Font | Manrope |
+| Color | Black |
+
+### Consistency Rules
+
+| Rule | Requirement |
+|----|-------------|
+| Visual Match | Legend entries must exactly match plot encodings |
+| Lines | Same color and thickness |
+| Markers | Same shape and size |
+
+### Required Legend Entries
+
+| Entry | Required |
+|-----|----------|
+| Observed Regression Line | Yes |
+| Theoretical Fit Line | Yes |
+| Company Highlight | Company-specific plots only |
+
+## 4.3.9 Company-Specific Overrides
+
+These rules apply **only** to company-focused regression plots.
 
 | Element | Override |
-|---------|----------|
-| Highlight Point | Must use RealRate Green `#86CC82` with lighter edge `#A8E2A2` |
-| Size | Larger than industry points |
+|--------|----------|
+| Highlight Face Color | RealRate Green `#86CC82` |
+| Highlight Edge Color | Lighter Green `#A8E2A2` |
+| Highlight Size | Larger than industry points |
 | Industry Points | Remain Dark Blue `#00679B` |
-| All Lines & Band | Same as industry variant |
-| Legend | Must include “Company” entry |
+| Regression Lines | Same as industry variant |
+| Confidence Band | Same as industry variant |
+| Legend | Must include explicit “Company” entry |
 
 ---
 
