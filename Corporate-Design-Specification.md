@@ -1169,7 +1169,7 @@ Legend symbols must **exactly match** line widths, colors, and area styling.
 |---|---|
 | Representation | Line with circular markers |
 | Line Color | `#3DBACD` ![#3DBACD](https://placehold.co/20x20/3DBACD/3DBACD.png) |
-| Line Width | 2 px |
+| Line Width | 3 px |
 | Marker Style | Circle (`o`) |
 | Marker Size | 8–10 px |
 | Z-Order | Above all industry elements |
