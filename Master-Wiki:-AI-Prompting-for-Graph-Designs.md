@@ -40,7 +40,7 @@ Replace and apply the Balance Sheet Specification design to the uploaded SVG Bal
 
 Read and extract the P&L graph specification from this link: https://github.com/realrate/Corporate-Design/wiki/Corporate-Design-Specification. Replace and apply the given P&L Charts specification design to the uploaded SVG Company P&L graph. Send me the graph in SVG and PNG format.
 
-<img width="2362" height="1223" alt="P L Redesigned" src="https://github.com/user-attachments/assets/7afce27b-8b8c-47b0-ae14-d0f4d3ae2b6c" />
+![realrate_pnl_hestia_insight_v2](https://github.com/user-attachments/assets/9f324f34-886d-4191-b3a6-720c57e98469)
 
 ----
 
