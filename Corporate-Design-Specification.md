@@ -686,7 +686,7 @@ Nodes use RealRate importance colors and follow the same thickness categories as
 
 | Importance Level | Color | HEX | Node Thickness |
 |------------------|--------|---------|----------------|
-| **High Importance** | ![#66AACC](https://placehold.co/20x20/66AACC/66AACC.png) | `#66AACC` | **18 px** | 
+| **High Importance** | ![#66AACC](https://placehold.co/20x20/66AACC/66AACC.png) | `#66AACC` | **16 px** | 
 | **Low Importance** | ![#A6E2EB](https://placehold.co/20x20/A6E2EB/A6E2EB.png) | `#A6E2EB` | **10 px** | 
 | **Neutral** | ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png) | `#E8E8E8` | **6 px** | 
 
@@ -703,7 +703,7 @@ Nodes use RealRate importance colors and follow the same thickness categories as
 | Shape         | Rounded rectangle |
 | Fill          | According to unified importance scale |
 | Border        | 1 px solid black (`#000000`) |
-| Typography    | Manrope, 18 px, black |
+| Typography    | Manrope, 14 px, black |
 | Layout        | Sorted by **descending importance** |
 
 Additional:
@@ -729,7 +729,7 @@ Arrows use the same mapping as nodes. Arrow color follows the **destination node
 
 | Importance Level | Arrow Color | HEX | Arrow Thickness |
 |------------------|-------------|---------|----------------|
-| **High Importance** | ![#66AACC](https://placehold.co/20x20/66AACC/66AACC.png) | `#66AACC` | **18 px** | 
+| **High Importance** | ![#66AACC](https://placehold.co/20x20/66AACC/66AACC.png) | `#66AACC` | **16 px** | 
 | **Low Importance** | ![#A6E2EB](https://placehold.co/20x20/A6E2EB/A6E2EB.png) | `#A6E2EB` | **10 px** | 
 | **Neutral** | ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png) | `#E8E8E8` | **6 px** | 
 
@@ -745,7 +745,7 @@ Arrows use the same mapping as nodes. Arrow color follows the **destination node
 |-----------|---------------|
 | Content   | Importance value (e.g., `37%`) |
 | Font      | Manrope |
-| Size      | 16 px |
+| Size      | 14 px |
 | Color     | `#000000` |
 | Units     | Percent only |
 | Position  | Centered on the arrow |
@@ -796,7 +796,7 @@ Arrows use the same mapping as nodes. Arrow color follows the **destination node
 | Element | Specification |
 |------|-------------|
 | Grid color | ![#AFAFAF](https://placehold.co/20x20/AFAFAF/AFAFAF.png) `#AFAFAF` |
-| Thickness | **1 px** |
+| Thickness | **0.5 px** |
 | Style | Solid |
 | Orientation | Horizontal and vertical |
 | Minor gridlines | Not permitted |
@@ -817,7 +817,7 @@ Arrows use the same mapping as nodes. Arrow color follows the **destination node
 
 | Property | Specification |
 |------|-------------|
-| Color | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) `#86CC82` |
+| Color | ![#419453](https://placehold.co/20x20/419453/419453.png) `#419453 ` |
 | Line style | Solid |
 | Line width | **4 px** |
 | Markers | Not permitted |
@@ -828,7 +828,7 @@ Arrows use the same mapping as nodes. Arrow color follows the **destination node
 
 | Property | Specification |
 |------|-------------|
-| Color | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) `#F08F82` |
+| Color | ![#C04A3A](https://placehold.co/20x20/C04A3A/C04A3A.png) `#C04A3A` |
 | Line style | Solid |
 | Line width | **4 px** |
 | Markers | Not permitted |
