@@ -330,7 +330,7 @@ RealRate graphics follow a **minimal, data-focused, flat design**, with consiste
 |--------------|---------------|
 | Font Family  | Manrope |
 | Color        | Black `#000000` |
-| Default Size | 18 px |
+| Default Size | 14 px |
 | Alignment    | Centered, justified |
 
 **Note:** Applies to all text unless explicitly overridden (see Arrow Labels).
@@ -354,9 +354,9 @@ Applies consistently to **nodes and edges**.
 
 | Effect Type     | Swatch | HEX       | Semantic Strength         | Default Edge Thickness |
 |-----------------|--------|-----------|---------------------------|------------------------|
-| Strong Positive | ![#419453](https://placehold.co/20x20/419453/419453.png) | `#419453` | High positive impact | 18 px |
+| Strong Positive | ![#419453](https://placehold.co/20x20/419453/419453.png) | `#419453` | High positive impact | 16 px |
 | Light Positive  | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) | `#86CC82` | Moderate positive impact | 10 px |
-| Strong Negative | ![#C04A3A](https://placehold.co/20x20/C04A3A/C04A3A.png) | `#C04A3A` | High negative impact | 18 px |
+| Strong Negative | ![#C04A3A](https://placehold.co/20x20/C04A3A/C04A3A.png) | `#C04A3A` | High negative impact | 16 px |
 | Light Negative  | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) | `#F08F82` | Moderate negative impact | 10 px |
 | Neutral         | ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png) | `#E8E8E8` | No material effect | 6 px |
 
@@ -402,7 +402,7 @@ This enforces a clear visual hierarchy.
 |----------|---------------|
 | Content  | Effect percentage only (e.g. `+11.2%`) |
 | Font     | Manrope |
-| Size     | 16 px |
+| Size     | 14 px |
 | Color    | Black `#000000` |
 | Units    | `%` only |
 | Position | Centered along the arrow |
@@ -1075,17 +1075,6 @@ The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived *
 | Border | 0.5 px, same color |
 | Z-order | Below lines |
 
-### Internal Pattern
-| Property | Specification |
-|--------|---------------|
-| Pattern type | Solid horizontal micro-lines |
-| Stroke width | **0.25 px** |
-| Opacity | **50%** |
-| Orientation | Horizontal |
-| Spacing | Very dense (≈ 0.25 px perceived) |
-| Clipping | **Strictly clipped to shaded area** |
-| Z-order | Above fill, below lines |
-
 ## 7. Loss Area (Derived)
 
 ### Color
@@ -1100,17 +1089,6 @@ The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived *
 | Fill opacity | **20%** |
 | Border | 0.5 px, same color |
 | Z-order | Below lines |
-
-### Internal Pattern
-| Property | Specification |
-|--------|---------------|
-| Pattern type | Solid horizontal micro-lines |
-| Stroke width | **0.25 px** |
-| Opacity | **30%** |
-| Orientation | Horizontal |
-| Spacing | Very dense (≈ 0.25 px perceived) |
-| Clipping | **Strictly clipped to shaded area** |
-| Z-order | Above fill, below lines |
 
 ## 8. Contour Lines
 | Property | Specification |
@@ -1135,7 +1113,6 @@ The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived *
 - **Top and right spines must not be rendered**.
 - Structural orientation is provided exclusively by the **left (value)** and **bottom (time)** axes.
 - Gridlines may extend across the plot area, but **no bounding line** is allowed on the top or right.
-
 
 ## 10. Typography
 Font family: **Manrope**
@@ -1166,10 +1143,8 @@ Font family: **Manrope**
 Legend symbols must **exactly match** line widths, colors, and area styling.
 
 ## 12. Visual Hierarchy (Enforced)
-1. Primary: Revenue & Expense lines (3.25 px)
-2. Secondary: Profit / Loss shaded areas
-3. Tertiary: Area micro-line texture
-4. Structural: Gridlines & soft spines
+1. Revenue & Expense lines (3.25 px)
+2. Profit / Loss shaded areas (If applicable)
 
 ---
 
