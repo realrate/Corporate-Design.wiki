@@ -48,4 +48,3 @@ Read and extract the P&L graph specification from this link: https://github.com/
 
 Read and extract the Index graph specification from this link: https://github.com/realrate/Corporate-Design/wiki/Corporate-Design-Specification. Replace and apply the given Index Charts specification design to the uploaded SVG Company Index graph. Send me the graph in SVG and PNG format.however you should take the correct data from this JSON [add website ranking json link]. 
 
-<img width="2141" height="1422" alt="Index RE" src="https://github.com/user-attachments/assets/546ede04-0206-42af-9150-37577fbe5acf" />
