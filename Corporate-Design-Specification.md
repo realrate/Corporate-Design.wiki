@@ -939,7 +939,7 @@ Fallback font (only if Manrope fails): **Open Sans**
 | Property | Specification |
 |------|-------------|
 | Representation | Line |
-| Color | RealRate Negative Soft Red ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) `#F08F82` |
+| Color | RealRate Negative Soft Red ![#C04A3A](https://placehold.co/20x20/C04A3A/C04A3A.png) `#C04A3A` |
 | Line width | **4 px** |
 | Line style | Solid |
 | Markers | Not permitted |
@@ -951,7 +951,7 @@ Fallback font (only if Manrope fails): **Open Sans**
 |------|-------------|
 | Representation | Area between Assets and Liabilities |
 | Fill color | RealRate Light Blue ![#66AACC](https://placehold.co/20x20/66AACC/66AACC.png) `#66AACC` |
-| Opacity | ~35% |
+| Opacity | ~20% |
 | Border | None |
 | Hatching | Not permitted |
 | Z-order | Behind line series |
