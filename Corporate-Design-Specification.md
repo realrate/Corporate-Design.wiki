@@ -1106,7 +1106,7 @@ The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived *
 |--------|---------------|
 | Pattern type | Solid horizontal micro-lines |
 | Stroke width | **0.25 px** |
-| Opacity | **50%** |
+| Opacity | **30%** |
 | Orientation | Horizontal |
 | Spacing | Very dense (≈ 0.25 px perceived) |
 | Clipping | **Strictly clipped to shaded area** |
@@ -1117,7 +1117,7 @@ The P&L graph visualizes a company’s **Revenues**, **Expenses**, and derived *
 |--------|---------------|
 | Placement | Revenue & Expense levels |
 | Stroke | **0.5 px** |
-| Opacity | ~60% |
+| Opacity | ~20% |
 | Color | Same as respective series |
 | Purpose | Subtle boundary reinforcement |
 
