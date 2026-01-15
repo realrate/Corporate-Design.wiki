@@ -30,9 +30,12 @@ Replace and apply the given Regression Plot Specification design to the uploaded
 # Balance Sheet
 
 Prompt: Read and extract the balance sheet specification from this link: https://github.com/realrate/Corporate-Design/wiki/Corporate-Design-Specification   
-Replace and apply the Balance Sheet Specification design to the uploaded SVG Balance Sheet graph. Send me the graph in SVG and PNG format.
+Replace and apply the Balance Sheet Specification design to the uploaded Balance Sheet graph. Send me the graph in SVG and PNG format.
 
-![ameritek_balance_sheet_realrate](https://github.com/user-attachments/assets/f8a2ef9b-73d9-4ffa-8f24-91e13f4cad16)
+![ameritek_balance_sheet_realrate (1)](https://github.com/user-attachments/assets/228a9488-c4e6-45bb-8e4a-118e5f734bd6)
+
+
+
 
 
 ----
