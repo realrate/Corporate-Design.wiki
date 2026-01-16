@@ -15,9 +15,8 @@ Read and extract Causal Graph Charts specification from this link: https://githu
 Industry Regression Plot Prompt: Read and extract Regression Plot Specification with Industry Regression Plot – all companies visualized neutrally from this link: https://github.com/realrate/Corporate-Design/wiki/Corporate-Design-Specification  
 Replace and apply the given Regression Plot Specification design to the uploaded SVG Industry Regression Plot graph. Send me the graph in SVG and PNG format.
 
-Industry Regression Plot:
 ![regression_industry_redesigned_cleanlegend (1)](https://github.com/user-attachments/assets/2739c2b1-3a60-4344-a2ae-4e1bb71f72dc)
-
+Fig 1: Industry Regression plot Graph
 
 ----
 
