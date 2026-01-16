@@ -3,7 +3,7 @@ You are given a ((year)) causal graph of ((Company’s name)) which was ((top ra
 1.	Write a short introduction about the company and its industry.
 2.	Explain the graph in clear, business-oriented language, as if presenting to managers or customers (not data scientists).
 3.	Focus only on the biggest strengths and weaknesses; the variables with the largest effects on ECR. Also, mention the percentage numbers of those variables and do industry benchmark in the report.
-4.	Mention the variables name and value percentage of the greatest strength (Darkest Green) and biggest weakness (Darkest Red) as exactly as it shows in the svg. 
+4.	Mention the variables name and value percentage of the greatest strength (Darkest Green) and biggest weakness (Darkest Red) as exactly as it shows in the png. 
 5.	Describe the causal chains in simple, story-like sentences (e.g., “Lower expenses increase net income, which boosts capital strength”).
 6.	State the final ECR result (how many percentage points above or below the market average).
 7.	End with a one-paragraph takeaway that summarizes the company’s financial strengths and risks in plain English.
