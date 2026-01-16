@@ -8,27 +8,43 @@ You are given a ((year)) causal graph of ((Company’s name)) which was ((top ra
 6.	State the final ECR result (how many percentage points above or below the market average).
 7.	End with a one-paragraph takeaway that summarizes the company’s financial strengths and risks in plain English.
 Example structure:
+
 •	About the company: (short intro in plain words)
 •	Financial Strength (ECR): State how far above/below average.
 •	Strengths: List the biggest positive factors, explain how they flow into stronger ECR.
 •	Weaknesses: List the biggest negative factors, explain their impact.
 •	A useful paragraph could look like this:
+
 The relative strengths and weaknesses of [company] are analyzed with respect to the market average, including all of its competitors. We analyzed all variables having an effect on the Economic Capital Ratio. The greatest strength of [company] compared to the market average is the variable [strength], increasing the Economic Capital Ratio by xx% points. The greatest weakness of [company] is the variable [weakness], reducing the Economic Capital Ratio by xx% points. In total, the company's Economic Capital Ratio is xx% points above the market average.
+
 •	Manager’s Takeaway: One-paragraph summary in plain business language.
+
 Special rules:
+
 These are just to make sure you interpret the graph correctly. Don't go through all of this when providing your interpretation.
+
 •	this graph is for a single company
+
 •	this graph is about ECR, the Economic Capital Ratio, representing financial strength
+
 •	the nodes represent important financial variables
+
 •	the node numbers do NOT represent absolute values of the company's financial variables, but instead it represents effects
+
 •	the number in a node is the effect: how this node changes the final variable (ECR) by being above or below the industry average
+
 •	therefore, do not talk about increase or decrease of variables but instead that variable being better or worse than the benchmark average
-•	as an important special case the last node, Economic Capital Ratio, shows by how much percentage points the ECR of this company is above or below the market average
+
+•	as an important special case, the last node, Economic Capital Ratio, shows by how much percentage points the ECR of this company is above or below the market average
+
 •	the edges show how these variable are causally related
+
 •	there are red or green paths, connected by directed edges, showing the causal chains leading to high or low financial strength
-•	important: the number in a node shows by how much percentage points the ECR increases or decreases du to this variable being above or below the benchmark level
+
+•	important: the number in a node shows by how much percentage points the ECR increases or decreases due to this variable being above or below the benchmark level
 
 . Your job is to interpret and summarize the graph for non-technical people in a simple way. Interpret the causal graph by considering all the following insights for the causal graph : 
+
 1. Purpose of the Causal Graph
 A causal graph is a core analytical tool developed by RealRate to interpret the financial strength of a company based on structured accounting data, primarily:
 •	Balance sheet items (assets, liabilities, equity)
