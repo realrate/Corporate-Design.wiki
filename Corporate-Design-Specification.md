@@ -555,6 +555,51 @@ Two standardized variants are supported:
 
 ---
 
+## 4.3 Regression Plot Specification
+
+This specification defines the mandatory visual, structural, and stylistic rules for all RealRate regression plots.  
+All rules are **binding** unless explicitly marked as optional.
+
+---
+
+## 4.3.1 Global Background & Style
+
+| Property | Specification |
+|--------|---------------|
+| Background | White `#FFFFFF` |
+| Visual Style | Flat, analytical, data-centric |
+| Gradients | Not permitted |
+| Shadows | Not permitted |
+| Textures | Not permitted |
+
+---
+
+## 4.3.2 Scatter Points (Observed Data)
+
+| Property | Specification |
+|--------|---------------|
+| Shape | Circle |
+| Size | 6–8 px |
+| Fill Color | Grey `#AFAFAF` |
+| Border | None |
+| Opacity | 100% |
+| Z-Order | Above confidence band, below regression lines |
+
+### Company Highlight (Override)
+
+| Property | Specification |
+|--------|---------------|
+| Fill Color | **RealRate Blue `#3DBACD`** |
+| Shape | Same as default scatter |
+| Size | Same as default scatter |
+| Border | None |
+| Z-Order | Above all other points |
+
+**Rule:**  
+Company scatter points must **never** use green.
+
+---
+
 ## 4.3.3 Regression Lines
 
 ### Observed Regression Line
@@ -564,6 +609,7 @@ Two standardized variants are supported:
 | Color | RealRate Dark Blue `#00679B` |
 | Thickness | 2 px |
 | Style | Solid |
+| Z-Order | Above confidence band and scatter points |
 
 ### Theoretical Fit Line
 
@@ -572,6 +618,7 @@ Two standardized variants are supported:
 | Color | RealRate Negative Red `#C04A3A` |
 | Thickness | 2 px |
 | Style | Solid |
+| Z-Order | Above confidence band, same level as observed line |
 
 ## 4.3.4 Confidence Band
 
@@ -596,7 +643,7 @@ Two standardized variants are supported:
 
 | Property | Specification |
 |--------|---------------|
-| Tick Color | Black |
+| Tick Color | Black `#000000` |
 | Tick Thickness | 1 px |
 | Tick Length | 3–5 px |
 | Direction | Outward |
@@ -629,22 +676,26 @@ Two standardized variants are supported:
 |--------|---------------|
 | Background | White `#FFFFFF` |
 | Border | 1 px Grey `#AFAFAF` |
-| Transparent / Floating | Not permitted |
+| Border Radius | Not permitted |
+| Shadow / Floating | Not permitted |
 
 ### Typography
 
 | Property | Specification |
 |--------|---------------|
 | Font | Manrope |
-| Color | Black |
+| Color | Black `#000000` |
+| Font Size | 12 px |
+| Font Weight | Regular |
 
 ### Consistency Rules
 
 | Rule | Requirement |
 |----|-------------|
 | Visual Match | Legend entries must exactly match plot encodings |
-| Lines | Same color and thickness |
-| Markers | Same shape and size |
+| Lines | Same color, thickness, and style |
+| Markers | Same shape, size, and color |
+| Confidence Band | Must not appear in legend |
 
 ### Required Legend Entries
 
@@ -654,19 +705,69 @@ Two standardized variants are supported:
 | Theoretical Fit Line | Yes |
 | Company Highlight | Company-specific plots only |
 
-## 4.3.9 Company-Specific Overrides
+## 4.3.9 Legend – Extended Mandatory Rules
 
-These rules apply **only** to company-focused regression plots.
+These rules **override and extend** all previous legend definitions.
 
-| Element | Override |
-|--------|----------|
-| Highlight Face Color | RealRate Green `#86CC82` |
-| Highlight Edge Color | Lighter Green `#A8E2A2` |
-| Highlight Size | Larger than industry points |
-| Industry Points | Remain Dark Blue `#00679B` |
-| Regression Lines | Same as industry variant |
-| Confidence Band | Same as industry variant |
-| Legend | Must include explicit “Company” entry |
+### Legend Placement & Layout (Strict)
+
+| Property | Specification |
+|--------|---------------|
+| Position | Top-left corner |
+| Location | Inside plotting area (mandatory) |
+| Text Containment | All text must remain fully inside legend box |
+| Padding | **10% internal padding on all sides** |
+| Overlap | Must not overlap data, lines, or confidence bands |
+
+### Legend Container (Extended)
+
+| Property | Specification |
+|--------|---------------|
+| Background | White `#FFFFFF` |
+| Border | 1 px Grey `#AFAFAF` |
+| Transparent / Floating | Not permitted |
+| Auto-Resize | Must expand to fully contain text |
+
+### Legend Typography (Strict)
+
+| Element | Specification |
+|-------|---------------|
+| Font Family | Manrope |
+| Font Size | **12 px (fixed)** |
+| Font Color | Black `#000000` |
+| Line Height | ≥ 1.2× |
+| Text Wrapping | Permitted inside legend |
+| Text Overflow | Not permitted |
+
+### Company Highlight – Legend Rules
+
+| Property | Specification |
+|--------|---------------|
+| Company Title Font | Manrope, 12 px, Black `#000000` |
+| Marker Color | **RealRate Blue `#3DBACD`** |
+| Marker Shape | Must match plotted scatter |
+| Marker Size | Must match plotted scatter |
+| Title Position | Inside legend, aligned with marker |
+
+**Hard Rule:**  
+Company legend markers must **never** use green.
+
+### Legend Visual Consistency (Hard Rules)
+
+| Rule | Requirement |
+|----|-------------|
+| Encoding Match | Exact HEX, size, and style match |
+| Line Thickness | Identical to plotted lines |
+| Line Style | Solid only |
+| Marker Size | Exact match required |
+| Confidence Band | Excluded from legend |
+
+## Global Override Summary
+
+- Company scatter points: **RealRate Blue `#3DBACD`**
+- Company legend markers: **RealRate Blue `#3DBACD`**
+- Company titles: **Manrope, 12 px, Black**
+- Legend padding: **10% internal padding (mandatory)**
 
 ---
 
