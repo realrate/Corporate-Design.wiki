@@ -419,16 +419,12 @@ This enforces a clear visual hierarchy.
 
 # 4.2 Feature Distribution Charts
 
-Feature Distribution Charts visualize the distribution of feature effects (positive and negative) using a standardized RealRate histogram with a KDE overlay.
-
 ## Chart Variants
 - **Industry Feature Distribution Chart**
 - **Company-Specific Feature Distribution Chart**  
   (identical to Industry variant, plus a single arrow indicator)
 
 All common specifications apply to both variants unless explicitly stated otherwise.
-
----
 
 ## 4.2.1 Global Style & Background
 - Background color: **#FFFFFF**
@@ -440,19 +436,36 @@ All common specifications apply to both variants unless explicitly stated otherw
 ### Colors
 | Effect Type | HEX |
 |------------|-----|
-| Positive values | `#419453` ![#419453](https://placehold.co/20x20/419453/419453.png)|
-| Negative values | `#C04A3A` ![#C04A3A](https://placehold.co/20x20/C04A3A/C04A3A.png)|
+| Positive values | `#419453` |
+| Negative values | `#C04A3A` |
 
 ### Geometry & Styling
 - Bar width: **0.8 × bin width**
 - Uniform width across all bars
-- No bar edges or outlines
+- Bars must be centered within their respective bins
+- **No bar edges or outlines**
+- **Bars must not touch or overlap**
+
+### Bar Spacing
+- **Inter-bar spacing:** **3 px**
+- Spacing is applied **horizontally between adjacent bars**
+- Spacing must be **uniform across the entire histogram**
+- Spacing is achieved by **reducing the effective visible bar width**
+- Spacing must **not** be simulated via borders, outlines, separators, or grid lines
+- Statistical binning and bin centers remain unchanged
+
+**Informative geometry rule:**
+- Final visible bar width = **(0.8 × bin width) − 3 px**
 
 ## 4.2.3 KDE / Density Line
+
 | Property | Specification |
 |----------|---------------|
 | Color | `#00679B` |
 | Thickness | **2 px** |
+
+- KDE curve must align with the underlying histogram scale
+- No fill, shadow, or glow effects permitted
 
 ## 4.2.4 Axes & Grid System
 
@@ -487,7 +500,10 @@ Font family for all text: **Manrope**
 | Axis labels | 14–16 px | Regular–Medium | `#000000` |
 | Axis tick labels | 12–14 px | Regular | `#000000` |
 
-## 4.2.6 Company-Specific Indicator (Company Charts Only)
+- No italic, underline, or decorative text styles permitted
+
+## 4.2.6 Company-Specific Indicator  
+*(Company Feature Distribution Charts only)*
 
 The company-specific variant applies **all specifications above** and adds a single marker to highlight the company’s bar.
 
@@ -496,13 +512,20 @@ The company-specific variant applies **all specifications above** and adds a sin
 |----------|---------------|
 | Shape | Solid downward triangle (▼) or vector arrow |
 | Color | `#000000` |
-| Size | Height 8–12 px; width ≈ 1.2 × height |
+| Size | Height **8–12 px**; width ≈ **1.2 × height** |
 | Position | Centered above the corresponding company bar |
-| Vertical offset | 2–4 px above bar top |
+| Vertical offset | **2–4 px** above bar top |
 | Stroke | None (flat filled shape) |
 
-- The histogram bar itself remains unchanged.
-- No additional annotations or styling differences are permitted.
+- The histogram bar itself remains unchanged
+- No additional annotations, labels, or styling differences are permitted
+
+## 4.2.7 Prohibited Elements (Global)
+- Gradients, shadows, textures
+- Bar outlines or separators
+- Colored backgrounds or frames
+- Decorative markers or annotations
+- Multiple indicators in company charts
 
 ---
 # 4.3 Regression Plot Specification
