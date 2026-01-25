@@ -1465,4 +1465,12 @@ The following are **not permitted** in the Index chart:
 
 ---
 
+# 6. Infographics
+
+## 6.1 Website 
+
+## 6.1 Slides  
+
+---
+
 # End of Document
