@@ -5,6 +5,7 @@ Read and extract Causal Graph Charts specification from this link: https://githu
 ----
 
 # Feature Distribution
+
 Read and extract Feature distribution specification from this link: https://github.com/realrate/Corporate-Design/wiki/Corporate-Design-Specification. Replace and apply the given feature distribution specification design to the uploaded SVG. Send me the graph in SVG and PNG format.
 ----
 
