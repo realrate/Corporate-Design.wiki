@@ -1454,22 +1454,80 @@ The following are **not permitted** in the Index chart:
 
 # 6. Social Media Guidelines
 
-### Titles & Headings  
-(Define title sizes, contrast rules, spacing.)
+## 1. Supported Formats & Dimensions (LinkedIn)
 
-### Body Text  
-(Define caption typography, spacing, color usage.)
+| Use Case | Format | Dimensions | Notes |
+|--------|--------|------------|------|
+| Feed post (single image) | Square | **1080 × 1080 px** | Primary format |
+| Feed post (landscape) | Landscape | **1200 × 627 px** | Secondary |
+| Carousel slides | Square | **1080 × 1080 px** | One message per slide |
+| Document-style post | Vertical | **1080 × 1350 px** | Optional, text-heavy |
 
-### Logo Position  
-(Define safe zones, padding, alignment, size constraints.)
+### 3.1 Font Family
+| Priority | Font |
+|---------|------|
+| Primary | **Manrope** |
+
+## 4. Color Usage (Social Media)
+
+### 4.1 Core Usage
+
+| Purpose | Color |
+|-------|------|
+| Headlines | `#000000` |
+| Emphasis / highlights | `#00679B` |
+| Accents | `#3DBACD` |
+| UI / dividers | `#AFAFAF` |
+
+### 4.2 Semantic Performance Colors
+
+| Meaning | Color |
+|-------|------|
+| Positive | `#419453` |
+| Negative | `#C04A3A` |
+| Neutral | `#E8E8E8` |
+
+## 5. Logo Usage (LinkedIn)
+
+### 5.1 Placement
+| Position | Status |
+|--------|--------|
+| Top-left | **Preferred** |
+| Bottom-left | Allowed |
+| Center | Allowed |
+| Right side | Allowed |
+
+### 5.2 Size & Safe Zones
+
+| Rule | Value |
+|----|------|
+| Minimum width | **120 px** |
+| Maximum width | **18% of canvas width** |
+| Safe padding | **≥ 6% of canvas** on all sides |
+
+Logo must never touch text or charts.
+
+## 7. Charts & Data in Social Media
+
+- All charts must comply fully with **RealRate Data Visualization Specifications**
+- No simplification that breaks semantic encoding
+- Axis labels may be shortened but **never removed**
+- Legends must remain readable on mobile
+
+## 10. Caption vs Image Responsibility
+
+**Image text**
+- Analytical, factual, minimal
+
+**LinkedIn caption**
+- Context, insight, implication
+- Emojis allowed in caption only
+- Use line breaks for readability
 
 ---
 
 # 6. Infographics
 
-## 6.1 Website 
-
-## 6.1 Slides  
 
 ---
 
