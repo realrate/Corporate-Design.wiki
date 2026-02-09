@@ -36,7 +36,7 @@ Read and extract the feature importance specification from this link: https://gi
 
 Read and extract the Strength & Weakness Over Time specification from this link: https://github.com/realrate/Corporate-Design/wiki/Corporate-Design-Specification. Replace and apply the given Strength & Weakness Over Time specification design to the uploaded SVG Strength & Weakness Over Time graph. Send me the graph in SVG and PNG format.
 
-
+![strength_weakness_over_time_realrate](https://github.com/user-attachments/assets/9497d4d0-dc4d-4717-b47a-b8bfa5ea1857)
 
 ----
 
