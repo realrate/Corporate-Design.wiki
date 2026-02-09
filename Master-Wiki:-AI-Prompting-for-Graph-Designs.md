@@ -26,9 +26,15 @@ Fig 1: Industry Regression plot Graph
 
 # Feature Importance
 
+Read and extract the feature importance specification from this link: https://github.com/realrate/Corporate-Design/wiki/Corporate-Design-Specification. Replace and apply the given feature importance specification design to the uploaded SVG feature importance graph. Send me the graph in SVG and PNG format.
+
 ----
 
 # Strength & Weakness Over Time
+
+Read and extract the Strength & Weakness Over Time specification from this link: https://github.com/realrate/Corporate-Design/wiki/Corporate-Design-Specification. Replace and apply the given Strength & Weakness Over Time specification design to the uploaded SVG Strength & Weakness Over Time graph. Send me the graph in SVG and PNG format.
+
+
 
 ----
 
@@ -38,10 +44,6 @@ Prompt: Read and extract the balance sheet specification from this link: https:/
 Replace and apply the Balance Sheet Specification design to the uploaded Balance Sheet graph. Send me the graph in SVG and PNG format.
 
 ![ameritek_balance_sheet_realrate (1)](https://github.com/user-attachments/assets/228a9488-c4e6-45bb-8e4a-118e5f734bd6)
-
-
-
-
 
 ----
 
