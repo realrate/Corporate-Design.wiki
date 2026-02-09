@@ -28,6 +28,8 @@ Fig 1: Industry Regression plot Graph
 
 Read and extract the feature importance specification from this link: https://github.com/realrate/Corporate-Design/wiki/Corporate-Design-Specification. Replace and apply the given feature importance specification design to the uploaded SVG feature importance graph. Send me the graph in SVG and PNG format.
 
+![feature_importance_realrate](https://github.com/user-attachments/assets/3f66c002-8d99-4540-b994-b1bb591aec69)
+
 ----
 
 # Strength & Weakness Over Time
