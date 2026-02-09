@@ -2,12 +2,17 @@
 
 Read and extract Causal Graph Charts specification from this link: https://github.com/realrate/Corporate-Design/wiki/Corporate-Design-Specification. Replace and apply the given Causal Graph Charts specification design to the uploaded SVG Company Causal Chart graph. Send me the graph in SVG and PNG format.
 
+![causal_graph_redesigned (1)](https://github.com/user-attachments/assets/f8c28db1-361b-42d1-ab82-8c22eea5b150)
+
 ----
 
 # Feature Distribution
 
 Read and extract Feature distribution specification from this link: https://github.com/realrate/Corporate-Design/wiki/Corporate-Design-Specification. Replace and apply the given feature distribution specification design to the uploaded SVG. Send me the graph in SVG and PNG format.
 
+![feature_distribution_realrate (2)](https://github.com/user-attachments/assets/cdd56710-7faf-401b-9fee-84d1e6256a70)
+
+----
 
 # Regression Plot 
 
