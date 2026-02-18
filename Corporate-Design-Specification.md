@@ -1454,75 +1454,223 @@ The following are **not permitted** in the Index chart:
 
 # 6. Social Media Guidelines
 
+---
+
 ## 1. Supported Formats & Dimensions (LinkedIn)
 
 | Use Case | Format | Dimensions | Notes |
-|--------|--------|------------|------|
+|----------|--------|------------|------|
 | Feed post (single image) | Square | **1080 × 1080 px** | Primary format |
 | Feed post (landscape) | Landscape | **1200 × 627 px** | Secondary |
 | Carousel slides | Square | **1080 × 1080 px** | One message per slide |
 | Document-style post | Vertical | **1080 × 1350 px** | Optional, text-heavy |
 
-### 3.1 Font Family
+**Standard recommendation:**  
+Use **1080 × 1080 px** as default for consistency and maximum mobile clarity.
+
+---
+
+## 2. Approved Background Colors (LinkedIn Only)
+
+Only the following backgrounds are permitted:
+
+| Background Type | Color |
+|-----------------|--------|
+| Primary Light | `#F5F5F5` |
+| Primary Dark | `#00679B` |
+
+No gradients.  
+No textures.  
+No visual noise.
+
+---
+
+## 3. Contrast & Color Inversion Rules (Mandatory)
+
+Design must always apply **light colors on dark backgrounds** and **dark colors on light backgrounds**.
+
+### 3.1 On Light Background (`#F5F5F5`)
+
+| Element | Color |
+|----------|--------|
+| Headlines | `#000000` |
+| Subtitles | `#00679B` |
+| Body text | `#000000` |
+| Dividers / UI | `#AFAFAF` |
+| Accents | `#3DBACD` |
+
+- Charts should primarily use `#00679B` and `#3DBACD`
+- Avoid very light tints that reduce readability
+
+---
+
+### 3.2 On Dark Background (`#00679B`)
+
+| Element | Color |
+|----------|--------|
+| Headlines | `#FFFFFF` |
+| Subtitles | `#F5F5F5` |
+| Body text | `#FFFFFF` |
+| Dividers / UI | `#AFAFAF` (light tint only) |
+| Accents | `#3DBACD` (or lighter tint variants) |
+
+- Never use black text on dark blue
+- Charts must use high-contrast light tones
+- Gridlines must be subtle and light
+
+---
+
+## 4. Typography
+
+### 4.1 Font Family
+
 | Priority | Font |
-|---------|------|
+|----------|------|
 | Primary | **Manrope** |
 
-## 4. Color Usage (Social Media)
+### 4.2 Hierarchy
 
-### 4.1 Core Usage
+- Title → Bold, large
+- Subtitle → Medium weight
+- Body → Regular
+- Maintain identical scaling across carousel slides
+- Avoid excessive font weights
+
+---
+
+## 5. Color Usage (Social Media)
+
+### 5.1 Core Usage
 
 | Purpose | Color |
-|-------|------|
-| Headlines | `#000000` |
-| Emphasis / highlights | `#00679B` |
-| Accents | `#3DBACD` |
-| UI / dividers | `#AFAFAF` |
+|----------|--------|
+| Primary Brand | `#00679B` |
+| Accent | `#3DBACD` |
+| Text (light background) | `#000000` |
+| Neutral UI | `#AFAFAF` |
 
-### 4.2 Semantic Performance Colors
+Approved tints: **10%, 25%, 40%**  
+Approved shades: **15%, 30%, 45%**
+
+---
+
+### 5.2 Semantic Performance Colors (Charts Only)
 
 | Meaning | Color |
-|-------|------|
+|----------|--------|
 | Positive | `#419453` |
 | Negative | `#C04A3A` |
 | Neutral | `#E8E8E8` |
 
-## 5. Logo Usage (LinkedIn)
+Semantic colors must maintain sufficient contrast relative to the selected background.
 
-### 5.1 Placement
+---
+
+## 6. Logo Usage (LinkedIn)
+
+### 6.1 Placement
+
 | Position | Status |
-|--------|--------|
+|----------|--------|
 | Top-left | **Preferred** |
 | Bottom-left | Allowed |
 | Center | Allowed |
 | Right side | Allowed |
 
-### 5.2 Size & Safe Zones
+Logo must:
+- Be placed in a corner whenever possible
+- Never touch text
+- Never touch charts
+- Maintain clear whitespace buffer
+
+---
+
+### 6.2 Size & Safe Zones
 
 | Rule | Value |
-|----|------|
+|------|-------|
 | Minimum width | **120 px** |
 | Maximum width | **18% of canvas width** |
 | Safe padding | **≥ 6% of canvas** on all sides |
 
-Logo must never touch text or charts.
+---
 
 ## 7. Charts & Data in Social Media
 
-- All charts must comply fully with **RealRate Data Visualization Specifications**
+- All charts must comply with **RealRate Data Visualization Specifications**
 - No simplification that breaks semantic encoding
 - Axis labels may be shortened but **never removed**
 - Legends must remain readable on mobile
 
+### Contrast Rule for Charts
+
+- On `#F5F5F5`: use darker brand tones
+- On `#00679B`: use light or accent tones
+- Ensure numerical labels are always readable at mobile scale
+
+Design principles:
+- Clean
+- Structured
+- High contrast
+- No clutter
+
+---
+
+## 8. Mandatory Tagline
+
+Every analytical post must include:
+
+**Powered by RealRate: Using Explainable Financial AI**
+
+- Positioned below main content
+- Separated from logo
+- Must follow contrast inversion rule
+
+---
+
+## 9. Caption Structure (LinkedIn)
+
+### Context  
+What was analyzed.
+
+### Insight  
+What structurally stands out.
+
+### Implication  
+Why it matters.
+
+### Rules
+- Use line breaks
+- Emojis allowed in caption only (minimal use)
+- 3–5 hashtags maximum
+
+---
+
 ## 10. Caption vs Image Responsibility
 
-**Image text**
-- Analytical, factual, minimal
+### Image Text
+- Analytical
+- Minimal
+- No emojis
+- High contrast
 
-**LinkedIn caption**
-- Context, insight, implication
-- Emojis allowed in caption only
-- Use line breaks for readability
+### LinkedIn Caption
+- Context
+- Insight
+- Implication
+- Structured spacing
+- Minimal emojis max 2
+
+---
+
+## Design Principle
+
+Contrast is non-negotiable.  
+Light on dark. Dark on light.  
+
+Clarity > Decoration  
+Insight > Density  
+Structure > Noise
 
 ---
 
