@@ -1461,7 +1461,6 @@ The following are **not permitted** in the Index chart:
 | Use Case | Format | Dimensions | Notes |
 |----------|--------|------------|------|
 | Feed post (single image) | Square | **1080 × 1080 px** | Primary format |
-| Feed post (landscape) | Landscape | **1200 × 627 px** | Secondary |
 | Carousel slides | Square | **1080 × 1080 px** | One message per slide |
 | Document-style post | Vertical | **1080 × 1350 px** | Optional, text-heavy |
 
@@ -1476,7 +1475,8 @@ Only the following backgrounds are permitted:
 
 | Background Type | Color |
 |-----------------|--------|
-| Primary Light | `#F5F5F5` |
+| Primary Light | `#f5f5f5` |
+| Primary Medium | `#e8e8e8` |
 | Primary Dark | `#00679B` |
 
 No gradients.  
@@ -1497,9 +1497,8 @@ Design must always apply **light colors on dark backgrounds** and **dark colors 
 | Subtitles | `#00679B` |
 | Body text | `#000000` |
 | Dividers / UI | `#AFAFAF` |
-| Accents | `#3DBACD` |
+| Accents | `#3DBACD`|
 
-- Charts should primarily use `#00679B` and `#3DBACD`
 - Avoid very light tints that reduce readability
 
 ---
@@ -1512,7 +1511,7 @@ Design must always apply **light colors on dark backgrounds** and **dark colors 
 | Subtitles | `#F5F5F5` |
 | Body text | `#FFFFFF` |
 | Dividers / UI | `#AFAFAF` (light tint only) |
-| Accents | `#3DBACD` (or lighter tint variants) |
+| Accents | `#3DBACD`|
 
 - Never use black text on dark blue
 - Charts must use high-contrast light tones
@@ -1558,8 +1557,8 @@ Approved shades: **15%, 30%, 45%**
 
 | Meaning | Color |
 |----------|--------|
-| Positive | `#419453` |
-| Negative | `#C04A3A` |
+| Positive | `#419453` or #86cc82|
+| Negative | `#C04A3A` or #f08f82 |
 | Neutral | `#E8E8E8` |
 
 Semantic colors must maintain sufficient contrast relative to the selected background.
@@ -1599,7 +1598,7 @@ Logo must:
 
 - All charts must comply with **RealRate Data Visualization Specifications**
 - No simplification that breaks semantic encoding
-- Axis labels may be shortened but **never removed**
+- Axis labels may be shortened or removed
 - Legends must remain readable on mobile
 
 ### Contrast Rule for Charts
@@ -1630,6 +1629,8 @@ Every analytical post must include:
 
 ## 9. Caption Structure (LinkedIn)
 
+tone: confident, factual, straightforward, short.
+
 ### Context  
 What was analyzed.
 
@@ -1646,23 +1647,6 @@ Why it matters.
 
 ---
 
-## 10. Caption vs Image Responsibility
-
-### Image Text
-- Analytical
-- Minimal
-- No emojis
-- High contrast
-
-### LinkedIn Caption
-- Context
-- Insight
-- Implication
-- Structured spacing
-- Minimal emojis max 2
-
----
-
 ## Design Principle
 
 Contrast is non-negotiable.  
@@ -1671,6 +1655,8 @@ Light on dark. Dark on light.
 Clarity > Decoration  
 Insight > Density  
 Structure > Noise
+
+Overall clean and minimal
 
 ---
 
