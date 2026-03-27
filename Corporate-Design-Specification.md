@@ -356,7 +356,7 @@ Applies consistently to **nodes and edges**.
 |-----------------|--------|-----------|---------------------------|------------------------|
 | Strong Positive | ![#419453](https://placehold.co/20x20/419453/419453.png) | `#419453` | High positive impact | 16 px |
 | Light Positive  | ![#86CC82](https://placehold.co/20x20/86CC82/86CC82.png) | `#86CC82` | Moderate positive impact | 10 px |
-| Strong Negative | ![#C04A3A](https://placehold.co/20x20/C04A3A/C04A3A.png) | `#C04A3A` | High negative impact | 16 px |
+| Strong Negative | ![#D96C5F](https://placehold.co/20x20/C04A3A/C04A3A.png) | `#C04A3A` | High negative impact | 16 px |
 | Light Negative  | ![#F08F82](https://placehold.co/20x20/F08F82/F08F82.png) | `#F08F82` | Moderate negative impact | 10 px |
 | Neutral         | ![#E8E8E8](https://placehold.co/20x20/E8E8E8/E8E8E8.png) | `#E8E8E8` | No material effect | 6 px |
 
