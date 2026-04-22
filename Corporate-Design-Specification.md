@@ -1471,13 +1471,18 @@ Use **1080 × 1080 px** as default for consistency and maximum mobile clarity.
 
 ## 2. Approved Background Colors (LinkedIn Only)
 
-Only the following backgrounds are permitted:
+The following are the core recommended backgrounds:
 
 | Background Type | Color |
 |-----------------|--------|
 | Primary Light | `#f5f5f5` |
 | Primary Medium | `#e8e8e8` |
 | Primary Dark | `#00679B` |
+
+Additional colors from the corporate palette may be used as backgrounds, provided:
+- The background is not too dark or too light — mid-range tones preferred
+- There is clear, strong contrast between the background, text, and logo
+- The color is drawn from the approved corporate palette (tints, shades, or semantic colors)
 
 Minimal gradients are permitted when used subtly and on-brand.  
 Subtle textures are permitted when they enhance visual clarity without adding noise.  
