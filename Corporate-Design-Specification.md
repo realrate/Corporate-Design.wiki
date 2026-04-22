@@ -1479,9 +1479,9 @@ Only the following backgrounds are permitted:
 | Primary Medium | `#e8e8e8` |
 | Primary Dark | `#00679B` |
 
-No gradients.  
-No textures.  
-No visual noise.
+Minimal gradients are permitted when used subtly and on-brand.  
+Subtle textures are permitted when they enhance visual clarity without adding noise.  
+No heavy decoration or visual noise.
 
 ---
 
