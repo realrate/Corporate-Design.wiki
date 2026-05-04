@@ -1474,8 +1474,8 @@ The following are **not permitted** in the Index chart:
 | Rule | Value |
 |------|-------|
 | Margin — all sides | **50 px** |
-| Logo position | **Top-left corner, at the 50 px margin** |
-| Logo anchor | Fixed — always top-left, never reposition |
+| Logo position | **Any corner, at the 50 px margin** |
+| Logo placement rule | Choose the corner with the most available space and least visual conflict with content |
 
 All content (text, charts, photo elements) must stay within the 50 px margin boundary.
 
@@ -1547,7 +1547,7 @@ On light backgrounds: Dark navy (`#003b57`) for all text.
 | Any dark background (see §3.1) | `RealRate_logo_light.svg` (white text) | No background wrap. Logo sits directly on background. |
 | Any light background (see §3.2) | `RealRate_logo_horizontal.svg` (colored) | No wrap needed. Logo sits directly on background. |
 
-Logo is always placed **top-left** at the **50 px margin**. Never repositioned.
+Logo is placed in **any corner** at the **50 px margin** — choose based on content weight and white space.
 
 ---
 
