@@ -1454,214 +1454,188 @@ The following are **not permitted** in the Index chart:
 
 # 6. Social Media Guidelines
 
----
-
-## 1. Supported Formats & Dimensions (LinkedIn)
-
-| Use Case | Format | Dimensions | Notes |
-|----------|--------|------------|------|
-| Feed post (single image) | Square | **1080 × 1080 px** | Primary format |
-| Carousel slides | Square | **1080 × 1080 px** | One message per slide |
-| Document-style post | Vertical | **1080 × 1350 px** | Optional, text-heavy |
-
-**Standard recommendation:**  
-Use **1080 × 1080 px** as default for consistency and maximum mobile clarity.
+> **Last updated: May 2026** — Full redesign of canvas, typography, color, and layout system.
 
 ---
 
-## 2. Approved Background Colors (LinkedIn Only)
+## 1. Canvas & Dimensions
 
-The following are the core recommended backgrounds:
+| Use Case | Format | Dimensions |
+|----------|--------|------------|
+| Feed post (single image) | Square | **1200 × 1200 px** |
+| Carousel slides | Square | **1200 × 1200 px** |
 
-| Background Type | Color |
-|-----------------|--------|
-| Primary Light | `#f5f5f5` |
-| Primary Medium | `#e8e8e8` |
-| Primary Dark | `#00679B` |
-
-Additional colors from the corporate palette may be used as backgrounds, provided:
-- The background is not too dark or too light — mid-range tones preferred
-- There is clear, strong contrast between the background, text, and logo
-- The color is drawn from the approved corporate palette (tints, shades, or semantic colors)
-
-Minimal gradients are permitted when used subtly and on-brand.  
-Subtle textures are permitted when they enhance visual clarity without adding noise.  
-No heavy decoration or visual noise.
+**All social posts use 1200 × 1200 px.** No portrait or landscape variants unless explicitly specified.
 
 ---
 
-## 3. Contrast & Color Inversion Rules (Mandatory)
-
-Design must always apply **light colors on dark backgrounds** and **dark colors on light backgrounds**.
-
-### 3.1 On Light Background (`#F5F5F5`)
-
-| Element | Color |
-|----------|--------|
-| Headlines | `#000000` |
-| Subtitles | `#00679B` |
-| Body text | `#000000` |
-| Dividers / UI | `#AFAFAF` |
-| Accents | `#3DBACD`|
-
-- Avoid very light tints that reduce readability
-
----
-
-### 3.2 On Dark Background (`#00679B`)
-
-| Element | Color |
-|----------|--------|
-| Headlines | `#FFFFFF` |
-| Subtitles | `#F5F5F5` |
-| Body text | `#FFFFFF` |
-| Dividers / UI | `#AFAFAF` (light tint only) |
-| Accents | `#3DBACD`|
-
-- Never use black text on dark blue
-- Charts must use high-contrast light tones
-- Gridlines must be subtle and light
-
----
-
-## 4. Typography
-
-### 4.1 Font Family
-
-| Priority | Font |
-|----------|------|
-| Primary | **Manrope** |
-
-### 4.2 Hierarchy
-
-- Title → Bold, large
-- Subtitle → Medium weight
-- Body → Regular
-- Maintain identical scaling across carousel slides
-- Avoid excessive font weights
-
----
-
-## 5. Color Usage (Social Media)
-
-### 5.1 Core Usage
-
-| Purpose | Color |
-|----------|--------|
-| Primary Brand | `#00679B` |
-| Accent | `#3DBACD` |
-| Text (light background) | `#000000` |
-| Neutral UI | `#AFAFAF` |
-
-Approved tints: **10%, 25%, 40%**  
-Approved shades: **15%, 30%, 45%**
-
----
-
-### 5.2 Semantic Performance Colors (Charts Only)
-
-| Meaning | Color |
-|----------|--------|
-| Positive | `#419453` or #86cc82|
-| Negative | `#C04A3A` or #f08f82 |
-| Neutral | `#E8E8E8` |
-
-Semantic colors must maintain sufficient contrast relative to the selected background.
-
----
-
-## 6. Logo Usage (LinkedIn)
-
-### 6.1 Placement
-
-| Position | Status |
-|----------|--------|
-| Top-left | **Preferred** |
-| Bottom-left | Allowed |
-| Center | Allowed |
-| Right side | Allowed |
-
-Logo must:
-- Be placed in a corner whenever possible
-- Never touch text
-- Never touch charts
-- Maintain clear whitespace buffer
-
----
-
-### 6.2 Size & Safe Zones
+## 2. Margins & Logo Placement
 
 | Rule | Value |
 |------|-------|
-| Minimum width | **120 px** |
-| Maximum width | **18% of canvas width** |
-| Safe padding | **≥ 6% of canvas** on all sides |
+| Margin — all sides | **50 px** |
+| Logo position | **Top-left corner, at the 50 px margin** |
+| Logo anchor | Fixed — always top-left, never reposition |
+
+All content (text, charts, photo elements) must stay within the 50 px margin boundary.
 
 ---
 
-## 7. Charts & Data in Social Media
+## 3. Approved Backgrounds
 
-- All charts must comply with **RealRate Data Visualization Specifications**
-- No simplification that breaks semantic encoding
-- Axis labels may be shortened or removed
-- Legends must remain readable on mobile
+### 3.1 Dark Backgrounds
 
-### Contrast Rule for Charts
+| Hex | Name | Notes |
+|-----|------|-------|
+| `#003b57` | Deep Navy | Primary — preferred for most posts |
+| `#004a6e` | Navy Blue | Approved alternate |
+| `#005884` | Dark Blue | Approved alternate |
+| `#3389b1` | Medium Blue | Lighter dark background |
+| `#34a2b3` | Blue Teal | Lighter dark background |
+| `#2c8b9a` | Dark Teal | Approved alternate |
+| `#0a1628` | Dark Navy (legacy) | Still approved |
+| `#00679B` | Brand Blue (legacy) | Still approved |
 
-- On `#F5F5F5`: use darker brand tones
-- On `#00679B`: use light or accent tones
-- Ensure numerical labels are always readable at mobile scale
+### 3.2 Light Backgrounds
 
-Design principles:
-- Clean
-- Structured
-- High contrast
-- No clutter
+| Hex | Name | Notes |
+|-----|------|-------|
+| `#f5f5f5` | Light Grey | Data visualization posts |
+| `#e8e8e8` | Off-White | Light variant |
+| `#ffffff` | White | Data visualization only |
+
+No other backgrounds are approved unless explicitly reviewed.
 
 ---
 
-## 8. Mandatory Tagline
+## 4. Accent Color Rules
 
-Every analytical post must include:
+Accent color assignment is based on background type. **Never mix accent types within the same design.**
+
+| Background | Approved accent colors |
+|------------|----------------------|
+| **Any dark background** | `#f5f5f5` (light grey) · `#e8e8e8` (off-white) |
+| **Any light background** | `#3DBACD` (teal) · `#00679B` (dark blue) |
+
+One accent color per design. Do not use both `#3DBACD` and `#00679B` as text or UI highlights in the same post.
+
+---
+
+## 5. Typography Scale
+
+Font family: **Manrope** (all elements). Fallback: Open Sans only when Manrope cannot load.
+
+| Element | Size | Weight | Default Color |
+|---------|------|--------|---------------|
+| Title | 50–64px | 700–800 (bold) | White |
+| Subtitle | 30–53px | 400–500 | White |
+| Heading | 35–40px | 400–500 (regular) | White |
+| Subheading / Body | 25–30px | 400 (regular) | White |
+| Stat values (large numbers) | 48–64px | 800 | White or accent |
+| Stat labels | 13–16px | 700, uppercase, letter-spaced | Muted white |
+| Footer / Tagline | 16–20px | 400 | Muted white |
+
+**Default text color:** White (`#ffffff`) on all dark backgrounds.  
+On light backgrounds: Dark navy (`#003b57`) for all text.
+
+---
+
+## 6. Logo Rules by Background
+
+| Background type | Logo version | Treatment |
+|-----------------|-------------|-----------|
+| Any dark background (see §3.1) | `RealRate_logo_light.svg` (white text) | No background wrap. Logo sits directly on background. |
+| Any light background (see §3.2) | `RealRate_logo_horizontal.svg` (colored) | No wrap needed. Logo sits directly on background. |
+
+Logo is always placed **top-left** at the **50 px margin**. Never repositioned.
+
+---
+
+## 7. Layout Patterns
+
+Five approved layout patterns. Visual reference images available in the Claude repository under `Design References/Social Media/`.
+
+| ID | Pattern | Description | Use for |
+|----|---------|-------------|---------|
+| L1 | **Circle Photo — Bottom Left** | Dark BG; large circular B&W photo anchored bottom-left (may bleed off edge); title large right/center | Cover posts, announcements |
+| L2 | **Vertical Split** | Colored left panel (~55%) with all text; B&W photo right panel (~45%), full-height | Thought leadership, insight posts |
+| L3 | **Geometric Teal** | Teal main area (`#34a2b3`); abstract angular dark-blue geometric shapes filling one corner; text on teal | Brand storytelling, trend posts |
+| L4 | **Circle Photo — Corner** | Dark BG; circular masked photo clipped to top-right corner; large bold title bottom-left | Ranking posts, company spotlights |
+| L5 | **Ring Photo** | Dark BG; large ring/donut shape right side with photo inside and cutout center; text left | Feature posts, deep dives |
+
+### Layout Rules (All Patterns)
+- Photo elements: always B&W or desaturated to maintain brand consistency
+- Circular photo masks: use `border-radius: 50%` with `overflow: hidden`
+- Ring shapes: circle with transparent or background-colored inner circle
+- Text always stays within the 50 px margin boundary
+
+---
+
+## 8. Data Visualization Posts
+
+Data-focused posts use a distinct visual treatment.
+
+| Property | Specification |
+|----------|--------------|
+| Background | `#f5f5f5` or `#ffffff` — never dark |
+| Title / body text | Dark navy `#003b57` |
+| Primary data series (US / main) | Dark blue bars `#00679B` |
+| Secondary data series (EU / comparison) | Teal bars `#3DBACD` |
+| Chart style | Horizontal bar chart, no gridlines, percentage labels right of bar |
+| Logo | Colored logo (`RealRate_logo_horizontal.svg`) — no wrap |
+| Source line | Bottom-left, small grey text |
+
+All chart elements must comply with the **RealRate Data Visualization Specifications** (Section 4 of this document).
+
+---
+
+## 9. Style Rules
+
+- **Flat, minimal, data-focused** — no gradients, no drop shadows, no 3D effects
+- No eyebrow labels or mini titles above the main headline — go straight into the title
+- No background pills or badge boxes on text labels — all labels are plain colored text only
+- Industry tags / eyebrow text: always white, no background box behind them
+- Max 2 emojis in captions; none on images
+- Tagline `"Powered by RealRate: Using Explainable Financial AI"` — appears on analytical post images only, never in captions
+
+---
+
+## 10. Mandatory Tagline
+
+Every analytical post image must include:
 
 **Powered by RealRate: Using Explainable Financial AI**
 
-- Positioned below main content
-- Separated from logo
+- Positioned at bottom of image, within 50 px margin
+- White, 16–20 px, regular weight
+- `rgba(255,255,255,0.30)` opacity (muted, not full white)
 - Must follow contrast inversion rule
 
 ---
 
-## 9. Caption Structure (LinkedIn)
+## 11. Caption Structure (LinkedIn)
 
-tone: confident, factual, straightforward, short.
+Tone: confident, factual, straightforward, short.
 
-### Context  
-What was analyzed.
+1. **Context** — what was analyzed
+2. **Insight** — what structurally stands out
+3. **Implication** — why it matters
 
-### Insight  
-What structurally stands out.
-
-### Implication  
-Why it matters.
-
-### Rules
-- Use line breaks
-- Emojis allowed in caption only (minimal use)
-- 3–5 hashtags maximum
+Rules:
+- Use line breaks between sections
+- Emojis allowed in caption only (minimal)
+- No hashtags in captions
 
 ---
 
 ## Design Principle
 
 Contrast is non-negotiable.  
-Light on dark. Dark on light.  
+Light on dark. Dark on light.
 
 Clarity > Decoration  
 Insight > Density  
 Structure > Noise
-
-Overall clean and minimal
 
 ---
 
