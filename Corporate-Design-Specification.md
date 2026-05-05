@@ -1525,18 +1525,40 @@ One accent color per design. Do not use both `#3DBACD` and `#00679B` as text or 
 
 Font family: **Manrope** (all elements). Fallback: Open Sans only when Manrope cannot load.
 
-| Element | Size | Weight | Default Color |
+| Element | Size | Weight | Color / Notes |
 |---------|------|--------|---------------|
-| Title | 50–64px | 700–800 (bold) | White |
-| Subtitle | 30–53px | 400–500 | White |
-| Heading | 35–40px | 400–500 (regular) | White |
-| Subheading / Body | 25–30px | 400 (regular) | White |
-| Stat values (large numbers) | 48–64px | 800 | White or accent |
-| Stat labels | 13–16px | 700, uppercase, letter-spaced | Muted white |
-| Footer / Tagline | 16–20px | 400 | Muted white |
+| RealRate logo | 44px height | — | White version on dark BG |
+| Industry tag | 20px | 700 | White · uppercase · letter-spaced |
+| Post label badge | 25px | 700 | `#3DBACD` bg · `#003b57` text · `border-radius: 6px` · `padding: 10px 22px` · `align-self: flex-start` |
+| Title | 64–72px | 800 | White · uppercase |
+| Subtitle | 30px | 400 | `rgba(255,255,255,0.50)` |
+| Company rank | 30px | 700 | `rgba(255,255,255,0.38)` · uppercase |
+| Body / Description | 25–30px | 400 | `rgba(255,255,255,0.54)` |
+| Stat labels | 35px | 700 | `rgba(255,255,255,0.34)` · uppercase · `white-space: nowrap` · `letter-spacing: 0.5px` |
+| Stat values (ECR / Avg.) | 50–56px | 800 | White or `#f5f5f5` |
+| Stat driver name | 32px | 700 | White |
+| Stat driver gain | 28px | 600 | `#e8e8e8` |
+| Tagline | 20px | 400 | `rgba(255,255,255,0.24)` · `position: absolute; bottom: 50px; left: 50px` |
 
 **Default text color:** White (`#ffffff`) on all dark backgrounds.  
 On light backgrounds: Dark navy (`#003b57`) for all text.
+
+### Post Label Badge Rule
+The post label (e.g. "2026 RANKING INSIGHT") uses a solid teal badge — not plain text. Apply `background: #3DBACD; color: #003b57; border-radius: 6px; padding: 10px 22px; align-self: flex-start`. This is the approved treatment for all insight post type labels.
+
+### Tagline Positioning Rule
+The tagline is always absolutely positioned: `position: absolute; bottom: 50px; left: 50px; z-index: 2`. This keeps it anchored to the canvas bottom margin regardless of how the content above is laid out.
+
+### Flex Layout Structure (Insight Posts)
+```
+body { display: flex; flex-direction: column; position: relative; padding: 50px; }
+.title-section { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.bottom-section { flex-shrink: 0; margin-bottom: 70px; }
+.tagline { position: absolute; bottom: 50px; left: 50px; }
+```
+
+### Company Logo Box Rule
+Display actual company logos in a white rounded box — `background: #ffffff; border-radius: 12px; padding: 12px 22px; display: inline-flex; align-items: center`. Logo image inside: `height: 44px; width: auto`. This replaces letter initials wherever a real logo is available.
 
 ---
 
